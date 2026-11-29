@@ -14,7 +14,7 @@ DEFAULTS = {
     "pay_floor": 115_000,        # base; unlisted pay is kept
     "ote_floor": 140_000,        # when the only number is on-target earnings
     "max_years": 5,
-    "max_age_days": 180,         # older postings are usually evergreen or abandoned
+    "max_age_days": 30,          # aggregator listings older than this are usually stale or resurfaced
     "home_metro": ["chicago", "evanston", "oak brook", "naperville", "schaumburg", "illinois", ", il"],
     "drop_title": r"\b(director|vp|vice president|head of|chief|manager|principal|staff|lead|intern|internship|"
                   r"new grad|apprentice|architect,? enterprise)\b",
