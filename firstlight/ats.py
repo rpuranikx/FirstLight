@@ -240,9 +240,14 @@ def fetch_workday(board, search_terms=("",)):
     out, seen = [], set()
     for term in search_terms:
         for offset in range(0, 200, 20):
-            r = requests.post(api, json={"limit": 20, "offset": offset, "searchText": term, "appliedFacets": {}},
-                              headers=HEADERS, timeout=TIMEOUT)
+            body = {"limit": 20, "offset": offset, "searchText": term, "appliedFacets": {}}
+            for wait in (3, 10, 30, None):  # Workday rate-limits bursts; back off rather than skip the board
+                r = requests.post(api, json=body, headers=HEADERS, timeout=TIMEOUT)
+                if r.status_code != 429 or wait is None:
+                    break
+                time.sleep(wait)
             r.raise_for_status()
+            time.sleep(0.5)
             data = r.json()
             posts = data.get("jobPostings") or []
             for p in posts:

@@ -76,6 +76,8 @@ def location_ok(job: dict, cfg) -> tuple[bool, str]:
     remote = job.get("remote") or job.get("workplace") == "remote" or "remote" in where
     if not remote:
         return False, f"location: {loc or 'not given'}"
+    if FOREIGN.search(title):  # the title wins: "Sales Engineer - Germany" is in Germany, whatever the tags say
+        return False, f"remote outside the US: {FOREIGN.search(title).group(0)} in the title"
     if FOREIGN.search(where) and not US_REMOTE.search(where):
         return False, f"remote outside the US: {loc or title}"
     city = US_CITY_TITLE.search(title)
