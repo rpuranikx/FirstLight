@@ -185,6 +185,7 @@
 "benchling|enterprise solutions architect": "2026-11-26",
 "benchling|solution consultant r d": "2026-11-26",
 "beyondtrust|inside solutions engineer": "2026-11-26",
+"beyondtrust|senior product manager": "2026-11-29",
 "beyondtrust|senior security technical program manager": "2026-11-26",
 "bidgely|solutions architect quality and improvements": "2026-11-26",
 "bigpanda|sales engineer latam": "2026-11-26",
@@ -801,6 +802,7 @@
 "just appraised|customer engineer": "2026-11-26",
 "keeper security|bilingual systems support engineer spanish wednesday sunday": "2026-11-26",
 "keeper security|implementation engineer": "2026-11-26",
+"keeper security|implementation specialist": "2026-11-29",
 "keeper security|sales engineer devops": "2026-11-26",
 "keeper security|senior product manager consumer b2c": "2026-11-26",
 "keeper security|senior technical product manager privileged access management pam": "2026-11-26",
@@ -1172,7 +1174,9 @@
 "samsara|enterprise implementation consultant east central": "2026-11-26",
 "samsara|enterprise sales engineer public sector west": "2026-11-26",
 "samsara|sales engineer mid market midwest": "2026-11-26",
+"samsara|sales engineer mid market northeast": "2026-11-29",
 "samsara|sales engineer mid market tola": "2026-11-26",
+"samsara|sales engineer mid market west": "2026-11-29",
 "samsara|senior enterprise implementation consultant": "2026-11-26",
 "samsara|solutions integration engineer iii": "2026-11-26",
 "samsara|strategic implementation consultant": "2026-11-26",
@@ -1572,7 +1576,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-11-28",
-"last_run": "2026-11-29T05:57:42+00:00",
+"last_run": "2026-11-29T06:12:54+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -3296,6 +3300,10 @@
 },
 "builtin:10782179": {
 "t": "2026-11-26",
+"tier": "stepping"
+},
+"builtin:10840121": {
+"t": "2026-11-29",
 "tier": "stepping"
 },
 "builtin:10900142": {
@@ -10333,6 +10341,10 @@
 "t": "2026-11-26",
 "tier": "meh"
 },
+"greenhouse:samsara:7848428": {
+"t": "2026-11-29",
+"tier": "stepping"
+},
 "greenhouse:samsara:7848459": {
 "dup": "getro-222:76384592",
 "t": "2026-11-26"
@@ -11049,6 +11061,10 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"wwr:https://weworkremotely.com/remote-jobs/beyondtrust-sr-product-manager": {
+"t": "2026-11-29",
+"tier": "stepping"
+},
 "wwr:https://weworkremotely.com/remote-jobs/bitwarden-implementation-engineer-customer-support": {
 "dup": "getro-3293:92596130",
 "t": "2026-11-26"
@@ -11137,6 +11153,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/fivetran-resident-solution-architect": {
 "t": "2026-11-27"
 },
+"wwr:https://weworkremotely.com/remote-jobs/fivetran-senior-product-manager-orchestration": {
+"t": "2026-11-29"
+},
 "wwr:https://weworkremotely.com/remote-jobs/glean-designated-technical-support-engineer-central-east": {
 "dup": "greenhouse:gleanwork:4735026005",
 "t": "2026-11-26"
@@ -11175,6 +11194,13 @@
 "t": "2026-11-26",
 "tier": "meh"
 },
+"wwr:https://weworkremotely.com/remote-jobs/keeper-security-implementation-engineer": {
+"t": "2026-11-29"
+},
+"wwr:https://weworkremotely.com/remote-jobs/keeper-security-implementation-specialist": {
+"t": "2026-11-29",
+"tier": "stepping"
+},
 "wwr:https://weworkremotely.com/remote-jobs/legion-senior-solutions-consultant": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -11182,6 +11208,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/maven-clinic-product-manager-care-delivery": {
 "dup": "greenhouse:mavenclinic:8860743002",
 "t": "2026-11-26"
+},
+"wwr:https://weworkremotely.com/remote-jobs/mercury-revenue-strategy-associate-ai-solutions-consulting": {
+"t": "2026-11-29"
 },
 "wwr:https://weworkremotely.com/remote-jobs/metamask-senior-product-manager-universal-kyc-metamask-passport": {
 "t": "2026-11-26",
@@ -11296,6 +11325,10 @@
 "summary_buffer": [
 "\u2022 Sr. Solutions Architect at Digital Realty (up to $185k) <https://www.builtinchicago.org/job/sr-solutions-architect/12593849>",
 "\u2022 Founding Product Manager - US Remote at voize (up to $200k) <https://jobs.ashbyhq.com/voize/9aa32206-2cd9-4f2c-986a-dfe95220ec06>",
-"\u2022 Sales Engineer - Chicago, IL at Neo Security Inc (pay not listed) <https://www.builtinchicago.org/job/sales-engineer-chicago-il/12595531>"
+"\u2022 Sales Engineer - Chicago, IL at Neo Security Inc (pay not listed) <https://www.builtinchicago.org/job/sales-engineer-chicago-il/12595531>",
+"\u2022 Sr Product Manager at BeyondTrust (pay not listed) <https://weworkremotely.com/remote-jobs/beyondtrust-sr-product-manager>",
+"\u2022 Implementation Specialist at Keeper Security (pay not listed) <https://weworkremotely.com/remote-jobs/keeper-security-implementation-specialist>",
+"\u2022 Sales Engineer, Mid Market - Northeast at Samsara (up to $144k OTE) <https://www.samsara.com/company/careers/roles/7848428?gh_jid=7848428>",
+"\u2022 Sales Engineer - Mid Market - West at Samsara (up to $129k) <https://www.builtinchicago.org/job/sales-engineer-mid-market-west/10840121>"
 ]
 }
