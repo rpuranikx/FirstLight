@@ -6,6 +6,7 @@ The rules a profile can change live under `filters:` and `tiers:` in its YAML; t
 defaults below are Rishi's (agreed 2026-11-24).
 """
 import re
+from datetime import date
 
 from .text import pay_from_text, plain_text, years_required
 
@@ -13,6 +14,7 @@ DEFAULTS = {
     "pay_floor": 115_000,        # base; unlisted pay is kept
     "ote_floor": 140_000,        # when the only number is on-target earnings
     "max_years": 5,
+    "max_age_days": 180,         # older postings are usually evergreen or abandoned
     "home_metro": ["chicago", "evanston", "oak brook", "naperville", "schaumburg", "illinois", ", il"],
     "drop_title": r"\b(director|vp|vice president|head of|chief|manager|principal|staff|lead|intern|internship|"
                   r"new grad|apprentice|architect,? enterprise)\b",
@@ -86,6 +88,24 @@ def location_ok(job: dict, cfg) -> tuple[bool, str]:
     return True, "remote"
 
 
+def _stale(job: dict, cfg) -> str | None:
+    """A listing past its own expiry date, or one that's been up for months, isn't an active hire.
+    (Built In resurfaced a Solutions Engineer posting from 2022 with an expiry of 2026-09-21.)"""
+    today = date.today()
+    try:
+        if job.get("valid_through") and date.fromisoformat(job["valid_through"][:10]) < today:
+            return f"listing expired {job['valid_through'][:10]}"
+        # Age only counts for aggregators, which resurface old listings. A company's own board
+        # can keep a real evergreen role open for months.
+        if job.get("posted") and job.get("source") not in (None, "watchlist"):
+            age = (today - date.fromisoformat(str(job["posted"])[:10])).days
+            if age > cfg["max_age_days"]:
+                return f"posted {age // 30} months ago"
+    except ValueError:
+        pass
+    return None
+
+
 def check(job: dict, company: dict, profile: dict | None = None) -> dict:
     """Returns the job with tier (ringer/stretch/stepping/meh) or drop reason, plus parsed facts."""
     cfg = _cfg(profile)
@@ -111,6 +131,10 @@ def check(job: dict, company: dict, profile: dict | None = None) -> dict:
     j["where"] = where
     if re.search(cfg["clearance"], desc, re.I):
         return drop("needs active clearance")
+
+    stale = _stale(j, cfg)
+    if stale:
+        return drop(stale)
 
     years = years_required(desc)
     j["years"] = years
