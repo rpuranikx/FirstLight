@@ -1577,7 +1577,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-11-29",
-"last_run": "2026-11-29T18:19:48+00:00",
+"last_run": "2026-11-29T18:35:00+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -11166,6 +11166,12 @@
 "wwr:https://weworkremotely.com/remote-jobs/fivetran-senior-product-manager-orchestration": {
 "t": "2026-11-29"
 },
+"wwr:https://weworkremotely.com/remote-jobs/fivetran-senior-solutions-architect": {
+"t": "2026-11-29"
+},
+"wwr:https://weworkremotely.com/remote-jobs/fivetran-senior-solutions-architect-enterprise": {
+"t": "2026-11-29"
+},
 "wwr:https://weworkremotely.com/remote-jobs/glean-designated-technical-support-engineer-central-east": {
 "dup": "greenhouse:gleanwork:4735026005",
 "t": "2026-11-26"
@@ -11218,6 +11224,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/maven-clinic-product-manager-care-delivery": {
 "dup": "greenhouse:mavenclinic:8860743002",
 "t": "2026-11-26"
+},
+"wwr:https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager-growth": {
+"t": "2026-11-29"
 },
 "wwr:https://weworkremotely.com/remote-jobs/mercury-revenue-strategy-associate-ai-solutions-consulting": {
 "t": "2026-11-29"
