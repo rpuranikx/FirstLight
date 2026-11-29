@@ -27,12 +27,18 @@ def _from_board(url: str) -> dict | None:
     return next((j for j in _board_cache[key] if tail and (tail in (j.get("url") or "") or j["id"].endswith(":" + tail))), None)
 
 
-def _from_page(url: str) -> str:
+def _from_page(url: str) -> tuple[str, dict]:
+    """Page text, plus the posting dates from its JobPosting data when it has them."""
     try:
         t = requests.get(url, headers=PAGE_UA, timeout=20).text
     except Exception:
-        return ""
-    return plain_text(re.sub(r"<(script|style|nav|footer)[^>]*>.*?</\1>", "", t, flags=re.S | re.I))
+        return "", {}
+    dates = {}
+    for field, key in (("datePosted", "posted"), ("validThrough", "valid_through")):
+        m = re.search(rf'"{field}"\s*:\s*"([0-9]{{4}}-[0-9]{{2}}-[0-9]{{2}})', t)
+        if m:
+            dates[key] = m.group(1)
+    return plain_text(re.sub(r"<(script|style|nav|footer)[^>]*>.*?</\1>", "", t, flags=re.S | re.I)), dates
 
 
 def describe(job: dict) -> dict:
@@ -46,7 +52,12 @@ def describe(job: dict) -> dict:
         j["pay_max"] = j.get("pay_max") or hit.get("pay_max")
         j["pay_ote"] = j.get("pay_ote") or hit.get("pay_ote")
     else:
-        j["description"] = _from_page(j.get("url")) or j.get("description", "")
+        text, dates = _from_page(j.get("url"))
+        j["description"] = text or j.get("description", "")
+        if dates.get("valid_through"):
+            j["valid_through"] = dates["valid_through"]
+        if dates.get("posted") and not j.get("posted"):
+            j["posted"] = dates["posted"]
         if not j.get("pay_max"):
             p = pay_from_text(j["description"])
             j["pay_max"], j["pay_ote"] = p["max"], p["ote"]
