@@ -1577,7 +1577,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-11-29",
-"last_run": "2026-11-29T15:17:53+00:00",
+"last_run": "2026-11-29T15:33:00+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -3721,6 +3721,11 @@
 "builtin:11814012": {
 "dup": "builtin:11823107",
 "t": "2026-11-26"
+},
+"builtin:11814486": {
+"drop": "asks 10+ years",
+"t": "2026-11-29",
+"tier": null
 },
 "builtin:11817606": {
 "t": "2026-11-26",
