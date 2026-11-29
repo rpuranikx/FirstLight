@@ -927,6 +927,7 @@
 "nebius|senior product manager inference platform": "2026-11-26",
 "nebius|senior solutions engineer gpu infrastructure": "2026-11-26",
 "nebius|solutions architect": "2026-11-26",
+"neo security|sales engineer chicago il": "2026-11-29",
 "neo tax|solutions engineer": "2026-11-26",
 "neon|delivery solutions architect oil gas": "2026-11-26",
 "neon|delivery solutions architect startups emerging enterprise": "2026-11-26",
@@ -1571,7 +1572,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-11-28",
-"last_run": "2026-11-29T00:39:53+00:00",
+"last_run": "2026-11-29T00:55:03+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5442,6 +5443,10 @@
 },
 "builtin:12594131": {
 "t": "2026-11-28"
+},
+"builtin:12595531": {
+"t": "2026-11-29",
+"tier": "stepping"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -11290,6 +11295,7 @@
 },
 "summary_buffer": [
 "\u2022 Sr. Solutions Architect at Digital Realty (up to $185k) <https://www.builtinchicago.org/job/sr-solutions-architect/12593849>",
-"\u2022 Founding Product Manager - US Remote at voize (up to $200k) <https://jobs.ashbyhq.com/voize/9aa32206-2cd9-4f2c-986a-dfe95220ec06>"
+"\u2022 Founding Product Manager - US Remote at voize (up to $200k) <https://jobs.ashbyhq.com/voize/9aa32206-2cd9-4f2c-986a-dfe95220ec06>",
+"\u2022 Sales Engineer - Chicago, IL at Neo Security Inc (pay not listed) <https://www.builtinchicago.org/job/sales-engineer-chicago-il/12595531>"
 ]
 }
