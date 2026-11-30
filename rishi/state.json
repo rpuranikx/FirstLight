@@ -404,6 +404,7 @@
 "crowdstrike|corporate sales engineer": "2026-11-26",
 "crowdstrike|federal sales engineer civilian remote dmv": "2026-11-26",
 "crowdstrike|regional sales engineer remote": "2026-11-26",
+"csaa insurance group|ai ml engineer remote": "2026-11-30",
 "csaa insurance group|data solutions architect remote": "2026-11-26",
 "csi|product manager applied ai": "2026-11-26",
 "csl|ai ml engineer": "2026-11-28",
@@ -469,6 +470,7 @@
 "dscout|senior product manager": "2026-11-26",
 "dynatrace|solutions engineer remote midwest": "2026-11-26",
 "echodyne|solutions engineer critical infrastructure": "2026-11-27",
+"eci software solutions|builder product manager ii": "2026-11-30",
 "elastic|senior solutions architect enterprise east presales": "2026-11-26",
 "elastic|senior solutions architect enterprise west presales": "2026-11-26",
 "elastic|senior solutions architect mid market west presales": "2026-11-26",
@@ -504,10 +506,12 @@
 "euna solutions|solutions consultant budget": "2026-11-26",
 "everbridge|enterprise sales engineer": "2026-11-26",
 "everbridge|senior solutions consultant": "2026-11-26",
+"evercommerce|everpro product manager": "2026-11-30",
 "eve|solutions architect ai intake": "2026-11-26",
 "exa|solutions architect us remote": "2026-11-26",
 "exa|support engineer paygo": "2026-11-26",
 "exein spa|senior forward deployed engineer": "2026-11-26",
+"experian|product manager healthcare platforms integrations": "2026-11-30",
 "fabric health|technical solutions engineer": "2026-11-26",
 "fabric|technical solutions engineer": "2026-11-26",
 "factory|solutions engineer enterprise central": "2026-11-26",
@@ -789,6 +793,8 @@
 "jeeves|senior product manager credit": "2026-11-26",
 "jerry|product manager 2x yc founder mentorship": "2026-11-26",
 "jerry|product manager in training yc cofounder ceo led": "2026-11-26",
+"jerry|senior product manager 2x yc founder mentorship": "2026-11-30",
+"jerry|senior product manager retention 5m to 50m users": "2026-11-30",
 "jfrog|senior technical project manager": "2026-11-26",
 "jfrog|solution architect new logo presales": "2026-11-26",
 "jfrog|strategic solution architect presales central": "2026-11-26",
@@ -1332,6 +1338,7 @@
 "spruce infotech|fusion technical consultant": "2026-11-26",
 "spruce systems|senior forward deployed engineer": "2026-11-26",
 "sprypoint|solutions architect ii": "2026-11-26",
+"sps commerce|product manager": "2026-11-30",
 "stacks|ai deployment strategist": "2026-11-26",
 "stacks|epm solution architect sales performance management north america west region": "2026-11-26",
 "stacks|solution architect epm north america": "2026-11-26",
@@ -1569,6 +1576,7 @@
 "wurl|solutions architect adtech": "2026-11-26",
 "wursta|digital workplace deployment engineer": "2026-11-26",
 "xealth|senior solutions consultant enterprise healthcare": "2026-11-26",
+"yipitdata|group product manager investor experience": "2026-11-30",
 "yugabyte|solutions engineer": "2026-11-26",
 "yugabyte|technical support engineer": "2026-11-26",
 "yurts|senior applied ml ai engineer": "2026-11-26",
@@ -1581,8 +1589,8 @@
 "zscaler|commercial sales engineer east": "2026-11-27",
 "zumper|product manager data": "2026-11-26"
 },
-"last_daily": "2026-11-29",
-"last_run": "2026-11-30T13:45:49+00:00",
+"last_daily": "2026-11-30",
+"last_run": "2026-11-30T14:00:57+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5255,6 +5263,11 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"builtin:12470258": {
+"drop": "asks 7+ years",
+"t": "2026-11-30",
+"tier": null
+},
 "builtin:12472233": {
 "t": "2026-11-27",
 "tier": "stepping"
@@ -5266,6 +5279,10 @@
 "builtin:12472370": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"builtin:12472676": {
+"t": "2026-11-30",
+"tier": "stepping"
 },
 "builtin:12474815": {
 "drop": "asks 15+ years",
@@ -5328,9 +5345,26 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"builtin:12487821": {
+"t": "2026-11-30",
+"tier": "stepping"
+},
+"builtin:12490132": {
+"t": "2026-11-30",
+"tier": "stepping"
+},
+"builtin:12491057": {
+"t": "2026-11-30",
+"tier": "stepping"
+},
 "builtin:12491451": {
 "drop": "needs active clearance",
 "t": "2026-11-26",
+"tier": null
+},
+"builtin:12491771": {
+"drop": "asks 13+ years",
+"t": "2026-11-30",
 "tier": null
 },
 "builtin:12492089": {
@@ -5340,6 +5374,10 @@
 "builtin:12493098": {
 "t": "2026-11-27",
 "tier": "ringer"
+},
+"builtin:12499362": {
+"t": "2026-11-30",
+"tier": "stepping"
 },
 "builtin:12503493": {
 "t": "2026-11-26",
@@ -5454,8 +5492,24 @@
 "builtin:12591607": {
 "t": "2026-11-28"
 },
+"builtin:12591610": {
+"dup": "builtin:12591849",
+"t": "2026-11-30"
+},
+"builtin:12591614": {
+"dup": "builtin:12591859",
+"t": "2026-11-30"
+},
 "builtin:12591848": {
 "t": "2026-11-28"
+},
+"builtin:12591849": {
+"t": "2026-11-30",
+"tier": "stepping"
+},
+"builtin:12591859": {
+"t": "2026-11-30",
+"tier": "stepping"
 },
 "builtin:12593389": {
 "t": "2026-11-28"
@@ -5479,6 +5533,15 @@
 "t": "2026-11-30"
 },
 "builtin:12602520": {
+"t": "2026-11-30",
+"tier": "stretch"
+},
+"builtin:12602661": {
+"drop": "contract/temp/part-time",
+"t": "2026-11-30",
+"tier": null
+},
+"builtin:12602757": {
 "t": "2026-11-30",
 "tier": "stretch"
 },
@@ -11372,9 +11435,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Field Engineer - Healthcare at SpaceX (up to $320k OTE) <https://boards.greenhouse.io/spacex/jobs/8946127002?gh_jid=8946127002>",
-"\u2022 Senior Cloud Security Automation & AI Engineer- Remote (Anywhere in the U.S.) at GuidePoint Security (pay not listed) <https://www.builtinchicago.org/job/senior-cloud-security-automation-ai-engineer-remote-anywhere-u-s/12602520>",
-"\u2022 Senior Sales Engineer, Enterprise at Armadin (pay not listed) <https://jobs.ashbyhq.com/armadin/afb209b9-94dc-47a5-a71a-108554913aa0>"
-]
+"summary_buffer": []
 }
