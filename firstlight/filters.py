@@ -27,8 +27,8 @@ DEFAULTS = {
 
 # Title families and the taste tier each lands in (job-taste-profile, 2026-11-23)
 FAMILIES = [
-    ("ringer", r"\b(solutions?|sales|pre-?sales|customer|value)\s+(engineer|architect|consultant)\b|"
-               r"\bsolutions? consultant\b|\bfield (solutions|sales) engineer\b"),
+    ("ringer", r"\b(solutions?|sales|pre-?sales|customer|value)\s+(engineer|architect)\b|"
+               r"\b(solutions?|pre-?sales|value|technical sales)\s+consultant\b|\bfield (solutions|sales) engineer\b"),
     ("stretch", r"\bforward[- ]deployed\b|\bapplied (ai|ml)\b|\bai engineer\b|\b(ml|ai|llm) (solutions|engineer)\b|"
                 r"\bassociate product manager\b|\bapm\b|\bdeployment strategist\b|\bagent engineer\b"),
     ("stepping", r"\bimplementation\b|\bdeployment engineer\b|\bintegrations?\s+engineer\b|\bonboarding engineer\b|"
@@ -43,7 +43,7 @@ FOREIGN = re.compile(r"\b(uk|united kingdom|london|dublin|ireland|germany|berlin
                      r"netherlands|spain|madrid|barcelona|lisbon|portugal|poland|warsaw|india|bangalore|bengaluru|"
                      r"hyderabad|singapore|sydney|melbourne|australia|tokyo|japan|toronto|vancouver|canada|"
                      r"mexico|brazil|são paulo|sao paulo|tel aviv|israel|emea|apac|latam|europe|stockholm|zurich|"
-                     r"switzerland|seoul|korea|dubai|uae|philippines|manila)\b", re.I)
+                     r"switzerland|seoul|korea|dubai|uae|philippines|manila|eu|dach|nordics|benelux)\b", re.I)
 # A "remote" job whose title names another US city is usually based there (RemoteOK tags
 # everything remote; "Senior Sales Engineer - Atlanta" isn't)
 US_CITY_TITLE = re.compile(r"[-–(,/|]\s*(atlanta|austin|boston|dallas|denver|houston|los angeles|la|miami|new york|nyc|"
