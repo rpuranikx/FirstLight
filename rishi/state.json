@@ -135,6 +135,7 @@
 "arize ai|senior ai product manager evals annotations": "2026-11-26",
 "arize ai|senior ai product manager observability": "2026-11-26",
 "arkestro|solutions consultant": "2026-11-27",
+"armadin|senior sales engineer enterprise": "2026-11-30",
 "aroa biosurgery limited|senior global product manager us": "2026-11-27",
 "asana|technical consultant": "2026-11-26",
 "ashby|mid market implementation specialist americas": "2026-11-26",
@@ -1581,7 +1582,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-11-29",
-"last_run": "2026-11-30T13:30:40+00:00",
+"last_run": "2026-11-30T13:45:49+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -1875,6 +1876,10 @@
 "ashby:apollo-graphql:f3c918e6-ac7f-4d9f-bc62-73a58b73ff4a": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"ashby:armadin:afb209b9-94dc-47a5-a71a-108554913aa0": {
+"dup": "ashby:armadin:afb209b9-94dc-47a5-a71a-108554913aa0",
+"t": "2026-11-30"
 },
 "ashby:assorthealth:85d0aabc-2f20-4ca7-bb87-be9f2bb5b750": {
 "t": "2026-11-26",
@@ -11369,6 +11374,7 @@
 },
 "summary_buffer": [
 "\u2022 Field Engineer - Healthcare at SpaceX (up to $320k OTE) <https://boards.greenhouse.io/spacex/jobs/8946127002?gh_jid=8946127002>",
-"\u2022 Senior Cloud Security Automation & AI Engineer- Remote (Anywhere in the U.S.) at GuidePoint Security (pay not listed) <https://www.builtinchicago.org/job/senior-cloud-security-automation-ai-engineer-remote-anywhere-u-s/12602520>"
+"\u2022 Senior Cloud Security Automation & AI Engineer- Remote (Anywhere in the U.S.) at GuidePoint Security (pay not listed) <https://www.builtinchicago.org/job/senior-cloud-security-automation-ai-engineer-remote-anywhere-u-s/12602520>",
+"\u2022 Senior Sales Engineer, Enterprise at Armadin (pay not listed) <https://jobs.ashbyhq.com/armadin/afb209b9-94dc-47a5-a71a-108554913aa0>"
 ]
 }
