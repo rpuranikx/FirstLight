@@ -1025,6 +1025,7 @@
 "okta|solutions engineer okta enterprise": "2026-11-26",
 "omada health|associate product manager data governance": "2026-11-26",
 "omnissa|solutions consultant federal system integrators fsi s": "2026-11-26",
+"onboarded|solutions engineer direct": "2026-12-01",
 "one model|pre sales solutions consultant workforce intelligence and ai impact us": "2026-12-01",
 "onebridge|ai ml presales solutions architect": "2026-11-26",
 "onebrief|group product manager": "2026-11-26",
@@ -1638,7 +1639,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-01T19:34:22+00:00",
+"last_run": "2026-12-01T19:49:31+00:00",
 "meh_buffer": [
 "\u2022 Full-timeThe best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned and reviewed like everything else they ship. From pull request to post-mortem, in one place.Open roles:- Senior Product Engineer (Incident Response) - remote, UTC-3 to UTC+3- Support Engineer (DevTools & AI Reliability) - remote US, Eastern time zoneAll roles, compensation and applications: https://jobs.ashbyhq.com/checkly?utm_source=hn at Checkly (pay not listed) <https://news.ycombinator.com/item?id=50717885>",
 "\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>",
@@ -5903,6 +5904,10 @@
 "tier": "ringer"
 },
 "builtin:12696267": {
+"t": "2026-12-01",
+"tier": "ringer"
+},
+"builtin:12699601": {
 "t": "2026-12-01",
 "tier": "ringer"
 },
@@ -11910,6 +11915,7 @@
 "summary_buffer": [
 "\u2022 Solutions Consultant at Prolaio (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/12687437>",
 "\u2022 Solutions Architect for Automotive at Canonical (pay not listed) <https://www.builtinchicago.org/job/solutions-architect-automotive/12695636>",
-"\u2022 Solutions Engineer at Clearstory (pay not listed) <https://www.builtinchicago.org/job/solutions-engineer/12696267>"
+"\u2022 Solutions Engineer at Clearstory (pay not listed) <https://www.builtinchicago.org/job/solutions-engineer/12696267>",
+"\u2022 Solutions Engineer, Direct at Onboarded (pay not listed) <https://www.builtinchicago.org/job/solutions-engineer-direct/12699601>"
 ]
 }
