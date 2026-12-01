@@ -983,6 +983,7 @@
 "neurohire|forward deployed engineer": "2026-11-26",
 "newcode ai|forward deployed engineer": "2026-11-26",
 "nice|forward deployed engineer": "2026-11-26",
+"nielsen company|technical account manager ii": "2026-12-01",
 "nimble storage|advanced deployment technical consultant": "2026-11-26",
 "nimble storage|hpc technical consultant onsite lanl los alamos nm": "2026-11-26",
 "nimble storage|na a ps presales solution architect": "2026-11-26",
@@ -1633,10 +1634,11 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-01T18:03:19+00:00",
+"last_run": "2026-12-01T18:18:29+00:00",
 "meh_buffer": [
 "\u2022 Full-timeThe best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned and reviewed like everything else they ship. From pull request to post-mortem, in one place.Open roles:- Senior Product Engineer (Incident Response) - remote, UTC-3 to UTC+3- Support Engineer (DevTools & AI Reliability) - remote US, Eastern time zoneAll roles, compensation and applications: https://jobs.ashbyhq.com/checkly?utm_source=hn at Checkly (pay not listed) <https://news.ycombinator.com/item?id=50717885>",
-"\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>"
+"\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>",
+"\u2022 Technical Account Manager II at The Nielsen Company (pay not listed) <https://weworkremotely.com/remote-jobs/the-nielsen-company-technical-account-manager-ii>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -11840,6 +11842,10 @@
 "wwr:https://weworkremotely.com/remote-jobs/tebra-senior-product-manager": {
 "t": "2026-11-26",
 "tier": "stepping"
+},
+"wwr:https://weworkremotely.com/remote-jobs/the-nielsen-company-technical-account-manager-ii": {
+"t": "2026-12-01",
+"tier": "meh"
 },
 "wwr:https://weworkremotely.com/remote-jobs/unify-dots-power-bi-technical-consultant": {
 "t": "2026-11-26",
