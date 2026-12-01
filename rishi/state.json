@@ -1521,6 +1521,7 @@
 "truemed|senior ai engineer": "2026-11-26",
 "trustlayer|forward deployed engineer": "2026-11-26",
 "trustlayer|technical product manager designer": "2026-11-26",
+"turnitin|technical project manager technical support eastern time zone usa remote": "2026-12-01",
 "twilio|personalized support engineer 2": "2026-11-26",
 "twilio|technical account manager": "2026-11-26",
 "twilio|technical account manager 3": "2026-11-26",
@@ -1643,7 +1644,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-01T20:50:13+00:00",
+"last_run": "2026-12-01T21:05:23+00:00",
 "meh_buffer": [
 "\u2022 Full-timeThe best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned and reviewed like everything else they ship. From pull request to post-mortem, in one place.Open roles:- Senior Product Engineer (Incident Response) - remote, UTC-3 to UTC+3- Support Engineer (DevTools & AI Reliability) - remote US, Eastern time zoneAll roles, compensation and applications: https://jobs.ashbyhq.com/checkly?utm_source=hn at Checkly (pay not listed) <https://news.ycombinator.com/item?id=50717885>",
 "\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>",
@@ -11924,6 +11925,10 @@
 "t": "2026-12-01",
 "tier": "meh"
 },
+"wwr:https://weworkremotely.com/remote-jobs/turnitin-llc-technical-project-manager-technical-support-eastern-time-zone-usa-remote": {
+"t": "2026-12-01",
+"tier": "stepping"
+},
 "wwr:https://weworkremotely.com/remote-jobs/unify-dots-power-bi-technical-consultant": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -11957,6 +11962,7 @@
 "\u2022 Senior Applied AI/ML Scientist at Sprout Social (up to $277k) <https://sproutsocial.com/careers/open-positions/8226450/?gh_jid=8226450>",
 "\u2022 Senior Solutions Engineer, Enterprise at Darktrace (pay not listed) <https://www.builtinchicago.org/job/senior-solutions-engineer-enterprise/12310505>",
 "\u2022 Enterprise Sales Engineer - SLED at Datadog (up to $157k) <https://careers.datadoghq.com/detail/8413903/?gh_jid=8413903>",
-"\u2022 Inside Sales Engineer at Kelvion (pay not listed) <https://www.builtinchicago.org/job/inside-sales-engineer/12704851>"
+"\u2022 Inside Sales Engineer at Kelvion (pay not listed) <https://www.builtinchicago.org/job/inside-sales-engineer/12704851>",
+"\u2022 Technical Project Manager \u2013 Technical Support, Eastern Time Zone (USA Remote) at Turnitin, LLC (up to $126k) <https://weworkremotely.com/remote-jobs/turnitin-llc-technical-project-manager-technical-support-eastern-time-zone-usa-remote>"
 ]
 }
