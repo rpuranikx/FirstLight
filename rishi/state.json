@@ -110,6 +110,7 @@
 "altruist|senior solutions engineer enterprise": "2026-11-26",
 "ambient ai|senior sales engineer": "2026-11-26",
 "ambrook|product manager fintech": "2026-11-26",
+"american express global business travel|product manager": "2026-12-01",
 "amplitude|senior sales engineer enterprise": "2026-11-26",
 "analyte health|senior growth product manager lab testing": "2026-11-30",
 "andromeda andromeda ai|deployment engineer": "2026-11-26",
@@ -1617,7 +1618,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-11-30",
-"last_run": "2026-12-01T08:57:30+00:00",
+"last_run": "2026-12-01T09:12:39+00:00",
 "meh_buffer": [
 "\u2022 Technical Account Manager at BeyondTrust (pay not listed) <https://weworkremotely.com/remote-jobs/beyondtrust-technical-account-manager>"
 ],
@@ -5736,6 +5737,20 @@
 "drop": "asks 13+ years",
 "t": "2026-12-01",
 "tier": null
+},
+"builtin:12628878": {
+"drop": "asks 7+ years",
+"t": "2026-12-01",
+"tier": null
+},
+"builtin:12628958": {
+"drop": "asks 6+ years",
+"t": "2026-12-01",
+"tier": null
+},
+"builtin:12628964": {
+"t": "2026-12-01",
+"tier": "stepping"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -11667,6 +11682,7 @@
 "\u2022 Sales Engineer at GLOBO (pay not listed) <https://www.builtinchicago.org/job/sales-engineer/12623955>",
 "\u2022 Solutions Engineer at Ceribell (up to $130k) <https://www.builtinchicago.org/job/solutions-engineer/12625210>",
 "\u2022 Senior Product Manager - AI Infrastructure at Microsoft (up to $261k) <https://www.builtinchicago.org/job/senior-product-manager-ai-infrastructure/10921118>",
-"\u2022 Forward Deployed Engineer at Quadric (up to $230k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12222809>"
+"\u2022 Forward Deployed Engineer at Quadric (up to $230k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12222809>",
+"\u2022 Product Manager at American Express Global Business Travel (up to $203k) <https://www.builtinchicago.org/job/product-manager/12628964>"
 ]
 }
