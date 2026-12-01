@@ -114,6 +114,7 @@
 "analyte health|senior growth product manager lab testing": "2026-11-30",
 "andromeda andromeda ai|deployment engineer": "2026-11-26",
 "anduril|technical program manager security outcomes": "2026-11-26",
+"anecdotes|solutions engineer": "2026-12-01",
 "anomali|senior pre sales solutions engineer siem security analytics cti central west": "2026-11-26",
 "anomali|senior technical account manager siem security analytics us remote": "2026-11-26",
 "anrok|product manager file and remit": "2026-11-26",
@@ -1187,7 +1188,9 @@
 "sage integration holdings|solutions architect": "2026-11-26",
 "sailpoint|it product manager": "2026-11-26",
 "sailthru|product manager growth strategy": "2026-11-26",
+"salesforce|applied ai architect customer enablement strategic operations": "2026-12-01",
 "salesforce|senior technical consultant informatica mdm": "2026-11-26",
+"salesforce|solution engineer pre sales all levels": "2026-12-01",
 "sambanova systems|forward deployment engineer": "2026-11-26",
 "samsara|ai engineer customer success": "2026-11-26",
 "samsara|associate sales engineer se desk mexico": "2026-11-26",
@@ -1607,7 +1610,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-11-30",
-"last_run": "2026-12-01T01:07:46+00:00",
+"last_run": "2026-12-01T01:22:52+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5246,6 +5249,10 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"builtin:12454670": {
+"t": "2026-12-01",
+"tier": "stretch"
+},
 "builtin:12455877": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -5644,12 +5651,20 @@
 "t": "2026-12-01",
 "tier": null
 },
+"builtin:12619506": {
+"t": "2026-12-01",
+"tier": "ringer"
+},
 "builtin:3415359": {
 "t": "2026-11-27",
 "tier": "ringer"
 },
 "builtin:7120339": {
 "t": "2026-11-26",
+"tier": "ringer"
+},
+"builtin:7708648": {
+"t": "2026-12-01",
 "tier": "ringer"
 },
 "builtin:8159068": {
@@ -11560,13 +11575,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 IDP Implementation Engineer (Remote) at CrowdStrike (up to $140k) <https://www.builtinchicago.org/job/idp-implementation-engineer-remote/12613579>",
-"\u2022 Senior Software Engineer, Applied AI at Energy Vault (pay not listed) <https://www.builtinchicago.org/job/senior-software-engineer-applied-ai/12614173>",
-"\u2022 Forward Deployed Engineer (Implementation Engineering) at Harness (up to $200k) <https://www.harness.io/company/jobs/apply?gh_jid=5249738007&gh_jid=5249738007>",
-"\u2022 Senior Solutions Engineer- US at DataDome (pay not listed) <https://www.builtinchicago.org/job/senior-solutions-engineer-us/12037276>",
-"\u2022 Senior Solutions Architect at Harvey (up to $247k OTE) <https://jobs.ashbyhq.com/harvey/bf9dffdb-be7e-40b0-a8cb-8073a6fa02a1>",
-"\u2022 Product Manager - Audit Technology at Plante Moran (up to $206k) <https://www.builtinchicago.org/job/product-manager-audit-technology/10941855>",
-"\u2022 Developer, AI Solutions at 11:11 Systems (up to $126k) <https://www.builtinchicago.org/job/developer-ai-solutions/12422425>"
-]
+"summary_buffer": []
 }
