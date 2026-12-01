@@ -7,7 +7,7 @@
 "jobs.generalcatalyst.com": 1796131007,
 "jobs.ggvc.com": 1795689884,
 "jobs.headline.com": 1796129336,
-"jobs.hydeparkvp.com": 1795694259,
+"jobs.hydeparkvp.com": 1796132895,
 "jobs.insightpartners.com": 1796135006,
 "jobs.khoslaventures.com": 1796127744,
 "jobs.lererhippeau.com": 1796006492,
@@ -1332,6 +1332,7 @@
 "spacex|field engineer life sciences": "2026-11-30",
 "spacex|forward deployed engineer": "2026-11-30",
 "sparetech|product manager forward deployed ai": "2026-11-26",
+"specterops|sales engineer federal": "2026-12-01",
 "spellbook|solutions engineer": "2026-11-26",
 "sphere|senior platform implementation engineer": "2026-11-26",
 "spindle ai spindle ai|account solution engineer enterprise nonprofit team": "2026-11-26",
@@ -1622,7 +1623,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-01T15:46:43+00:00",
+"last_run": "2026-12-01T16:01:51+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5781,6 +5782,11 @@
 "t": "2026-12-01",
 "tier": null
 },
+"builtin:12667815": {
+"drop": "needs active clearance",
+"t": "2026-12-01",
+"tier": null
+},
 "builtin:3415359": {
 "t": "2026-11-27",
 "tier": "ringer"
@@ -6185,6 +6191,9 @@
 "getro-1124:99696604": {
 "dup": "ashby:teleskope:0afb1aa8-27b0-4ed9-820b-046d73fc2e4f",
 "t": "2026-11-26"
+},
+"getro-112:101544757": {
+"t": "2026-12-01"
 },
 "getro-112:81876016": {
 "dup": "greenhouse:fourkites:7984869",
@@ -10824,6 +10833,10 @@
 "t": "2026-11-26",
 "tier": "stretch"
 },
+"greenhouse:specterops:8966980002": {
+"t": "2026-12-01",
+"tier": "ringer"
+},
 "greenhouse:spothero:8359380": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -11741,6 +11754,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Sales Engineer (Must live in OH, KY, TN) at GEA Group (up to $115k) <https://www.builtinchicago.org/job/south-east-sales-engineer/12371701>"
+"\u2022 Sales Engineer (Must live in OH, KY, TN) at GEA Group (up to $115k) <https://www.builtinchicago.org/job/south-east-sales-engineer/12371701>",
+"\u2022 Sales Engineer-Federal at SpecterOps (up to $260k OTE) <https://job-boards.greenhouse.io/specterops/jobs/8966980002>"
 ]
 }
