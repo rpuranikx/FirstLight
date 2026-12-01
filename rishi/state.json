@@ -12,7 +12,7 @@
 "jobs.khoslaventures.com": 1796127744,
 "jobs.lererhippeau.com": 1796006492,
 "jobs.menlovc.com": 1796134895,
-"jobs.primary.vc": 1796127898,
+"jobs.primary.vc": 1796133713,
 "jobs.thrivecap.com": 1796127744,
 "jobs.uncorkcapital.com": 1796133413
 },
@@ -866,6 +866,7 @@
 "legion security|sales engineer": "2026-11-26",
 "legion technologies|senior solutions consultant": "2026-11-27",
 "legion|senior solutions consultant": "2026-11-26",
+"legrand|field sales engineer": "2026-12-01",
 "leolabs|radar product manager": "2026-11-26",
 "leolabs|software product manager": "2026-11-26",
 "letter ai|sales engineer": "2026-11-26",
@@ -1626,7 +1627,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-01T16:17:16+00:00",
+"last_run": "2026-12-01T16:32:16+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5840,6 +5841,20 @@
 },
 "builtin:12669157": {
 "t": "2026-12-01"
+},
+"builtin:12670797": {
+"drop": "asks 7+ years",
+"t": "2026-12-01",
+"tier": null
+},
+"builtin:12670799": {
+"t": "2026-12-01",
+"tier": "ringer"
+},
+"builtin:12670808": {
+"drop": "asks 8+ years",
+"t": "2026-12-01",
+"tier": null
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -11812,6 +11827,7 @@
 "\u2022 Sales Engineer-Federal at SpecterOps (up to $260k OTE) <https://job-boards.greenhouse.io/specterops/jobs/8966980002>",
 "\u2022 Delivery Solutions Architect - Healthcare & Life Sciences at Databricks (up to $248k) <https://www.builtinchicago.org/job/delivery-solutions-architect-healthcare-life-sciences/12669093>",
 "\u2022 Delivery Solutions Architect - High-Tech & Manufacturing at Databricks (up to $248k) <https://www.builtinchicago.org/job/delivery-solutions-architect-high-tech-manufacturing/12669071>",
-"\u2022 Delivery Solutions Architect - Digital Native Business at Databricks (up to $248k) <https://www.builtinchicago.org/job/delivery-solutions-architect-digital-native-business/12669072>"
+"\u2022 Delivery Solutions Architect - Digital Native Business at Databricks (up to $248k) <https://www.builtinchicago.org/job/delivery-solutions-architect-digital-native-business/12669072>",
+"\u2022 Field Sales Engineer at Legrand (pay not listed) <https://www.builtinchicago.org/job/field-sales-engineer/12670799>"
 ]
 }
