@@ -434,6 +434,7 @@
 "cyera|solution architect agentic security": "2026-11-26",
 "cyera|solution architect identity security gsi us": "2026-11-26",
 "cyera|solutions architect dlp octo": "2026-11-26",
+"darktrace|senior solutions engineer enterprise": "2026-12-01",
 "dash0|enterprise solutions engineer west coast": "2026-11-26",
 "databricks|applied ai architect": "2026-11-26",
 "databricks|delivery solutions architect": "2026-11-26",
@@ -455,6 +456,7 @@
 "databricks|specialist solutions architect azure infrastructure ai platform": "2026-11-26",
 "datadog|enterprise sales engineer germany": "2026-11-26",
 "datadog|enterprise sales engineer rockies": "2026-11-26",
+"datadog|enterprise sales engineer sled": "2026-12-01",
 "datadog|mid market sales engineer": "2026-11-26",
 "datadog|product solutions architect finops": "2026-11-26",
 "datadog|senior partner solutions architect pan emea gsi": "2026-11-26",
@@ -845,6 +847,7 @@
 "keeper security|senior product manager consumer b2c": "2026-11-26",
 "keeper security|senior technical product manager privileged access management pam": "2026-11-26",
 "keeper security|senior technical program manager privileged access management": "2026-11-26",
+"kelvion|inside sales engineer": "2026-12-01",
 "kev group|solutions engineer": "2026-11-26",
 "keycard|product manager growth developer experience": "2026-11-26",
 "keyfactor|senior solutions consultant": "2026-11-26",
@@ -1640,7 +1643,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-01T20:19:51+00:00",
+"last_run": "2026-12-01T20:35:12+00:00",
 "meh_buffer": [
 "\u2022 Full-timeThe best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned and reviewed like everything else they ship. From pull request to post-mortem, in one place.Open roles:- Senior Product Engineer (Incident Response) - remote, UTC-3 to UTC+3- Support Engineer (DevTools & AI Reliability) - remote US, Eastern time zoneAll roles, compensation and applications: https://jobs.ashbyhq.com/checkly?utm_source=hn at Checkly (pay not listed) <https://news.ycombinator.com/item?id=50717885>",
 "\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>",
@@ -4681,6 +4684,10 @@
 "dup": "ashby:propel:8583576c-0768-414f-960d-b85408ff316a",
 "t": "2026-11-26"
 },
+"builtin:12310505": {
+"t": "2026-12-01",
+"tier": "ringer"
+},
 "builtin:12312053": {
 "t": "2026-11-26",
 "tier": "stretch"
@@ -5923,6 +5930,15 @@
 "drop": "asks 6+ years",
 "t": "2026-12-01",
 "tier": null
+},
+"builtin:12704179": {
+"drop": "asks 6+ years",
+"t": "2026-12-01",
+"tier": null
+},
+"builtin:12704851": {
+"t": "2026-12-01",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -10434,6 +10450,10 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"greenhouse:datadog:8413903": {
+"t": "2026-12-01",
+"tier": "ringer"
+},
 "greenhouse:descope:4519619009": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -11934,6 +11954,9 @@
 "\u2022 Solutions Architect for Automotive at Canonical (pay not listed) <https://www.builtinchicago.org/job/solutions-architect-automotive/12695636>",
 "\u2022 Solutions Engineer at Clearstory (pay not listed) <https://www.builtinchicago.org/job/solutions-engineer/12696267>",
 "\u2022 Solutions Engineer, Direct at Onboarded (pay not listed) <https://www.builtinchicago.org/job/solutions-engineer-direct/12699601>",
-"\u2022 Senior Applied AI/ML Scientist at Sprout Social (up to $277k) <https://sproutsocial.com/careers/open-positions/8226450/?gh_jid=8226450>"
+"\u2022 Senior Applied AI/ML Scientist at Sprout Social (up to $277k) <https://sproutsocial.com/careers/open-positions/8226450/?gh_jid=8226450>",
+"\u2022 Senior Solutions Engineer, Enterprise at Darktrace (pay not listed) <https://www.builtinchicago.org/job/senior-solutions-engineer-enterprise/12310505>",
+"\u2022 Enterprise Sales Engineer - SLED at Datadog (up to $157k) <https://careers.datadoghq.com/detail/8413903/?gh_jid=8413903>",
+"\u2022 Inside Sales Engineer at Kelvion (pay not listed) <https://www.builtinchicago.org/job/inside-sales-engineer/12704851>"
 ]
 }
