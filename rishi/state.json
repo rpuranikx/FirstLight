@@ -1621,7 +1621,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-01T15:01:14+00:00",
+"last_run": "2026-12-01T15:16:20+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5768,6 +5768,11 @@
 },
 "builtin:12653318": {
 "drop": "needs active clearance",
+"t": "2026-12-01",
+"tier": null
+},
+"builtin:12661103": {
+"drop": "asks 7+ years",
 "t": "2026-12-01",
 "tier": null
 },
