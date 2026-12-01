@@ -1548,6 +1548,7 @@
 "verkada|enterprise solutions engineer northcentral corp": "2026-11-26",
 "verta|sales executive applied ai cloudera": "2026-11-26",
 "verta|senior solutions engineer federal civilian": "2026-11-26",
+"vertex|forward deployed engineer": "2026-12-01",
 "vesta|product manager": "2026-11-26",
 "vetcove|senior product manager": "2026-11-26",
 "vikingcloud|sales engineer": "2026-11-27",
@@ -1611,7 +1612,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-11-30",
-"last_run": "2026-12-01T03:39:28+00:00",
+"last_run": "2026-12-01T03:54:28+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5675,6 +5676,20 @@
 "drop": "asks 12+ years",
 "t": "2026-12-01",
 "tier": null
+},
+"builtin:12623101": {
+"drop": "asks 7+ years",
+"t": "2026-12-01",
+"tier": null
+},
+"builtin:12623178": {
+"drop": "needs active clearance",
+"t": "2026-12-01",
+"tier": null
+},
+"builtin:12623542": {
+"t": "2026-12-01",
+"tier": "stretch"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -11597,6 +11612,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Fraud Analytics- AI Engineer - Senior Associate at PwC (up to $202k) <https://www.builtinchicago.org/job/fraud-analytics-ai-engineer-senior-associate/12620976>"
+"\u2022 Fraud Analytics- AI Engineer - Senior Associate at PwC (up to $202k) <https://www.builtinchicago.org/job/fraud-analytics-ai-engineer-senior-associate/12620976>",
+"\u2022 Forward Deployed Engineer at Vertex, Inc. (up to $157k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12623542>"
 ]
 }
