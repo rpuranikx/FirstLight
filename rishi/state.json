@@ -1250,6 +1250,7 @@
 "sentinelone|technical program manager product technology strategic partnerships": "2026-11-26",
 "sequencing|senior consumer product manager growth": "2026-11-26",
 "serious development|product manager healthcare hybrid accepting applications from mid west and east coast states usa only": "2026-11-26",
+"sermo|forward deployed ai engineer delivery and operations": "2026-12-01",
 "servicetitan|associate solutions architect": "2026-11-26",
 "servicetrade|senior solution consultant finance solutions": "2026-11-26",
 "sharp performance|field implementation specialist": "2026-11-26",
@@ -1629,7 +1630,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-01T17:02:48+00:00",
+"last_run": "2026-12-01T17:17:47+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5857,6 +5858,10 @@
 "drop": "asks 8+ years",
 "t": "2026-12-01",
 "tier": null
+},
+"builtin:12677014": {
+"t": "2026-12-01",
+"tier": "stretch"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -11843,6 +11848,7 @@
 "\u2022 Delivery Solutions Architect - Digital Native Business at Databricks (up to $248k) <https://www.builtinchicago.org/job/delivery-solutions-architect-digital-native-business/12669072>",
 "\u2022 Field Sales Engineer at Legrand (pay not listed) <https://www.builtinchicago.org/job/field-sales-engineer/12670799>",
 "\u2022 Solution Architect, Revenue Strategy Planning (Anaplan) at Okta (up to $181k) <https://www.okta.com/company/careers/opportunity/8431564?gh_jid=8431564>",
-"\u2022 Remote (US)*Thinkwell (https://thinkwell-ai.online) is an early-stage AI consulting and IT services company working on Generative AI, LLMs, autonomous agents, intelligent automation, and custom software solutions.We're seeking mid-level and senior-level professionals for three positions:*1. AI Engineer:* Python, LLMs, Generative AI, AI agents, API integrations, and intelligent automation.*2. Full-Stack Developer:* JavaScript/TypeScript, React, Node.js or Python, databases, APIs, and web application development.*3. Business Development Specialist:* Client acquisition, market research, sales, partnerships, and business growth in AI and IT services.*Location:* Remote \u2013 United States only at *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists (pay not listed) <https://news.ycombinator.com/item?id=50717205>"
+"\u2022 Remote (US)*Thinkwell (https://thinkwell-ai.online) is an early-stage AI consulting and IT services company working on Generative AI, LLMs, autonomous agents, intelligent automation, and custom software solutions.We're seeking mid-level and senior-level professionals for three positions:*1. AI Engineer:* Python, LLMs, Generative AI, AI agents, API integrations, and intelligent automation.*2. Full-Stack Developer:* JavaScript/TypeScript, React, Node.js or Python, databases, APIs, and web application development.*3. Business Development Specialist:* Client acquisition, market research, sales, partnerships, and business growth in AI and IT services.*Location:* Remote \u2013 United States only at *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists (pay not listed) <https://news.ycombinator.com/item?id=50717205>",
+"\u2022 Forward Deployed AI Engineer, Delivery and Operations at Sermo (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-ai-engineer-delivery-and-operations/12677014>"
 ]
 }
