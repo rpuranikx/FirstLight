@@ -248,6 +248,7 @@
 "camunda|technical account manager usa": "2026-11-26",
 "candex|account executive programs solution consultant tech bkgd desired": "2026-11-26",
 "candex|product manager": "2026-11-26",
+"canonical|solutions architect for automotive": "2026-12-01",
 "capital one|product manager consumer and developer experience": "2026-11-26",
 "capital one|senior manager product manager risk management compliance and ethics": "2026-11-26",
 "capital technology group|solutions architect": "2026-11-26",
@@ -1635,7 +1636,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-01T19:04:01+00:00",
+"last_run": "2026-12-01T19:19:12+00:00",
 "meh_buffer": [
 "\u2022 Full-timeThe best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned and reviewed like everything else they ship. From pull request to post-mortem, in one place.Open roles:- Senior Product Engineer (Incident Response) - remote, UTC-3 to UTC+3- Support Engineer (DevTools & AI Reliability) - remote US, Eastern time zoneAll roles, compensation and applications: https://jobs.ashbyhq.com/checkly?utm_source=hn at Checkly (pay not listed) <https://news.ycombinator.com/item?id=50717885>",
 "\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>",
@@ -5889,6 +5890,10 @@
 "drop": "asks 11+ years",
 "t": "2026-12-01",
 "tier": null
+},
+"builtin:12695636": {
+"t": "2026-12-01",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -11892,6 +11897,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Solutions Consultant at Prolaio (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/12687437>"
+"\u2022 Solutions Consultant at Prolaio (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/12687437>",
+"\u2022 Solutions Architect for Automotive at Canonical (pay not listed) <https://www.builtinchicago.org/job/solutions-architect-automotive/12695636>"
 ]
 }
