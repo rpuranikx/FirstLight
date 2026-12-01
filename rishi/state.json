@@ -1116,6 +1116,7 @@
 "project44|senior forward deployed engineer": "2026-11-26",
 "project44|senior project manager software implementation": "2026-11-26",
 "prolaio|implementation engineer": "2026-11-26",
+"prolaio|solutions consultant": "2026-12-01",
 "propel|forward deployed product manager": "2026-11-26",
 "proscia|senior implementation engineer": "2026-11-26",
 "protagona|presales solutions architect": "2026-11-26",
@@ -1634,7 +1635,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-01T18:18:29+00:00",
+"last_run": "2026-12-01T18:33:39+00:00",
 "meh_buffer": [
 "\u2022 Full-timeThe best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned and reviewed like everything else they ship. From pull request to post-mortem, in one place.Open roles:- Senior Product Engineer (Incident Response) - remote, UTC-3 to UTC+3- Support Engineer (DevTools & AI Reliability) - remote US, Eastern time zoneAll roles, compensation and applications: https://jobs.ashbyhq.com/checkly?utm_source=hn at Checkly (pay not listed) <https://news.ycombinator.com/item?id=50717885>",
 "\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>",
@@ -5877,6 +5878,15 @@
 },
 "builtin:12679545": {
 "drop": "needs active clearance",
+"t": "2026-12-01",
+"tier": null
+},
+"builtin:12687437": {
+"t": "2026-12-01",
+"tier": "ringer"
+},
+"builtin:12687687": {
+"drop": "asks 11+ years",
 "t": "2026-12-01",
 "tier": null
 },
@@ -11248,6 +11258,9 @@
 "hn:50718427": {
 "t": "2026-12-01"
 },
+"hn:50718784": {
+"t": "2026-12-01"
+},
 "lever:CollectlyInc:3970db26-a1e3-4312-84cc-9b93f84b880b": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -11575,6 +11588,9 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"wwr:https://weworkremotely.com/remote-jobs/anthropic-field-engineer-data-center-design-and-engineering": {
+"t": "2026-12-01"
+},
 "wwr:https://weworkremotely.com/remote-jobs/apollo-graphql-senior-solution-engineer-pre-sales": {
 "dup": "ashby:apollo-graphql:f3c918e6-ac7f-4d9f-bc62-73a58b73ff4a",
 "t": "2026-11-26"
@@ -11643,6 +11659,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/collibra-senior-federal-enterprise-solution-architect": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"wwr:https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-west": {
+"t": "2026-12-01"
 },
 "wwr:https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-west-region": {
 "t": "2026-11-26",
@@ -11872,5 +11891,7 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Solutions Consultant at Prolaio (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/12687437>"
+]
 }
