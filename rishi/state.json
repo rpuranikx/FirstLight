@@ -5,7 +5,7 @@
 "jobs.craftventures.com": 1796216758,
 "jobs.foundrygroup.com": 1795700638,
 "jobs.generalcatalyst.com": 1796216758,
-"jobs.ggvc.com": 1796217304,
+"jobs.ggvc.com": 1796217829,
 "jobs.headline.com": 1796215384,
 "jobs.hydeparkvp.com": 1796132895,
 "jobs.insightpartners.com": 1796218672,
@@ -408,6 +408,7 @@
 "cresta|senior forward deployed engineer ai agent": "2026-11-26",
 "cresta|solutions architect": "2026-11-26",
 "crewai|forward deployed engineer east coast based": "2026-11-26",
+"cribl|customer success engineer northeast": "2026-12-02",
 "cribl|customer success engineer west": "2026-12-01",
 "cribl|customer success engineer west region": "2026-11-26",
 "cribl|partner solutions engineer southern europe": "2026-11-26",
@@ -1408,6 +1409,7 @@
 "spotnana technology|forward deployed engineer": "2026-11-26",
 "spoton|product manager owner experiences": "2026-12-02",
 "sprinklr|senior solutions consultant": "2026-11-26",
+"sprout social|gtm ai engineer": "2026-12-02",
 "sprout social|senior applied ai ml scientist": "2026-12-01",
 "spruce infotech|fusion technical consultant": "2026-11-26",
 "spruce systems|senior forward deployed engineer": "2026-11-26",
@@ -1673,8 +1675,10 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T15:16:28+00:00",
-"meh_buffer": [],
+"last_run": "2026-12-02T15:31:51+00:00",
+"meh_buffer": [
+"\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>"
+],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
 "t": "2026-11-26",
@@ -10573,6 +10577,10 @@
 "t": "2026-12-01",
 "tier": "meh"
 },
+"greenhouse:cribl:6274174004": {
+"t": "2026-12-02",
+"tier": "meh"
+},
 "greenhouse:databricks:6049142002": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -11195,6 +11203,10 @@
 },
 "greenhouse:sproutsocial:8226450": {
 "t": "2026-12-01",
+"tier": "stretch"
+},
+"greenhouse:sproutsocial:8400299": {
+"t": "2026-12-02",
 "tier": "stretch"
 },
 "greenhouse:startree:6264827004": {
@@ -12173,6 +12185,7 @@
 "\u2022 EA- Forward Deployed Engineer at Bonterra (pay not listed) <https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/Remote-United-States/EA--Forward-Deployed-Engineer_R2026-0490>",
 "\u2022 Senior Softwar Engineer -  Forward Deployed Engineering at Camunda (up to $244k) <https://jobs.ashbyhq.com/camunda/cf392895-1917-4b44-94ef-2d22277c4b57>",
 "\u2022 Senior Solutions Engineer | West Coast - Remote at n8n (up to $295k) <https://jobs.ashbyhq.com/n8n/124a2198-cd7f-4df8-8a55-b648a8601d85>",
-"\u2022 Senior Value Engineer \u2014 Federal at Celonis (pay not listed) <https://job-boards.greenhouse.io/celonis/jobs/7823937003?gh_jid=7823937003>"
+"\u2022 Senior Value Engineer \u2014 Federal at Celonis (pay not listed) <https://job-boards.greenhouse.io/celonis/jobs/7823937003?gh_jid=7823937003>",
+"\u2022 GTM AI Engineer at Sprout Social (up to $223k) <https://sproutsocial.com/careers/open-positions/8400299/?gh_jid=8400299>"
 ]
 }
