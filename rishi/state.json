@@ -840,6 +840,7 @@
 "jpmorganchase|applied ai ml senior associate": "2026-11-26",
 "jpmorganchase|assessments exercises cybersecurity solutions engineer": "2026-11-26",
 "jpmorganchase|client solutions architect payments vice president": "2026-11-26",
+"jpmorganchase|product manager data strategy ai solutions payments vice president": "2026-12-02",
 "jpmorganchase|technical project manager iii applied ai": "2026-11-26",
 "jumio|sales solutions engineer": "2026-11-26",
 "jumpcloud|sales engineer united states": "2026-11-26",
@@ -1664,7 +1665,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-02T06:41:06+00:00",
+"last_run": "2026-12-02T06:56:05+00:00",
 "meh_buffer": [
 "\u2022 Full-timeThe best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned and reviewed like everything else they ship. From pull request to post-mortem, in one place.Open roles:- Senior Product Engineer (Incident Response) - remote, UTC-3 to UTC+3- Support Engineer (DevTools & AI Reliability) - remote US, Eastern time zoneAll roles, compensation and applications: https://jobs.ashbyhq.com/checkly?utm_source=hn at Checkly (pay not listed) <https://news.ycombinator.com/item?id=50717885>",
 "\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>",
@@ -6046,6 +6047,10 @@
 },
 "builtin:12733489": {
 "t": "2026-12-02"
+},
+"builtin:12734333": {
+"t": "2026-12-02",
+"tier": "stretch"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12105,6 +12110,7 @@
 "\u2022 Senior Solutions Engineer | East Coast/Central - Remote at n8n (up to $295k) <https://www.builtinchicago.org/job/senior-solutions-engineer-east-coast-central-remote/12733317>",
 "\u2022 Commercial Sales Engineer - South at Zscaler (up to $183k) <https://weworkremotely.com/remote-jobs/zscaler-commercial-sales-engineer-south>",
 "\u2022 Product Manager Intern, ShopX(Rewards) at Sezzle (pay not listed) <https://weworkremotely.com/remote-jobs/sezzle-product-manager-intern-shopx-rewards>",
-"\u2022 Technical Consultant, Customer Adoption at Sitecore (pay not listed) <https://www.builtinchicago.org/job/technical-consultant-customer-adoption/12733462>"
+"\u2022 Technical Consultant, Customer Adoption at Sitecore (pay not listed) <https://www.builtinchicago.org/job/technical-consultant-customer-adoption/12733462>",
+"\u2022 Product Manager, Data Strategy & AI Solutions-Payments-Vice President at JPMorganChase (pay not listed) <https://www.builtinchicago.org/job/product-manager-data-strategy-ai-solutions-payments-vice-president/12734333>"
 ]
 }
