@@ -498,6 +498,7 @@
 "dragos|senior ai ml engineer": "2026-11-26",
 "dragos|senior solutions architect usa": "2026-11-26",
 "dropbox|implementation architect": "2026-11-26",
+"dropbox|senior product manager web experience": "2026-12-02",
 "dscout|senior forward deployed engineer full stack": "2026-11-26",
 "dscout|senior product manager": "2026-11-26",
 "dynatrace|solutions engineer remote midwest": "2026-11-26",
@@ -1679,7 +1680,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T17:02:55+00:00",
+"last_run": "2026-12-02T17:17:55+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>"
 ],
@@ -10698,6 +10699,10 @@
 "dup": "wwr:https://weworkremotely.com/remote-jobs/dropbox-implementation-architect",
 "t": "2026-11-26"
 },
+"greenhouse:dropbox:8430062": {
+"t": "2026-12-02",
+"tier": "stepping"
+},
 "greenhouse:enova:8327756": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -12212,6 +12217,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Product Manager, Consumer at k-ID (pay not listed) <https://www.builtinchicago.org/job/product-manager-consumer/12743679>"
+"\u2022 Product Manager, Consumer at k-ID (pay not listed) <https://www.builtinchicago.org/job/product-manager-consumer/12743679>",
+"\u2022 Senior Product Manager, Web Experience at Dropbox (up to $187k) <https://jobs.dropbox.com/listing/8430062?gh_jid=8430062>"
 ]
 }
