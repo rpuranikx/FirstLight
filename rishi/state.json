@@ -283,6 +283,7 @@
 "centaur labs|senior sales engineer": "2026-11-26",
 "centaur labs|technical product manager senior tpm labeling tools": "2026-11-26",
 "ceribell|solutions engineer": "2026-12-01",
+"certifyos|senior applied ai engineer voice agents": "2026-12-02",
 "certifyos|senior product manager forward deployed us": "2026-11-26",
 "certifyos|solutions engineer us": "2026-11-26",
 "certik|solutions consultant digital assets": "2026-11-26",
@@ -1685,7 +1686,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T18:33:41+00:00",
+"last_run": "2026-12-02T18:48:49+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>"
@@ -2117,6 +2118,10 @@
 "ashby:certifyos:0ec9dd90-fb56-4e4f-928a-e52a894c4a0f": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"ashby:certifyos:93ce352f-d177-4574-81c8-dfdfcacca3d1": {
+"t": "2026-12-02",
+"tier": "stretch"
 },
 "ashby:certifyos:cc684b29-ff63-4246-a04a-1e9eb6b2594f": {
 "t": "2026-11-26",
@@ -12272,6 +12277,7 @@
 "\u2022 Senior Forward Deployed Product Manager at Intercom (up to $200k) <https://www.builtinchicago.org/job/senior-forward-deployed-product-manager/12744903>",
 "\u2022 Founding Solutions Engineer at Valdera (pay not listed) <https://jobs.lever.co/valdera/b5922d5f-244a-444a-80d6-e4b924c8e45a>",
 "\u2022 Product Manager at Blooming Health (pay not listed) <https://jobs.ashbyhq.com/blooming-health/cdbab1ad-477a-45ba-8f59-c479618d4199>",
-"\u2022 Forward Deployed Engineer at Dexory (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/12747230>"
+"\u2022 Forward Deployed Engineer at Dexory (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/12747230>",
+"\u2022 Senior Applied AI Engineer, Voice Agents at CertifyOS  (pay not listed) <https://jobs.ashbyhq.com/certifyos/93ce352f-d177-4574-81c8-dfdfcacca3d1>"
 ]
 }
