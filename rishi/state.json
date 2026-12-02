@@ -776,6 +776,7 @@
 "imanage|ai integration engineer": "2026-11-26",
 "immersive labs|senior solutions architect saudi arabia": "2026-11-26",
 "inari medical|senior implementation engineer remote": "2026-11-26",
+"incode technologies|workforce solutions engineer": "2026-12-02",
 "incworx consulting|microsoft solutions consultant ai power platform microsoft 365": "2026-11-26",
 "indsoft|sap crm tpm technical consultant": "2026-11-26",
 "infisical|founding product manager": "2026-11-26",
@@ -1470,6 +1471,7 @@
 "tailscale|solutions engineer commercial expansion sales": "2026-11-26",
 "tailscale|solutions engineer commercial new business": "2026-11-26",
 "talkdesk|applied ai architect": "2026-11-26",
+"talkdesk|applied ai engineer": "2026-12-02",
 "talkdesk|senior solutions consultant life sciences": "2026-11-26",
 "talkiatry|senior data product manager": "2026-11-26",
 "talkspace|senior ai engineer": "2026-11-27",
@@ -1654,7 +1656,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-02T03:54:24+00:00",
+"last_run": "2026-12-02T04:09:37+00:00",
 "meh_buffer": [
 "\u2022 Full-timeThe best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned and reviewed like everything else they ship. From pull request to post-mortem, in one place.Open roles:- Senior Product Engineer (Incident Response) - remote, UTC-3 to UTC+3- Support Engineer (DevTools & AI Reliability) - remote US, Eastern time zoneAll roles, compensation and applications: https://jobs.ashbyhq.com/checkly?utm_source=hn at Checkly (pay not listed) <https://news.ycombinator.com/item?id=50717885>",
 "\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>",
@@ -6000,6 +6002,14 @@
 "builtin:12730416": {
 "t": "2026-12-02",
 "tier": "meh"
+},
+"builtin:12730799": {
+"t": "2026-12-02",
+"tier": "stepping"
+},
+"builtin:12731099": {
+"t": "2026-12-02",
+"tier": "stretch"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12029,14 +12039,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Solutions Engineer at Breeze (pay not listed) <https://jobs.ashbyhq.com/Breeze/75964790-b477-48b4-8f9f-c0c14ab339d8>",
-"\u2022 Product Manager - Pricing Delivery and Display at MoneyGram International (up to $170k) <https://www.builtinchicago.org/job/product-manager-pricing-delivery-and-display/12716426>",
-"\u2022 Product Manager, Web3 Wallet at Binance.US (pay not listed) <https://www.builtinchicago.org/job/product-manager-web3-wallet/12718508>",
-"\u2022 Enterprise Solutions Engineer, State at Verkada  (up to $210k OTE) <https://job-boards.greenhouse.io/verkada/jobs/5270698007>",
-"\u2022 Senior Applied AI Specialist at LaunchDarkly (up to $302k) <https://job-boards.greenhouse.io/launchdarkly/jobs/8221760003>",
-"\u2022 Senior AI Product Manager (Context Engineering) at WEX Inc. (up to $154k) <https://www.builtinchicago.org/job/senior-ai-product-manager-context-engineering/11898957>",
-"\u2022 Applied AI Engineer at Lazarus AI (up to $225k) <https://www.builtinchicago.org/job/applied-ai-engineer/12726487>",
-"\u2022 Product Manager, Product Innovation - Remote at CSAA Insurance Group (up to $182k) <https://www.builtinchicago.org/job/product-manager-product-innovation-remote/12727849>"
-]
+"summary_buffer": []
 }
