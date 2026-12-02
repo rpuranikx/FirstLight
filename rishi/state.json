@@ -852,6 +852,7 @@
 "junction|product manager patient access fulfillment": "2026-11-26",
 "junction|technical implementation analyst": "2026-11-26",
 "just appraised|customer engineer": "2026-11-26",
+"k id|product manager consumer": "2026-12-02",
 "keeper security|bilingual systems support engineer spanish wednesday sunday": "2026-11-26",
 "keeper security|implementation engineer": "2026-11-26",
 "keeper security|implementation specialist": "2026-11-29",
@@ -1678,7 +1679,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T16:17:11+00:00",
+"last_run": "2026-12-02T16:32:20+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>"
 ],
@@ -5262,6 +5263,11 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"builtin:12433982": {
+"drop": "asks 6+ years",
+"t": "2026-12-02",
+"tier": null
+},
 "builtin:12434168": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -6105,6 +6111,10 @@
 "builtin:12743414": {
 "t": "2026-12-02",
 "tier": "ringer"
+},
+"builtin:12743679": {
+"t": "2026-12-02",
+"tier": "stepping"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12201,5 +12211,7 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Product Manager, Consumer at k-ID (pay not listed) <https://www.builtinchicago.org/job/product-manager-consumer/12743679>"
+]
 }
