@@ -1630,6 +1630,10 @@
 "vitalize|enterprise solutions consultant ukg": "2026-11-26",
 "vitalize|implementation project manager": "2026-11-26",
 "vitalize|implementation specialist": "2026-11-26",
+"vitalize|sales engineer clinical ehr systems": "2026-12-02",
+"vitalize|sales engineer ukg": "2026-12-02",
+"vitalize|solutions engineer clinical ehr systems": "2026-12-02",
+"vitalize|solutions engineer ukg": "2026-12-02",
 "vitruvi software|remote solutions consultant": "2026-11-26",
 "viz ai|pulmonologist senior product manager": "2026-11-26",
 "vizient|solutions architect": "2026-11-26",
@@ -1686,7 +1690,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T19:04:05+00:00",
+"last_run": "2026-12-02T19:19:15+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>"
@@ -3286,6 +3290,18 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"ashby:vitalize:012d2925-d399-4409-a416-47a05abb4730": {
+"t": "2026-12-02",
+"tier": "stepping"
+},
+"ashby:vitalize:1566ac3d-894c-4eba-ab7b-d96c4bc682e1": {
+"t": "2026-12-02",
+"tier": "stepping"
+},
+"ashby:vitalize:21c891c1-4d33-4c5c-abe0-108a7ece39b6": {
+"t": "2026-12-02",
+"tier": "stepping"
+},
 "ashby:vitalize:95f0f3ee-3cfb-48b9-910a-991d90b77269": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -3304,6 +3320,10 @@
 },
 "ashby:vitalize:c6e06933-706f-472b-9d93-a34fdca30f9f": {
 "t": "2026-11-26",
+"tier": "stepping"
+},
+"ashby:vitalize:e6ff80cf-2096-462a-a47d-4a6de616c1a6": {
+"t": "2026-12-02",
 "tier": "stepping"
 },
 "ashby:voize:9aa32206-2cd9-4f2c-986a-dfe95220ec06": {
@@ -12271,13 +12291,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Product Manager, Consumer at k-ID (pay not listed) <https://www.builtinchicago.org/job/product-manager-consumer/12743679>",
-"\u2022 Senior Product Manager, Web Experience at Dropbox (up to $187k) <https://jobs.dropbox.com/listing/8430062?gh_jid=8430062>",
-"\u2022 Senior Forward Deployed Product Manager at Intercom (up to $200k) <https://www.builtinchicago.org/job/senior-forward-deployed-product-manager/12744903>",
-"\u2022 Founding Solutions Engineer at Valdera (pay not listed) <https://jobs.lever.co/valdera/b5922d5f-244a-444a-80d6-e4b924c8e45a>",
-"\u2022 Product Manager at Blooming Health (pay not listed) <https://jobs.ashbyhq.com/blooming-health/cdbab1ad-477a-45ba-8f59-c479618d4199>",
-"\u2022 Forward Deployed Engineer at Dexory (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/12747230>",
-"\u2022 Senior Applied AI Engineer, Voice Agents at CertifyOS  (pay not listed) <https://jobs.ashbyhq.com/certifyos/93ce352f-d177-4574-81c8-dfdfcacca3d1>"
-]
+"summary_buffer": []
 }
