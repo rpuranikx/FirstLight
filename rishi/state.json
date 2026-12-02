@@ -1611,6 +1611,7 @@
 "webflow|senior product manager cloud infrastructure": "2026-11-26",
 "webroot|senior solutions consultant itom m f x": "2026-11-26",
 "weka|senior solutions architect": "2026-11-27",
+"wex|senior ai product manager context engineering": "2026-12-02",
 "wgsn|senior solutions consultant enterprise data solutions": "2026-11-26",
 "wispr flow|ai engineer internal systems": "2026-11-26",
 "wiz|senior partner solutions architect gsi": "2026-11-26",
@@ -1650,7 +1651,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-01T23:52:05+00:00",
+"last_run": "2026-12-02T00:07:14+00:00",
 "meh_buffer": [
 "\u2022 Full-timeThe best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned and reviewed like everything else they ship. From pull request to post-mortem, in one place.Open roles:- Senior Product Engineer (Incident Response) - remote, UTC-3 to UTC+3- Support Engineer (DevTools & AI Reliability) - remote US, Eastern time zoneAll roles, compensation and applications: https://jobs.ashbyhq.com/checkly?utm_source=hn at Checkly (pay not listed) <https://news.ycombinator.com/item?id=50717885>",
 "\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>",
@@ -3925,6 +3926,10 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"builtin:11898957": {
+"t": "2026-12-02",
+"tier": "stepping"
+},
 "builtin:11903598": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -5976,6 +5981,9 @@
 "builtin:12718508": {
 "t": "2026-12-01",
 "tier": "stepping"
+},
+"builtin:12724054": {
+"t": "2026-12-02"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12010,6 +12018,7 @@
 "\u2022 Product Manager - Pricing Delivery and Display at MoneyGram International (up to $170k) <https://www.builtinchicago.org/job/product-manager-pricing-delivery-and-display/12716426>",
 "\u2022 Product Manager, Web3 Wallet at Binance.US (pay not listed) <https://www.builtinchicago.org/job/product-manager-web3-wallet/12718508>",
 "\u2022 Enterprise Solutions Engineer, State at Verkada  (up to $210k OTE) <https://job-boards.greenhouse.io/verkada/jobs/5270698007>",
-"\u2022 Senior Applied AI Specialist at LaunchDarkly (up to $302k) <https://job-boards.greenhouse.io/launchdarkly/jobs/8221760003>"
+"\u2022 Senior Applied AI Specialist at LaunchDarkly (up to $302k) <https://job-boards.greenhouse.io/launchdarkly/jobs/8221760003>",
+"\u2022 Senior AI Product Manager (Context Engineering) at WEX Inc. (up to $154k) <https://www.builtinchicago.org/job/senior-ai-product-manager-context-engineering/11898957>"
 ]
 }
