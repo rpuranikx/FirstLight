@@ -248,6 +248,7 @@
 "camunda|senior product manager distributed agentic platform remote": "2026-11-26",
 "camunda|senior sales engineer benelux": "2026-11-26",
 "camunda|senior sales engineer north america": "2026-11-26",
+"camunda|senior softwar engineer forward deployed engineering": "2026-12-02",
 "camunda|technical account manager dach": "2026-11-26",
 "camunda|technical account manager nordics": "2026-11-26",
 "camunda|technical account manager usa": "2026-11-26",
@@ -1670,7 +1671,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-02T11:59:25+00:00",
+"last_run": "2026-12-02T12:14:36+00:00",
 "meh_buffer": [
 "\u2022 Full-timeThe best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned and reviewed like everything else they ship. From pull request to post-mortem, in one place.Open roles:- Senior Product Engineer (Incident Response) - remote, UTC-3 to UTC+3- Support Engineer (DevTools & AI Reliability) - remote US, Eastern time zoneAll roles, compensation and applications: https://jobs.ashbyhq.com/checkly?utm_source=hn at Checkly (pay not listed) <https://news.ycombinator.com/item?id=50717885>",
 "\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>",
@@ -2073,6 +2074,10 @@
 "ashby:camunda:cdc6bcf5-ba9a-48c7-901b-865ecf854c2e": {
 "t": "2026-11-26",
 "tier": "meh"
+},
+"ashby:camunda:cf392895-1917-4b44-94ef-2d22277c4b57": {
+"t": "2026-12-02",
+"tier": "stretch"
 },
 "ashby:camunda:d4b65385-f27e-48d1-afd3-7d280a848edc": {
 "t": "2026-11-26",
@@ -12139,6 +12144,7 @@
 "\u2022 Product Manager, Tax and Treasury Systems at MongoDB (up to $209k) <https://www.builtinchicago.org/job/product-manager-tax-and-treasury-systems/12735592>",
 "\u2022 Product Manager - Growth (technical or ex-product engineer) at Kovo (up to $230k) <https://www.builtinchicago.org/job/product-manager-growth-technical-or-ex-product-engineer/12737217>",
 "\u2022 Product Manager - New Vertical (ex-founder or ex-private equity) at Kovo (up to $270k) <https://www.builtinchicago.org/job/product-manager-new-vertical-ex-founder-or-ex-private-equity/12737219>",
-"\u2022 EA- Forward Deployed Engineer at Bonterra (pay not listed) <https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/Remote-United-States/EA--Forward-Deployed-Engineer_R2026-0490>"
+"\u2022 EA- Forward Deployed Engineer at Bonterra (pay not listed) <https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/Remote-United-States/EA--Forward-Deployed-Engineer_R2026-0490>",
+"\u2022 Senior Softwar Engineer -  Forward Deployed Engineering at Camunda (up to $244k) <https://jobs.ashbyhq.com/camunda/cf392895-1917-4b44-94ef-2d22277c4b57>"
 ]
 }
