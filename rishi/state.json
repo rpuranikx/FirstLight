@@ -120,6 +120,7 @@
 "anecdotes|solutions engineer": "2026-12-01",
 "anomali|senior pre sales solutions engineer siem security analytics cti central west": "2026-11-26",
 "anomali|senior technical account manager siem security analytics us remote": "2026-11-26",
+"anovia|dex nexthink support engineer": "2026-12-02",
 "anrok|product manager file and remit": "2026-11-26",
 "anthropic|field engineer data center design and engineering": "2026-11-26",
 "anysphere|forward deployed engineer": "2026-11-26",
@@ -1704,12 +1705,13 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T23:06:34+00:00",
+"last_run": "2026-12-02T23:21:52+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
 "\u2022 Support Engineer at EULER (pay not listed) <https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415>",
-"\u2022 Microsoft Business Applications Support Engineer at TTEC Digital (pay not listed) <https://weworkremotely.com/remote-jobs/ttec-digital-microsoft-business-applications-support-engineer>"
+"\u2022 Microsoft Business Applications Support Engineer at TTEC Digital (pay not listed) <https://weworkremotely.com/remote-jobs/ttec-digital-microsoft-business-applications-support-engineer>",
+"\u2022 DEX-Nexthink Support Engineer at Anovia (pay not listed) <https://remoteOK.com/remote-jobs/remote-dex-nexthink-support-engineer-anovia-1138425>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -11905,6 +11907,10 @@
 "tier": "stretch"
 },
 "remoteok:1138415": {
+"t": "2026-12-02",
+"tier": "meh"
+},
+"remoteok:1138425": {
 "t": "2026-12-02",
 "tier": "meh"
 },
