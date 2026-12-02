@@ -1247,6 +1247,7 @@
 "root|solutions engineer pre sales us": "2026-11-26",
 "rsm us llp|product manager": "2026-11-26",
 "rubrik|advisory solutions architect msp new product intro": "2026-11-26",
+"rudderstack|solutions engineer post sales us remote west coast": "2026-12-02",
 "runlayer|deployment strategist": "2026-11-26",
 "runlayer|forward deployed engineer": "2026-11-26",
 "runlayer|product manager learning enablement": "2026-11-26",
@@ -1705,7 +1706,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T23:21:52+00:00",
+"last_run": "2026-12-02T23:36:59+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
@@ -11950,6 +11951,10 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"rippling:rudderstack-careers:2047d021-58c9-47e1-bb81-2227614ed322": {
+"t": "2026-12-02",
+"tier": "ringer"
+},
 "rippling:sharp-performance:addbdab4-3c4f-4754-94ca-398c0e5929d7": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -12388,6 +12393,7 @@
 },
 "summary_buffer": [
 "\u2022 Senior Product Manager at Onebrief (up to $210k) <https://jobs.ashbyhq.com/onebrief/b57402f5-e29d-4d41-8c3e-15a6eadb58ad>",
-"\u2022 Senior ERP Product Manager | REMOTE at Distru (up to $200k) <https://www.builtinchicago.org/job/senior-erp-product-manager-remote/12753764>"
+"\u2022 Senior ERP Product Manager | REMOTE at Distru (up to $200k) <https://www.builtinchicago.org/job/senior-erp-product-manager-remote/12753764>",
+"\u2022 Solutions Engineer, Post-Sales - US - Remote (West Coast) at RudderStack (pay not listed) <https://ats.rippling.com/rudderstack-careers/jobs/2047d021-58c9-47e1-bb81-2227614ed322>"
 ]
 }
