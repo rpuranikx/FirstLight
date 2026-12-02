@@ -522,6 +522,7 @@
 "ellipsis health|forward deployed product manager ai assistant": "2026-11-26",
 "ellipsis health|product manager analytics reporting": "2026-11-26",
 "elm ai|forward deployed product engineer": "2026-11-26",
+"elsevier|product manager ii analytics": "2026-12-02",
 "emi labs|implementation engineer": "2026-11-26",
 "endeavor ai|forward deployed engineer 2027 graduate": "2026-11-27",
 "endor labs|solutions architect central": "2026-11-26",
@@ -1207,6 +1208,7 @@
 "reddit|senior forward deployed engineer ai enablement": "2026-11-26",
 "reddit|senior product manager finance technology procure to pay record to report": "2026-11-26",
 "reddit|senior product manager notifications": "2026-11-26",
+"redox|senior solutions engineer": "2026-12-02",
 "rekor|product manager": "2026-11-27",
 "relationalai|solution engineer": "2026-11-26",
 "relx|vertical solutions consultant": "2026-11-27",
@@ -1696,7 +1698,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T21:05:22+00:00",
+"last_run": "2026-12-02T21:20:32+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
@@ -6193,6 +6195,17 @@
 "drop": "asks 7+ years",
 "t": "2026-12-02",
 "tier": null
+},
+"builtin:12751430": {
+"t": "2026-12-02"
+},
+"builtin:12751468": {
+"t": "2026-12-02",
+"tier": "stepping"
+},
+"builtin:12751593": {
+"t": "2026-12-02",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12341,6 +12354,8 @@
 "\u2022 Product Manager, Enterprise AI at Weekday, Inc. (up to $220k) <https://www.builtinchicago.org/job/product-manager-enterprise-ai/12748982>",
 "\u2022 Solutions Architect at GitLab (up to $191k) <https://job-boards.greenhouse.io/gitlab/jobs/8943104002>",
 "\u2022 Software engineer 1 \u2013 AI/ML Engineer (MLOps) at US Bank (up to $116k) <https://www.builtinchicago.org/job/software-engineer-1-ai-ml-engineer-generative-ai/11093371>",
-"\u2022 Pre-Sales Solutions Consultant, Financial at ModMed (pay not listed) <https://www.builtinchicago.org/job/pre-sales-solutions-consultant-financial/12749804>"
+"\u2022 Pre-Sales Solutions Consultant, Financial at ModMed (pay not listed) <https://www.builtinchicago.org/job/pre-sales-solutions-consultant-financial/12749804>",
+"\u2022 Senior Solutions Engineer at Redox (up to $150k) <https://www.builtinchicago.org/job/senior-solutions-engineer/12751593>",
+"\u2022 Product Manager II, Analytics at Elsevier (up to $175k) <https://www.builtinchicago.org/job/product-manager-ii-analytics/12751468>"
 ]
 }
