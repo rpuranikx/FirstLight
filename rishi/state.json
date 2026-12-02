@@ -4,7 +4,7 @@
 "jobs.accel.com": 1796215505,
 "jobs.craftventures.com": 1796216758,
 "jobs.foundrygroup.com": 1795700638,
-"jobs.generalcatalyst.com": 1796216758,
+"jobs.generalcatalyst.com": 1796233864,
 "jobs.ggvc.com": 1796217829,
 "jobs.headline.com": 1796215384,
 "jobs.hydeparkvp.com": 1796132895,
@@ -485,6 +485,7 @@
 "descope|solution engineer commercial sales": "2026-11-26",
 "desotec|sales engineer mobile solutions mid atlantic region": "2026-11-26",
 "desotec|sales engineer mobile solutions socal": "2026-11-26",
+"dexory|forward deployed engineer": "2026-12-02",
 "digicert|solutions engineer": "2026-11-26",
 "digital realty|senior solutions architect": "2026-11-28",
 "digitalowl|senior product manager l i": "2026-11-26",
@@ -1556,6 +1557,7 @@
 "trustlayer|forward deployed engineer": "2026-11-26",
 "trustlayer|technical product manager designer": "2026-11-26",
 "turnitin|technical project manager technical support eastern time zone usa remote": "2026-12-01",
+"twilio|personalized support engineer": "2026-12-02",
 "twilio|personalized support engineer 2": "2026-11-26",
 "twilio|technical account manager": "2026-11-26",
 "twilio|technical account manager 3": "2026-11-26",
@@ -1683,9 +1685,10 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T18:18:35+00:00",
+"last_run": "2026-12-02T18:33:41+00:00",
 "meh_buffer": [
-"\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>"
+"\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
+"\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -6130,6 +6133,10 @@
 },
 "builtin:12746068": {
 "t": "2026-12-02"
+},
+"builtin:12747230": {
+"t": "2026-12-02",
+"tier": "stretch"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -11981,6 +11988,9 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"wwr:https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-northeast": {
+"t": "2026-12-02"
+},
 "wwr:https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-west": {
 "t": "2026-12-01"
 },
@@ -11999,6 +12009,12 @@
 "wwr:https://weworkremotely.com/remote-jobs/customer-io-senior-product-manager-workflows": {
 "t": "2026-11-26",
 "tier": "stepping"
+},
+"wwr:https://weworkremotely.com/remote-jobs/databricks-solutions-architect-healthcare-life-sciences-team-hls": {
+"t": "2026-12-02"
+},
+"wwr:https://weworkremotely.com/remote-jobs/databricks-solutions-architect-healthcare-life-sciences-team-hls-1": {
+"t": "2026-12-02"
 },
 "wwr:https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-germany": {
 "t": "2026-11-26",
@@ -12090,6 +12106,9 @@
 "t": "2026-11-29",
 "tier": "stepping"
 },
+"wwr:https://weworkremotely.com/remote-jobs/launchdarkly-senior-applied-ai-specialist": {
+"t": "2026-12-02"
+},
 "wwr:https://weworkremotely.com/remote-jobs/legion-senior-solutions-consultant": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -12153,6 +12172,12 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"wwr:https://weworkremotely.com/remote-jobs/reddit-product-manager-ai-foundations": {
+"t": "2026-12-02"
+},
+"wwr:https://weworkremotely.com/remote-jobs/reddit-product-manager-developer-ecosystem": {
+"t": "2026-12-02"
+},
 "wwr:https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success": {
 "dup": "getro-222:84391205",
 "t": "2026-11-26"
@@ -12205,6 +12230,13 @@
 "t": "2026-12-01",
 "tier": "stepping"
 },
+"wwr:https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer": {
+"t": "2026-12-02",
+"tier": "meh"
+},
+"wwr:https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer-2": {
+"t": "2026-12-02"
+},
 "wwr:https://weworkremotely.com/remote-jobs/unify-dots-power-bi-technical-consultant": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -12239,6 +12271,7 @@
 "\u2022 Senior Product Manager, Web Experience at Dropbox (up to $187k) <https://jobs.dropbox.com/listing/8430062?gh_jid=8430062>",
 "\u2022 Senior Forward Deployed Product Manager at Intercom (up to $200k) <https://www.builtinchicago.org/job/senior-forward-deployed-product-manager/12744903>",
 "\u2022 Founding Solutions Engineer at Valdera (pay not listed) <https://jobs.lever.co/valdera/b5922d5f-244a-444a-80d6-e4b924c8e45a>",
-"\u2022 Product Manager at Blooming Health (pay not listed) <https://jobs.ashbyhq.com/blooming-health/cdbab1ad-477a-45ba-8f59-c479618d4199>"
+"\u2022 Product Manager at Blooming Health (pay not listed) <https://jobs.ashbyhq.com/blooming-health/cdbab1ad-477a-45ba-8f59-c479618d4199>",
+"\u2022 Forward Deployed Engineer at Dexory (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/12747230>"
 ]
 }
