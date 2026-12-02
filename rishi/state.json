@@ -1696,7 +1696,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T20:50:16+00:00",
+"last_run": "2026-12-02T21:05:22+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
@@ -6188,6 +6188,11 @@
 "builtin:12749804": {
 "t": "2026-12-02",
 "tier": "stepping"
+},
+"builtin:12751327": {
+"drop": "asks 7+ years",
+"t": "2026-12-02",
+"tier": null
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -11635,6 +11640,9 @@
 },
 "hn:50718784": {
 "t": "2026-12-01"
+},
+"hn:50735983": {
+"t": "2026-12-02"
 },
 "lever:CollectlyInc:3970db26-a1e3-4312-84cc-9b93f84b880b": {
 "t": "2026-11-26",
