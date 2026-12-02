@@ -59,6 +59,7 @@
 "ahead|senior technical consultant data analytics": "2026-11-26",
 "ahead|senior technical consultant enterprise platform engineering": "2026-11-26",
 "ahead|servicenow senior technical consultant ai": "2026-11-26",
+"ahead|servicenow senior technical consultant itom": "2026-12-02",
 "aidaptive|solutions engineer": "2026-11-27",
 "aios|product manager engagement remote 150k 300k yr inc equity": "2026-11-26",
 "airkit|account solution engineer enterprise nonprofit team": "2026-11-26",
@@ -1653,12 +1654,13 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-02T03:24:06+00:00",
+"last_run": "2026-12-02T03:39:16+00:00",
 "meh_buffer": [
 "\u2022 Full-timeThe best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned and reviewed like everything else they ship. From pull request to post-mortem, in one place.Open roles:- Senior Product Engineer (Incident Response) - remote, UTC-3 to UTC+3- Support Engineer (DevTools & AI Reliability) - remote US, Eastern time zoneAll roles, compensation and applications: https://jobs.ashbyhq.com/checkly?utm_source=hn at Checkly (pay not listed) <https://news.ycombinator.com/item?id=50717885>",
 "\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>",
 "\u2022 Technical Account Manager II at The Nielsen Company (pay not listed) <https://weworkremotely.com/remote-jobs/the-nielsen-company-technical-account-manager-ii>",
-"\u2022 Customer Success Engineer, Audit at Fieldguide (up to $163k) <https://jobs.ashbyhq.com/fieldguide/1634ef4d-f073-4e41-a1cf-329df16abe0f>"
+"\u2022 Customer Success Engineer, Audit at Fieldguide (up to $163k) <https://jobs.ashbyhq.com/fieldguide/1634ef4d-f073-4e41-a1cf-329df16abe0f>",
+"\u2022 ServiceNow Senior Technical Consultant - ITOM at AHEAD (up to $180k) <https://www.builtinchicago.org/job/servicenow-senior-technical-consultant-itom/12730416>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5994,6 +5996,10 @@
 "builtin:12727849": {
 "t": "2026-12-02",
 "tier": "stepping"
+},
+"builtin:12730416": {
+"t": "2026-12-02",
+"tier": "meh"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
