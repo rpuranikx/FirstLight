@@ -217,6 +217,7 @@
 "blackpoint|sales engineer": "2026-11-26",
 "bland ai|enterprise solutions engineer": "2026-11-26",
 "blinkops|sales engineer new england": "2026-11-26",
+"blooming health|product manager": "2026-12-02",
 "blooming health|senior ai engineer conversational ai agentic systems voice required": "2026-11-26",
 "bloomreach|senior solutions consultant": "2026-11-26",
 "blue mantis|microsoft presales architect ma nh ri ct me area": "2026-11-26",
@@ -1575,6 +1576,7 @@
 "usertesting|solutions consultant": "2026-11-26",
 "ushur|senior solution consultant": "2026-11-26",
 "v4c ai|senior business analyst solutions architect remote us": "2026-11-26",
+"valdera|founding solutions engineer": "2026-12-02",
 "valence|sales engineer": "2026-11-26",
 "valiantys|senior technical consultant": "2026-11-26",
 "valon|technical program manager": "2026-11-26",
@@ -1681,7 +1683,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T17:48:10+00:00",
+"last_run": "2026-12-02T18:03:22+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>"
 ],
@@ -2032,6 +2034,10 @@
 "ashby:blooming-health:a6d265bd-7e70-4225-9a8c-d49d552bf710": {
 "t": "2026-11-26",
 "tier": "stretch"
+},
+"ashby:blooming-health:cdbab1ad-477a-45ba-8f59-c479618d4199": {
+"t": "2026-12-02",
+"tier": "stepping"
 },
 "ashby:breeze:75964790-b477-48b4-8f9f-c0c14ab339d8": {
 "t": "2026-12-01",
@@ -11728,6 +11734,10 @@
 "dup": "lever:tryjeeves:50a9c55b-86aa-4668-8bbf-8ee0eba75025",
 "t": "2026-11-26"
 },
+"lever:valdera:b5922d5f-244a-444a-80d6-e4b924c8e45a": {
+"t": "2026-12-02",
+"tier": "ringer"
+},
 "lever:verifiable:064c1777-ceec-4146-905a-46ee99c3c073": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -12224,6 +12234,8 @@
 "summary_buffer": [
 "\u2022 Product Manager, Consumer at k-ID (pay not listed) <https://www.builtinchicago.org/job/product-manager-consumer/12743679>",
 "\u2022 Senior Product Manager, Web Experience at Dropbox (up to $187k) <https://jobs.dropbox.com/listing/8430062?gh_jid=8430062>",
-"\u2022 Senior Forward Deployed Product Manager at Intercom (up to $200k) <https://www.builtinchicago.org/job/senior-forward-deployed-product-manager/12744903>"
+"\u2022 Senior Forward Deployed Product Manager at Intercom (up to $200k) <https://www.builtinchicago.org/job/senior-forward-deployed-product-manager/12744903>",
+"\u2022 Founding Solutions Engineer at Valdera (pay not listed) <https://jobs.lever.co/valdera/b5922d5f-244a-444a-80d6-e4b924c8e45a>",
+"\u2022 Product Manager at Blooming Health (pay not listed) <https://jobs.ashbyhq.com/blooming-health/cdbab1ad-477a-45ba-8f59-c479618d4199>"
 ]
 }
