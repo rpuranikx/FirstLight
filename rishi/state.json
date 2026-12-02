@@ -540,6 +540,7 @@
 "esko|senior presales solution consultant north america": "2026-11-26",
 "ethena|customer success engineer": "2026-11-26",
 "ethena|sales engineer": "2026-11-26",
+"euler|support engineer": "2026-12-02",
 "euna solutions|solutions consultant budget": "2026-11-26",
 "everbridge|enterprise sales engineer": "2026-11-26",
 "everbridge|senior solutions consultant": "2026-11-26",
@@ -1692,10 +1693,11 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T19:49:33+00:00",
+"last_run": "2026-12-02T20:04:46+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
-"\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>"
+"\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
+"\u2022 Support Engineer at EULER (pay not listed) <https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -3087,6 +3089,9 @@
 "ashby:snowflake:db45108c-5665-487f-82f5-53f93126b6b2": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"ashby:snowflake:e5e35ae2-ecbb-4e6d-bc62-2731381abaaf": {
+"t": "2026-12-02"
 },
 "ashby:snowflake:e9d99bbb-52cf-46f2-94c4-7d59f0babe9f": {
 "t": "2026-11-26",
@@ -11832,6 +11837,10 @@
 "remoteok:1138209": {
 "t": "2026-11-28",
 "tier": "stretch"
+},
+"remoteok:1138415": {
+"t": "2026-12-02",
+"tier": "meh"
 },
 "rippling:bamboo-health-careers:ad3fcc9d-803b-472f-9dc2-d70ab0e3d746": {
 "t": "2026-11-26",
