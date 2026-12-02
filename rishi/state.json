@@ -1640,6 +1640,7 @@
 "workday|senior technical consultant integrations higher education nonprofit": "2026-11-26",
 "worksoft|sales engineer": "2026-11-26",
 "world wide technology|cisco security technical solutions architect ii": "2026-11-26",
+"world wide technology|technical solutions architect ii google cloud": "2026-12-02",
 "wrapbook|senior product manager ii fraud identity": "2026-11-26",
 "wrapbook|senior product manager ii vendor spend": "2026-11-26",
 "wrike|senior business value consultant": "2026-11-26",
@@ -1665,7 +1666,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-01",
-"last_run": "2026-12-02T06:56:05+00:00",
+"last_run": "2026-12-02T07:11:25+00:00",
 "meh_buffer": [
 "\u2022 Full-timeThe best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned and reviewed like everything else they ship. From pull request to post-mortem, in one place.Open roles:- Senior Product Engineer (Incident Response) - remote, UTC-3 to UTC+3- Support Engineer (DevTools & AI Reliability) - remote US, Eastern time zoneAll roles, compensation and applications: https://jobs.ashbyhq.com/checkly?utm_source=hn at Checkly (pay not listed) <https://news.ycombinator.com/item?id=50717885>",
 "\u2022 Customer Success Engineer, West at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274173004>",
@@ -6051,6 +6052,10 @@
 "builtin:12734333": {
 "t": "2026-12-02",
 "tier": "stretch"
+},
+"builtin:12734519": {
+"t": "2026-12-02",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12102,15 +12107,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Product Manager (Owner Experiences) at SpotOn (up to $215k) <https://www.builtinchicago.org/job/product-manager-owner-experiences/12731356>",
-"\u2022 Product Manager II at Microsoft (up to $219k) <https://www.builtinchicago.org/job/senior-product-manager/12082900>",
-"\u2022 Applied AI Engineer, Internal Automation at OpenSesame (up to $170k) <https://www.builtinchicago.org/job/applied-ai-engineer-internal-automation/12732905>",
-"\u2022 Product Manager - Backend Systems at Benzinga (pay not listed) <https://weworkremotely.com/remote-jobs/benzinga-product-manager-backend-systems>",
-"\u2022 Senior Solutions Engineer | East Coast/Central - Remote at n8n (up to $295k) <https://www.builtinchicago.org/job/senior-solutions-engineer-east-coast-central-remote/12733317>",
-"\u2022 Commercial Sales Engineer - South at Zscaler (up to $183k) <https://weworkremotely.com/remote-jobs/zscaler-commercial-sales-engineer-south>",
-"\u2022 Product Manager Intern, ShopX(Rewards) at Sezzle (pay not listed) <https://weworkremotely.com/remote-jobs/sezzle-product-manager-intern-shopx-rewards>",
-"\u2022 Technical Consultant, Customer Adoption at Sitecore (pay not listed) <https://www.builtinchicago.org/job/technical-consultant-customer-adoption/12733462>",
-"\u2022 Product Manager, Data Strategy & AI Solutions-Payments-Vice President at JPMorganChase (pay not listed) <https://www.builtinchicago.org/job/product-manager-data-strategy-ai-solutions-payments-vice-president/12734333>"
-]
+"summary_buffer": []
 }
