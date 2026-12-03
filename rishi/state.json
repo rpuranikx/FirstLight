@@ -12,7 +12,7 @@
 "jobs.khoslaventures.com": 1796304083,
 "jobs.lererhippeau.com": 1796297097,
 "jobs.menlovc.com": 1796309254,
-"jobs.primary.vc": 1796297171,
+"jobs.primary.vc": 1796304571,
 "jobs.thrivecap.com": 1796299656,
 "jobs.uncorkcapital.com": 1796214583
 },
@@ -624,6 +624,7 @@
 "fundamental|product manager data science": "2026-11-26",
 "fundamental|solutions architect": "2026-11-26",
 "fundrise|ai infrastructure deployment engineer": "2026-11-26",
+"fuse finance|ai product manager": "2026-12-03",
 "future|applied ai engineer": "2026-11-26",
 "g w electric|sales engineer power grid automation": "2026-11-26",
 "gainsight|ai product manager": "2026-11-26",
@@ -1730,7 +1731,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-03",
-"last_run": "2026-12-03T14:46:27+00:00",
+"last_run": "2026-12-03T15:01:35+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -6782,6 +6783,10 @@
 "getro-1124:100587424": {
 "dup": "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e",
 "t": "2026-11-26"
+},
+"getro-1124:101894741": {
+"t": "2026-12-03",
+"tier": "stepping"
 },
 "getro-1124:84363064": {
 "t": "2026-11-26",
@@ -12598,6 +12603,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Forward Deployed Web Scraping Engineer at Kadoa (pay not listed) <https://news.ycombinator.com/item?id=50744204>"
+"\u2022 Forward Deployed Web Scraping Engineer at Kadoa (pay not listed) <https://news.ycombinator.com/item?id=50744204>",
+"\u2022 AI Product Manager at Fuse Finance (pay not listed) <https://app.pipol.me/jobs/fuse/3087e424-3584-433b-b751-84f890edf49f>"
 ]
 }
