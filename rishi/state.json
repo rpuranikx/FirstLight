@@ -938,6 +938,7 @@
 "m files|sales engineer us remote": "2026-11-26",
 "mach9|solutions consultant": "2026-11-26",
 "magnitude software|enterprise solutions engineer": "2026-11-27",
+"mainspring energy|senior operations program manager change implementation": "2026-12-03",
 "mapbox|product manager ii maps ai": "2026-11-26",
 "mapbox|solutions architect enterprise": "2026-11-26",
 "marigold|product manager growth strategy": "2026-11-26",
@@ -1711,7 +1712,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-03T00:22:24+00:00",
+"last_run": "2026-12-03T00:37:41+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
@@ -11806,6 +11807,10 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"lever:mainspringenergy:d8a13439-e237-42a3-91a3-b0d2e7bdf376": {
+"t": "2026-12-03",
+"tier": "stepping"
+},
 "lever:outreach:b7eb292a-f68f-4266-b67a-049c6cafba48": {
 "t": "2026-11-26",
 "tier": "stretch"
@@ -12435,6 +12440,7 @@
 "\u2022 Senior Solutions Engineer, Higher Ed/Government at Coursera + Udemy (up to $180k) <https://www.builtinchicago.org/job/senior-solutions-engineer-higher-ed-government/12755134>",
 "\u2022 Senior Sales Engineer, Enterprise Sales at Coursera + Udemy (up to $180k) <https://www.builtinchicago.org/job/senior-sales-engineer-enterprise-sales/12755133>",
 "\u2022 Technical Co-Founder / Founding AI Engineer at Patient Data Collective (pay not listed) <https://www.builtinchicago.org/job/technical-co-founder-founding-ai-engineer/10487400>",
-"\u2022 E-Commerce Product Manager, DEFEND at Tactacam (pay not listed) <https://www.builtinchicago.org/job/e-commerce-product-manager-defend/12755398>"
+"\u2022 E-Commerce Product Manager, DEFEND at Tactacam (pay not listed) <https://www.builtinchicago.org/job/e-commerce-product-manager-defend/12755398>",
+"\u2022 Senior Operations Program Manager, Change Implementation at Mainspring Energy (up to $184k) <https://jobs.lever.co/mainspringenergy/d8a13439-e237-42a3-91a3-b0d2e7bdf376>"
 ]
 }
