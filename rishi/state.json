@@ -1142,6 +1142,7 @@
 "phantom|senior product manager prediction markets": "2026-11-26",
 "phil|senior product manager launch and client success": "2026-11-26",
 "pico pico net|network implementation engineer": "2026-11-26",
+"pine services group|sage intacct sales engineer": "2026-12-03",
 "pinecone|solutions engineer": "2026-11-26",
 "ping identity|partner sales engineer france": "2026-11-26",
 "ping identity|technical account manager": "2026-11-26",
@@ -1373,6 +1374,7 @@
 "singular|senior solutions engineer": "2026-11-26",
 "singular|solutions consultant": "2026-11-26",
 "sitecore|technical consultant customer adoption": "2026-12-02",
+"sky climber|permanent installation sales engineer": "2026-12-03",
 "skydio|drone platform integration network support engineer": "2026-11-26",
 "skydio|solutions engineer commercial": "2026-11-26",
 "skydio|solutions engineer commercial site security": "2026-11-26",
@@ -1743,7 +1745,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-03",
-"last_run": "2026-12-03T20:20:10+00:00",
+"last_run": "2026-12-03T20:35:21+00:00",
 "meh_buffer": [
 "\u2022 L1 Technical Support Engineer (Spanish-Speaking) at Abnormal (pay not listed) <https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking>"
 ],
@@ -6425,6 +6427,14 @@
 "builtin:12791703": {
 "t": "2026-12-03",
 "tier": "stepping"
+},
+"builtin:12796711": {
+"t": "2026-12-03",
+"tier": "ringer"
+},
+"builtin:12796723": {
+"t": "2026-12-03",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12687,6 +12697,8 @@
 }
 },
 "summary_buffer": [
-"\u2022 Senior Sales Engineer at Leena AI (pay not listed) <https://www.builtinchicago.org/job/senior-sales-engineer/12791703>"
+"\u2022 Senior Sales Engineer at Leena AI (pay not listed) <https://www.builtinchicago.org/job/senior-sales-engineer/12791703>",
+"\u2022 Sage Intacct Sales Engineer at Pine Services Group (pay not listed) <https://www.builtinchicago.org/job/sage-intacct-sales-engineer/12796723>",
+"\u2022 Permanent Installation Sales Engineer at Sky Climber LLC (pay not listed) <https://www.builtinchicago.org/job/permanent-installation-sales-engineer/12796711>"
 ]
 }
