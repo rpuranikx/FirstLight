@@ -284,6 +284,7 @@
 "census|senior solutions architect enterprise": "2026-11-26",
 "centaur labs|senior sales engineer": "2026-11-26",
 "centaur labs|technical product manager senior tpm labeling tools": "2026-11-26",
+"center for internet security|senior cybersecurity solutions engineer remote": "2026-12-03",
 "ceribell|solutions engineer": "2026-12-01",
 "certifyos|senior applied ai engineer voice agents": "2026-12-02",
 "certifyos|senior product manager forward deployed us": "2026-11-26",
@@ -907,6 +908,7 @@
 "legion technologies|senior solutions consultant": "2026-11-27",
 "legion|senior solutions consultant": "2026-11-26",
 "legrand|field sales engineer": "2026-12-01",
+"lenze americas|market development sales engineer general motion control": "2026-12-03",
 "leolabs|radar product manager": "2026-11-26",
 "leolabs|software product manager": "2026-11-26",
 "letter ai|sales engineer": "2026-11-26",
@@ -1180,6 +1182,7 @@
 "pwc|fraud analytics ai engineer senior associate": "2026-12-01",
 "pwc|guidewire ai engineer consultant senior associate": "2026-11-26",
 "pwc|managed services generative ai solutions architect senior associate": "2026-11-26",
+"pwc|servicenow solution consultant ai engineer senior associate": "2026-12-03",
 "quadric|field application customer engineer npu hardware": "2026-11-26",
 "quadric|forward deployed engineer": "2026-12-01",
 "qualtrics|senior solution consultant fsi": "2026-11-26",
@@ -1717,7 +1720,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-03T04:09:49+00:00",
+"last_run": "2026-12-03T04:24:57+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
@@ -4584,6 +4587,9 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"builtin:12245446": {
+"t": "2026-12-03"
+},
 "builtin:12247063": {
 "dup": "greenhouse:sparetech:5036089101",
 "t": "2026-11-26"
@@ -6309,6 +6315,26 @@
 "drop": "asks 15+ years",
 "t": "2026-12-03",
 "tier": null
+},
+"builtin:12761304": {
+"t": "2026-12-03"
+},
+"builtin:12761310": {
+"t": "2026-12-03",
+"tier": "ringer"
+},
+"builtin:12761350": {
+"t": "2026-12-03",
+"tier": "ringer"
+},
+"builtin:12761448": {
+"drop": "asks 8+ years",
+"t": "2026-12-03",
+"tier": null
+},
+"builtin:12761580": {
+"t": "2026-12-03",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12470,6 +12496,9 @@
 },
 "summary_buffer": [
 "\u2022 Acumatica Solutions Engineer at Blytheco (up to $175k) <https://www.builtinchicago.org/job/acumatica-solutions-engineer/12757661>",
-"\u2022 Solutions Engineer at Choco (up to $125k) <https://www.builtinchicago.org/job/solutions-engineer/11947778>"
+"\u2022 Solutions Engineer at Choco (up to $125k) <https://www.builtinchicago.org/job/solutions-engineer/11947778>",
+"\u2022 Senior Cybersecurity Solutions Engineer - Remote at Center for Internet Security (up to $163k) <https://www.builtinchicago.org/job/senior-cybersecurity-solutions-engineer-remote/12761580>",
+"\u2022 Market Development Sales Engineer - General Motion Control at Lenze Americas (up to $155k) <https://www.builtinchicago.org/job/market-development-sales-engineer-general-motion-control/12761350>",
+"\u2022 ServiceNow Solution Consultant - AI Engineer - Senior Associate at PwC (up to $202k) <https://www.builtinchicago.org/job/servicenow-solution-consultant-ai-engineer-senior-associate/12761310>"
 ]
 }
