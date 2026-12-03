@@ -1411,6 +1411,7 @@
 "solace|product manager": "2026-11-26",
 "solace|senior associate product manager": "2026-11-26",
 "solace|technical product manager": "2026-11-26",
+"solventum|commercial technologies applied ai automation engineer": "2026-12-03",
 "sonarsource|technical account manager technical advisory": "2026-11-26",
 "sonrai security|sales engineer": "2026-11-26",
 "sortly|senior product manager": "2026-11-26",
@@ -1737,7 +1738,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-03",
-"last_run": "2026-12-03T18:49:16+00:00",
+"last_run": "2026-12-03T19:04:26+00:00",
 "meh_buffer": [
 "\u2022 L1 Technical Support Engineer (Spanish-Speaking) at Abnormal (pay not listed) <https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking>"
 ],
@@ -6405,6 +6406,10 @@
 "tier": "stretch"
 },
 "builtin:12782122": {
+"t": "2026-12-03",
+"tier": "stretch"
+},
+"builtin:12789908": {
 "t": "2026-12-03",
 "tier": "stretch"
 },
@@ -12663,6 +12668,7 @@
 "\u2022 Forward Deployed Engineer at Lunon (up to $200k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12777063>",
 "\u2022 Manager, Delivery Solutions Architect - Financial Services at Databricks (up to $270k OTE) <https://databricks.com/company/careers/open-positions/job?gh_jid=8934249002>",
 "\u2022 Applied AI Engineer - AI Finance Agent at BJAK (pay not listed) <https://www.builtinchicago.org/job/applied-ai-engineer-ai-finance-agent/12782122>",
-"\u2022 Technical Program Manager, Internal Systems at Stripe (pay not listed) <https://stripe.com/jobs/search?gh_jid=8223113>"
+"\u2022 Technical Program Manager, Internal Systems at Stripe (pay not listed) <https://stripe.com/jobs/search?gh_jid=8223113>",
+"\u2022 Commercial Technologies Applied AI Automation Engineer at Solventum (up to $132k) <https://www.builtinchicago.org/job/commercial-technologies-applied-ai-automation-engineer/12789908>"
 ]
 }
