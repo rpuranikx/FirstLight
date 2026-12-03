@@ -1503,6 +1503,7 @@
 "sysdig|senior customer solutions engineer central us": "2026-11-26",
 "sysdig|senior customer solutions engineer us west coast": "2026-11-26",
 "t mobile|senior sales engineer technical partner product mgmt": "2026-11-26",
+"tactacam|e commerce product manager defend": "2026-12-03",
 "tae technologies|sales engineer": "2026-11-26",
 "tailor|associate forward deployed product manager": "2026-11-26",
 "tailor|forward deployed product designer fdpsd us remote": "2026-11-26",
@@ -1710,7 +1711,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-03T00:07:18+00:00",
+"last_run": "2026-12-03T00:22:24+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
@@ -6267,6 +6268,10 @@
 },
 "builtin:12755202": {
 "t": "2026-12-03"
+},
+"builtin:12755398": {
+"t": "2026-12-03",
+"tier": "stepping"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -11943,6 +11948,9 @@
 "t": "2026-12-02",
 "tier": "meh"
 },
+"remoteok:1138431": {
+"t": "2026-12-03"
+},
 "rippling:bamboo-health-careers:ad3fcc9d-803b-472f-9dc2-d70ab0e3d746": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -12426,6 +12434,7 @@
 "\u2022 Solutions Specialist, Corrections at Skydio (up to $200k) <https://jobs.ashbyhq.com/skydio/aa31bb69-abd9-4fda-9062-ee6ea6be958f>",
 "\u2022 Senior Solutions Engineer, Higher Ed/Government at Coursera + Udemy (up to $180k) <https://www.builtinchicago.org/job/senior-solutions-engineer-higher-ed-government/12755134>",
 "\u2022 Senior Sales Engineer, Enterprise Sales at Coursera + Udemy (up to $180k) <https://www.builtinchicago.org/job/senior-sales-engineer-enterprise-sales/12755133>",
-"\u2022 Technical Co-Founder / Founding AI Engineer at Patient Data Collective (pay not listed) <https://www.builtinchicago.org/job/technical-co-founder-founding-ai-engineer/10487400>"
+"\u2022 Technical Co-Founder / Founding AI Engineer at Patient Data Collective (pay not listed) <https://www.builtinchicago.org/job/technical-co-founder-founding-ai-engineer/10487400>",
+"\u2022 E-Commerce Product Manager, DEFEND at Tactacam (pay not listed) <https://www.builtinchicago.org/job/e-commerce-product-manager-defend/12755398>"
 ]
 }
