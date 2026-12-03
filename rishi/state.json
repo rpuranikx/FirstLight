@@ -6,7 +6,7 @@
 "jobs.foundrygroup.com": 1795700638,
 "jobs.generalcatalyst.com": 1796304794,
 "jobs.ggvc.com": 1796302270,
-"jobs.headline.com": 1796215384,
+"jobs.headline.com": 1796301815,
 "jobs.hydeparkvp.com": 1796132895,
 "jobs.insightpartners.com": 1796304050,
 "jobs.khoslaventures.com": 1796304083,
@@ -1729,15 +1729,9 @@
 "zscaler|commercial sales engineer south": "2026-12-02",
 "zumper|product manager data": "2026-11-26"
 },
-"last_daily": "2026-12-02",
-"last_run": "2026-12-03T13:45:55+00:00",
-"meh_buffer": [
-"\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
-"\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
-"\u2022 Support Engineer at EULER (pay not listed) <https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415>",
-"\u2022 Microsoft Business Applications Support Engineer at TTEC Digital (pay not listed) <https://weworkremotely.com/remote-jobs/ttec-digital-microsoft-business-applications-support-engineer>",
-"\u2022 DEX-Nexthink Support Engineer at Anovia (pay not listed) <https://remoteOK.com/remote-jobs/remote-dex-nexthink-support-engineer-anovia-1138425>"
-],
+"last_daily": "2026-12-03",
+"last_run": "2026-12-03T14:00:59+00:00",
+"meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
 "t": "2026-11-26",
