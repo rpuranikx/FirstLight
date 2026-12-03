@@ -298,6 +298,7 @@
 "chestnut|forward deployed product manager": "2026-11-26",
 "chime|ai ml engineer": "2026-11-26",
 "chiri|applied ai engineer document intelligence": "2026-11-26",
+"choco|solutions engineer": "2026-12-03",
 "circleci|senior support engineer": "2026-11-26",
 "cisco|solutions engineer splunk remote": "2026-11-26",
 "civicplus|technical support engineer iii": "2026-11-26",
@@ -1716,7 +1717,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-03T02:38:57+00:00",
+"last_run": "2026-12-03T02:53:58+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
@@ -4089,6 +4090,10 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"builtin:11947778": {
+"t": "2026-12-03",
+"tier": "ringer"
+},
 "builtin:11954963": {
 "dup": "wwr:https://weworkremotely.com/remote-jobs/jfrog-solution-architect-new-logo-presales",
 "t": "2026-11-26"
@@ -6299,6 +6304,11 @@
 },
 "builtin:12759482": {
 "t": "2026-12-03"
+},
+"builtin:12759715": {
+"drop": "asks 15+ years",
+"t": "2026-12-03",
+"tier": null
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12459,6 +12469,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Acumatica Solutions Engineer at Blytheco (up to $175k) <https://www.builtinchicago.org/job/acumatica-solutions-engineer/12757661>"
+"\u2022 Acumatica Solutions Engineer at Blytheco (up to $175k) <https://www.builtinchicago.org/job/acumatica-solutions-engineer/12757661>",
+"\u2022 Solutions Engineer at Choco (up to $125k) <https://www.builtinchicago.org/job/solutions-engineer/11947778>"
 ]
 }
