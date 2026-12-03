@@ -1453,6 +1453,7 @@
 "stacks|solutions consultant east coast": "2026-11-26",
 "stacks|solutions consultant west coast": "2026-11-26",
 "startree|technical support engineer": "2026-11-26",
+"staysup|ai engineer founding engineer": "2026-12-03",
 "steel partners holdings l p|technical sales engineer": "2026-11-26",
 "stelo labs|stelo support engineer oracle dba": "2026-11-26",
 "storyblok|technical support engineer ii costa rica colombia mexico": "2026-11-26",
@@ -1721,7 +1722,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-03T07:41:58+00:00",
+"last_run": "2026-12-03T07:57:06+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
@@ -11804,6 +11805,10 @@
 "hn:50735983": {
 "t": "2026-12-02"
 },
+"hn:50742258": {
+"t": "2026-12-03",
+"tier": "stretch"
+},
 "lever:CollectlyInc:3970db26-a1e3-4312-84cc-9b93f84b880b": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -12533,6 +12538,7 @@
 "\u2022 Senior Cybersecurity Solutions Engineer - Remote at Center for Internet Security (up to $163k) <https://www.builtinchicago.org/job/senior-cybersecurity-solutions-engineer-remote/12761580>",
 "\u2022 Market Development Sales Engineer - General Motion Control at Lenze Americas (up to $155k) <https://www.builtinchicago.org/job/market-development-sales-engineer-general-motion-control/12761350>",
 "\u2022 ServiceNow Solution Consultant - AI Engineer - Senior Associate at PwC (up to $202k) <https://www.builtinchicago.org/job/servicenow-solution-consultant-ai-engineer-senior-associate/12761310>",
-"\u2022 Product Manager, AI Expert at Weekday, Inc. (pay not listed) <https://www.builtinchicago.org/job/product-manager-ai-expert/12765368>"
+"\u2022 Product Manager, AI Expert at Weekday, Inc. (pay not listed) <https://www.builtinchicago.org/job/product-manager-ai-expert/12765368>",
+"\u2022 AI Engineer / Founding Engineer at StaysUp (pay not listed) <https://news.ycombinator.com/item?id=50742258>"
 ]
 }
