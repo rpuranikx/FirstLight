@@ -1498,6 +1498,7 @@
 "stripe|specialist solutions architect tax": "2026-11-26",
 "stripe|technical program manager extensibility": "2026-11-26",
 "stripe|technical program manager extensibility platform": "2026-11-26",
+"stripe|technical program manager internal systems": "2026-12-03",
 "stripe|technical program manager money as a service": "2026-11-26",
 "stripe|technical solutions engineer": "2026-11-26",
 "stryker|senior implementation engineer remote": "2026-11-26",
@@ -1736,7 +1737,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-03",
-"last_run": "2026-12-03T18:34:17+00:00",
+"last_run": "2026-12-03T18:49:16+00:00",
 "meh_buffer": [
 "\u2022 L1 Technical Support Engineer (Spanish-Speaking) at Abnormal (pay not listed) <https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking>"
 ],
@@ -11674,6 +11675,10 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"greenhouse:stripe:8223113": {
+"t": "2026-12-03",
+"tier": "stepping"
+},
 "greenhouse:stripe:8227563": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -12657,6 +12662,7 @@
 "\u2022 Senior Value Engineer at Celonis (pay not listed) <https://job-boards.greenhouse.io/celonis/jobs/8219358003?gh_jid=8219358003>",
 "\u2022 Forward Deployed Engineer at Lunon (up to $200k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12777063>",
 "\u2022 Manager, Delivery Solutions Architect - Financial Services at Databricks (up to $270k OTE) <https://databricks.com/company/careers/open-positions/job?gh_jid=8934249002>",
-"\u2022 Applied AI Engineer - AI Finance Agent at BJAK (pay not listed) <https://www.builtinchicago.org/job/applied-ai-engineer-ai-finance-agent/12782122>"
+"\u2022 Applied AI Engineer - AI Finance Agent at BJAK (pay not listed) <https://www.builtinchicago.org/job/applied-ai-engineer-ai-finance-agent/12782122>",
+"\u2022 Technical Program Manager, Internal Systems at Stripe (pay not listed) <https://stripe.com/jobs/search?gh_jid=8223113>"
 ]
 }
