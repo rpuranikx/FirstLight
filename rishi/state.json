@@ -941,6 +941,7 @@
 "lumos|product manager access reviews": "2026-11-26",
 "lunon|forward deployed ai engineer": "2026-11-26",
 "lunon|forward deployed data engineer": "2026-11-26",
+"lunon|forward deployed engineer": "2026-12-03",
 "lyra health|solutions consultant": "2026-11-26",
 "lyra|applied ai engineer": "2026-11-26",
 "lyric|forward deployed supply chain engineer us": "2026-11-26",
@@ -1732,7 +1733,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-03",
-"last_run": "2026-12-03T16:02:26+00:00",
+"last_run": "2026-12-03T16:17:38+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -6392,6 +6393,10 @@
 "drop": "asks 7+ years",
 "t": "2026-12-03",
 "tier": null
+},
+"builtin:12777063": {
+"t": "2026-12-03",
+"tier": "stretch"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12629,6 +12634,7 @@
 "summary_buffer": [
 "\u2022 Forward Deployed Web Scraping Engineer at Kadoa (pay not listed) <https://news.ycombinator.com/item?id=50744204>",
 "\u2022 AI Product Manager at Fuse Finance (pay not listed) <https://app.pipol.me/jobs/fuse/3087e424-3584-433b-b751-84f890edf49f>",
-"\u2022 Senior Value Engineer at Celonis (pay not listed) <https://job-boards.greenhouse.io/celonis/jobs/8219358003?gh_jid=8219358003>"
+"\u2022 Senior Value Engineer at Celonis (pay not listed) <https://job-boards.greenhouse.io/celonis/jobs/8219358003?gh_jid=8219358003>",
+"\u2022 Forward Deployed Engineer at Lunon (up to $200k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12777063>"
 ]
 }
