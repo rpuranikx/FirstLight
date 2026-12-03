@@ -516,6 +516,7 @@
 "dragos|senior solutions architect usa": "2026-11-26",
 "dropbox|implementation architect": "2026-11-26",
 "dropbox|senior product manager web experience": "2026-12-02",
+"dropbox|technical account manager": "2026-12-03",
 "dscout|senior forward deployed engineer full stack": "2026-11-26",
 "dscout|senior product manager": "2026-11-26",
 "dynatrace|solutions engineer remote midwest": "2026-11-26",
@@ -1756,9 +1757,10 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-03",
-"last_run": "2026-12-03T23:37:09+00:00",
+"last_run": "2026-12-03T23:52:33+00:00",
 "meh_buffer": [
-"\u2022 L1 Technical Support Engineer (Spanish-Speaking) at Abnormal (pay not listed) <https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking>"
+"\u2022 L1 Technical Support Engineer (Spanish-Speaking) at Abnormal (pay not listed) <https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking>",
+"\u2022 Technical Account Manager at Dropbox (up to $273k) <https://jobs.dropbox.com/listing/8411607?gh_jid=8411607>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -11171,6 +11173,10 @@
 "greenhouse:dropbox:8374438": {
 "dup": "wwr:https://weworkremotely.com/remote-jobs/dropbox-implementation-architect",
 "t": "2026-11-26"
+},
+"greenhouse:dropbox:8411607": {
+"t": "2026-12-03",
+"tier": "meh"
 },
 "greenhouse:dropbox:8430062": {
 "t": "2026-12-02",
