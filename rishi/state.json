@@ -783,6 +783,7 @@
 "humana|forward deployed engineer senior data analytics": "2026-11-26",
 "huntress|sales engineer ii vars": "2026-11-26",
 "huron|microsoft dynamics 365 technical consultant developer": "2026-11-26",
+"icertis|product manager gtm systems ai": "2026-12-03",
 "iceye|sales engineer missions business": "2026-11-26",
 "iceye|senior sales engineer missions business": "2026-11-26",
 "ideas|client product manager": "2026-11-26",
@@ -1722,7 +1723,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-03T08:42:41+00:00",
+"last_run": "2026-12-03T08:57:45+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
@@ -6352,6 +6353,10 @@
 "tier": null
 },
 "builtin:12765368": {
+"t": "2026-12-03",
+"tier": "stepping"
+},
+"builtin:12766721": {
 "t": "2026-12-03",
 "tier": "stepping"
 },
@@ -12539,6 +12544,7 @@
 "\u2022 Market Development Sales Engineer - General Motion Control at Lenze Americas (up to $155k) <https://www.builtinchicago.org/job/market-development-sales-engineer-general-motion-control/12761350>",
 "\u2022 ServiceNow Solution Consultant - AI Engineer - Senior Associate at PwC (up to $202k) <https://www.builtinchicago.org/job/servicenow-solution-consultant-ai-engineer-senior-associate/12761310>",
 "\u2022 Product Manager, AI Expert at Weekday, Inc. (pay not listed) <https://www.builtinchicago.org/job/product-manager-ai-expert/12765368>",
-"\u2022 AI Engineer / Founding Engineer at StaysUp (pay not listed) <https://news.ycombinator.com/item?id=50742258>"
+"\u2022 AI Engineer / Founding Engineer at StaysUp (pay not listed) <https://news.ycombinator.com/item?id=50742258>",
+"\u2022 Product Manager, GTM Systems & AI at Icertis (up to $130k) <https://www.builtinchicago.org/job/product-manager-gtm-systems-ai/12766721>"
 ]
 }
