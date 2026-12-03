@@ -1220,6 +1220,7 @@
 "redox|senior solutions engineer": "2026-12-02",
 "rekor|product manager": "2026-11-27",
 "relationalai|solution engineer": "2026-11-26",
+"relx|product manager ii analytics": "2026-12-03",
 "relx|vertical solutions consultant": "2026-11-27",
 "renesas electronics|senior implementation engineer": "2026-11-26",
 "rescale|customer success engineer public sector": "2026-11-26",
@@ -1260,6 +1261,7 @@
 "sage integration holdings|solutions architect": "2026-11-26",
 "sailpoint|it product manager": "2026-11-26",
 "sailthru|product manager growth strategy": "2026-11-26",
+"salesforce|applied ai architect consumer business services": "2026-12-03",
 "salesforce|applied ai architect customer enablement strategic operations": "2026-12-01",
 "salesforce|senior technical consultant informatica mdm": "2026-11-26",
 "salesforce|solution engineer pre sales all levels": "2026-12-01",
@@ -1522,6 +1524,7 @@
 "tastytrade tastylive tastyfx tastycrypto|senior product manager ai": "2026-12-02",
 "tastytrade tastylive tastyfx tastycrypto|senior product manager growth engagement": "2026-12-02",
 "tebra|senior product manager": "2026-11-26",
+"tecalliance|product manager north america tecdatahub opticat mcp": "2026-12-03",
 "techstars|product manager engineering": "2026-11-26",
 "teladoc health|associate technical product implementation specialist": "2026-11-26",
 "teleport|site reliability engineer forward deployed": "2026-11-26",
@@ -1712,7 +1715,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-03T01:07:53+00:00",
+"last_run": "2026-12-03T01:23:03+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
@@ -6276,6 +6279,18 @@
 },
 "builtin:12756968": {
 "t": "2026-12-03"
+},
+"builtin:12757281": {
+"t": "2026-12-03",
+"tier": "stepping"
+},
+"builtin:12757370": {
+"t": "2026-12-03",
+"tier": "stepping"
+},
+"builtin:12757455": {
+"t": "2026-12-03",
+"tier": "stretch"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12435,15 +12450,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Senior Product Manager at Onebrief (up to $210k) <https://jobs.ashbyhq.com/onebrief/b57402f5-e29d-4d41-8c3e-15a6eadb58ad>",
-"\u2022 Senior ERP Product Manager | REMOTE at Distru (up to $200k) <https://www.builtinchicago.org/job/senior-erp-product-manager-remote/12753764>",
-"\u2022 Solutions Engineer, Post-Sales - US - Remote (West Coast) at RudderStack (pay not listed) <https://ats.rippling.com/rudderstack-careers/jobs/2047d021-58c9-47e1-bb81-2227614ed322>",
-"\u2022 Solutions Specialist, Corrections at Skydio (up to $200k) <https://jobs.ashbyhq.com/skydio/aa31bb69-abd9-4fda-9062-ee6ea6be958f>",
-"\u2022 Senior Solutions Engineer, Higher Ed/Government at Coursera + Udemy (up to $180k) <https://www.builtinchicago.org/job/senior-solutions-engineer-higher-ed-government/12755134>",
-"\u2022 Senior Sales Engineer, Enterprise Sales at Coursera + Udemy (up to $180k) <https://www.builtinchicago.org/job/senior-sales-engineer-enterprise-sales/12755133>",
-"\u2022 Technical Co-Founder / Founding AI Engineer at Patient Data Collective (pay not listed) <https://www.builtinchicago.org/job/technical-co-founder-founding-ai-engineer/10487400>",
-"\u2022 E-Commerce Product Manager, DEFEND at Tactacam (pay not listed) <https://www.builtinchicago.org/job/e-commerce-product-manager-defend/12755398>",
-"\u2022 Senior Operations Program Manager, Change Implementation at Mainspring Energy (up to $184k) <https://jobs.lever.co/mainspringenergy/d8a13439-e237-42a3-91a3-b0d2e7bdf376>"
-]
+"summary_buffer": []
 }
