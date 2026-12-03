@@ -410,6 +410,7 @@
 "cortex by palo alto networks|senior partner solutions architect": "2026-11-26",
 "cortex by palo alto networks|solutions architect service creation": "2026-11-26",
 "cortex by palo alto networks|solutions engineer endpoint west": "2026-11-26",
+"couchbase|solutions engineer": "2026-12-03",
 "counsel health|physician ai engineer": "2026-11-26",
 "coursera udemy|senior sales engineer enterprise sales": "2026-12-03",
 "coursera udemy|senior solutions engineer higher ed government": "2026-12-03",
@@ -1746,7 +1747,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-03",
-"last_run": "2026-12-03T21:35:55+00:00",
+"last_run": "2026-12-03T21:51:04+00:00",
 "meh_buffer": [
 "\u2022 L1 Technical Support Engineer (Spanish-Speaking) at Abnormal (pay not listed) <https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking>"
 ],
@@ -6441,6 +6442,10 @@
 "drop": "asks 6+ years",
 "t": "2026-12-03",
 "tier": null
+},
+"builtin:12801025": {
+"t": "2026-12-03",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12710,6 +12715,7 @@
 "\u2022 Senior Sales Engineer at Leena AI (pay not listed) <https://www.builtinchicago.org/job/senior-sales-engineer/12791703>",
 "\u2022 Sage Intacct Sales Engineer at Pine Services Group (pay not listed) <https://www.builtinchicago.org/job/sage-intacct-sales-engineer/12796723>",
 "\u2022 Permanent Installation Sales Engineer at Sky Climber LLC (pay not listed) <https://www.builtinchicago.org/job/permanent-installation-sales-engineer/12796711>",
-"\u2022 Senior Technical Program Manager at Signifyd (up to $180k) <https://job-boards.greenhouse.io/signifyd95/jobs/8434239>"
+"\u2022 Senior Technical Program Manager at Signifyd (up to $180k) <https://job-boards.greenhouse.io/signifyd95/jobs/8434239>",
+"\u2022 Solutions Engineer at Couchbase (up to $147k) <https://www.builtinchicago.org/job/solutions-engineer/12801025>"
 ]
 }
