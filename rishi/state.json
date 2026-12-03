@@ -404,6 +404,8 @@
 "cortex by palo alto networks|solutions architect service creation": "2026-11-26",
 "cortex by palo alto networks|solutions engineer endpoint west": "2026-11-26",
 "counsel health|physician ai engineer": "2026-11-26",
+"coursera udemy|senior sales engineer enterprise sales": "2026-12-03",
+"coursera udemy|senior solutions engineer higher ed government": "2026-12-03",
 "coveo|forward deployed engineer": "2026-11-26",
 "coverbase|solutions consultant": "2026-11-26",
 "cpc|erp solutions engineer": "2026-11-26",
@@ -1113,6 +1115,7 @@
 "pallet|sales engineer ocean carriers industry remote": "2026-11-26",
 "paradigm|technical support engineer": "2026-11-26",
 "partnerize|senior technical project manager compliance certifications": "2026-11-26",
+"patient data collective|technical co founder founding ai engineer": "2026-12-03",
 "payabli|forward deployed engineer": "2026-11-26",
 "pearl|senior product manager": "2026-11-26",
 "perficient|senior technical consultant": "2026-11-26",
@@ -1707,7 +1710,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-02",
-"last_run": "2026-12-02T23:52:04+00:00",
+"last_run": "2026-12-03T00:07:18+00:00",
 "meh_buffer": [
 "\u2022 Customer Success Engineer, Northeast at Cribl (up to $160k) <https://cribl.io/job-detail/?gh_jid=6274174004>",
 "\u2022 Personalized Support Engineer at Twilio (pay not listed) <https://weworkremotely.com/remote-jobs/twilio-personalized-support-engineer>",
@@ -3467,6 +3470,10 @@
 "builtin:10481352": {
 "t": "2026-11-26",
 "tier": "stepping"
+},
+"builtin:10487400": {
+"t": "2026-12-03",
+"tier": "stretch"
 },
 "builtin:10585030": {
 "t": "2026-11-26",
@@ -6244,6 +6251,22 @@
 "builtin:12753764": {
 "t": "2026-12-02",
 "tier": "stepping"
+},
+"builtin:12755133": {
+"t": "2026-12-03",
+"tier": "ringer"
+},
+"builtin:12755134": {
+"t": "2026-12-03",
+"tier": "ringer"
+},
+"builtin:12755146": {
+"drop": "asks 7+ years",
+"t": "2026-12-03",
+"tier": null
+},
+"builtin:12755202": {
+"t": "2026-12-03"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12400,6 +12423,9 @@
 "\u2022 Senior Product Manager at Onebrief (up to $210k) <https://jobs.ashbyhq.com/onebrief/b57402f5-e29d-4d41-8c3e-15a6eadb58ad>",
 "\u2022 Senior ERP Product Manager | REMOTE at Distru (up to $200k) <https://www.builtinchicago.org/job/senior-erp-product-manager-remote/12753764>",
 "\u2022 Solutions Engineer, Post-Sales - US - Remote (West Coast) at RudderStack (pay not listed) <https://ats.rippling.com/rudderstack-careers/jobs/2047d021-58c9-47e1-bb81-2227614ed322>",
-"\u2022 Solutions Specialist, Corrections at Skydio (up to $200k) <https://jobs.ashbyhq.com/skydio/aa31bb69-abd9-4fda-9062-ee6ea6be958f>"
+"\u2022 Solutions Specialist, Corrections at Skydio (up to $200k) <https://jobs.ashbyhq.com/skydio/aa31bb69-abd9-4fda-9062-ee6ea6be958f>",
+"\u2022 Senior Solutions Engineer, Higher Ed/Government at Coursera + Udemy (up to $180k) <https://www.builtinchicago.org/job/senior-solutions-engineer-higher-ed-government/12755134>",
+"\u2022 Senior Sales Engineer, Enterprise Sales at Coursera + Udemy (up to $180k) <https://www.builtinchicago.org/job/senior-sales-engineer-enterprise-sales/12755133>",
+"\u2022 Technical Co-Founder / Founding AI Engineer at Patient Data Collective (pay not listed) <https://www.builtinchicago.org/job/technical-co-founder-founding-ai-engineer/10487400>"
 ]
 }
