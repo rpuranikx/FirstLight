@@ -913,6 +913,7 @@
 "lean layer|hubspot technical consultant": "2026-11-26",
 "lean layer|salesforce technical consultant": "2026-11-26",
 "leap|technical product manager data platform": "2026-11-26",
+"leena ai|senior sales engineer": "2026-12-03",
 "legion security|sales engineer": "2026-11-26",
 "legion technologies|senior solutions consultant": "2026-11-27",
 "legion|senior solutions consultant": "2026-11-26",
@@ -1742,7 +1743,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-03",
-"last_run": "2026-12-03T19:19:35+00:00",
+"last_run": "2026-12-03T19:34:41+00:00",
 "meh_buffer": [
 "\u2022 L1 Technical Support Engineer (Spanish-Speaking) at Abnormal (pay not listed) <https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking>"
 ],
@@ -6420,6 +6421,10 @@
 "builtin:12789908": {
 "t": "2026-12-03",
 "tier": "stretch"
+},
+"builtin:12791703": {
+"t": "2026-12-03",
+"tier": "stepping"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12681,5 +12686,7 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Senior Sales Engineer at Leena AI (pay not listed) <https://www.builtinchicago.org/job/senior-sales-engineer/12791703>"
+]
 }
