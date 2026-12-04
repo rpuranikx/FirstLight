@@ -1583,6 +1583,7 @@
 "tessian|senior sales engineer data security": "2026-11-26",
 "thatch|partner engineer": "2026-11-26",
 "thatch|product manager": "2026-11-26",
+"thatch|product manager brokers": "2026-12-04",
 "thatch|product manager finfra": "2026-11-26",
 "thinkwell is hiring ai engineers full stack developers business development specialists|remote us thinkwell https thinkwell ai online is an early stage ai consulting and it services company working on generative ai llms autonomous agents intelligent automation and custom software solutions we re seeking mid level and senior level professionals for three positions 1 ai engineer python llms generative ai ai agents api integrations and intelligent automation 2 full stack developer javascript typescript react node js or python databases apis and web application development 3 business development specialist client acquisition market research sales partnerships and business growth in ai and it services location remote united states only": "2026-12-01",
 "thrive market|senior product manager consumer": "2026-11-26",
@@ -1760,7 +1761,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-03",
-"last_run": "2026-12-04T02:27:03+00:00",
+"last_run": "2026-12-04T02:42:12+00:00",
 "meh_buffer": [
 "\u2022 L1 Technical Support Engineer (Spanish-Speaking) at Abnormal (pay not listed) <https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking>",
 "\u2022 Technical Account Manager at Dropbox (up to $273k) <https://jobs.dropbox.com/listing/8411607?gh_jid=8411607>"
@@ -11970,6 +11971,10 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"greenhouse:thatch:5501889008": {
+"t": "2026-12-04",
+"tier": "stepping"
+},
 "greenhouse:thrivemarket:4436333009": {
 "dup": "getro-3293:97885170",
 "t": "2026-11-26"
@@ -12875,6 +12880,7 @@
 "\u2022 Product Manager - Money Movement at Northern Trust (up to $151k) <https://www.builtinchicago.org/job/product-manager-money-movement/12077971>",
 "\u2022 Forward Deployed Engineer at Alliance Laundry Systems LLC (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/12814716>",
 "\u2022 Senior Technical Consultant at DAS Health (pay not listed) <https://www.builtinchicago.org/job/senior-technical-consultant/12815097>",
-"\u2022 Sales Engineer at ABB (pay not listed) <https://www.builtinchicago.org/job/sales-engineer/11425727>"
+"\u2022 Sales Engineer at ABB (pay not listed) <https://www.builtinchicago.org/job/sales-engineer/11425727>",
+"\u2022 Product Manager: Brokers at Thatch (up to $210k) <https://thatch.com/jobs/5501889008?gh_jid=5501889008>"
 ]
 }
