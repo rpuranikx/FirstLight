@@ -449,6 +449,7 @@
 "crowdstrike|federal sales engineer civilian remote dmv": "2026-11-26",
 "crowdstrike|idp implementation engineer remote": "2026-11-30",
 "crowdstrike|regional sales engineer remote": "2026-11-26",
+"crowdstrike|senior gtm ai engineer remote": "2026-12-04",
 "crowe global|microsoft ai business solutions implementation consultant": "2026-12-04",
 "csaa insurance group|ai ml engineer remote": "2026-11-30",
 "csaa insurance group|data solutions architect remote": "2026-11-26",
@@ -466,6 +467,7 @@
 "cyera|solution architect agentic security": "2026-11-26",
 "cyera|solution architect identity security gsi us": "2026-11-26",
 "cyera|solutions architect dlp octo": "2026-11-26",
+"danaher corporation|senior national solutions architect digital pathology": "2026-12-04",
 "darktrace|senior solutions engineer enterprise": "2026-12-01",
 "das health|senior technical consultant": "2026-12-04",
 "dash0|enterprise solutions engineer west coast": "2026-11-26",
@@ -1787,7 +1789,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-04",
-"last_run": "2026-12-04T21:53:32+00:00",
+"last_run": "2026-12-04T22:08:41+00:00",
 "meh_buffer": [
 "\u2022 Senior Technical Support Engineer - Czechia (Midnight to 9 AM working hours) at Outreach (pay not listed) <https://jobs.lever.co/outreach/dbdbe0ec-5aa7-4942-b296-47d91c31a8a7>"
 ],
@@ -6495,6 +6497,10 @@
 "builtin:12762520": {
 "t": "2026-12-03"
 },
+"builtin:12763958": {
+"t": "2026-12-04",
+"tier": "stretch"
+},
 "builtin:12764002": {
 "drop": "asks 6+ years",
 "t": "2026-12-03",
@@ -6729,6 +6735,13 @@
 "builtin:12874459": {
 "t": "2026-12-04",
 "tier": "stepping"
+},
+"builtin:12880175": {
+"t": "2026-12-04",
+"tier": "stepping"
+},
+"builtin:12880567": {
+"t": "2026-12-04"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -13145,15 +13158,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Senior Product Solutions Architect, APM at Datadog (up to $246k) <https://careers.datadoghq.com/detail/8429524/?gh_jid=8429524>",
-"\u2022 Forward Deployed Product Manager, Consumer & Retail at Glean (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4760899005>",
-"\u2022 Forward Deployed Product Manager, Manufacturing at Glean (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4761010005>",
-"\u2022 Customer Solutions Architect at Nokia (pay not listed) <https://www.builtinchicago.org/job/customer-solutions-architect/12867960>",
-"\u2022 Sales Engineer - Medical Device Manufacturing at Trelleborg Sealing Solutions (up to $120k) <https://www.builtinchicago.org/job/sales-engineer-medical-device-manufacturing/12874348>",
-"\u2022 Growth Product Manager, Member Journey at NOCD (up to $160k) <https://www.builtinchicago.org/job/growth-product-manager-member-journey/12874459>",
-"\u2022 Solutions Architect at Onebrief (up to $220k) <https://jobs.ashbyhq.com/onebrief/d244a8a0-5bb8-4432-bd6a-b75e77a8ccf6>",
-"\u2022 Senior Product Manager (PayAdmin) at Branch International (pay not listed) <https://job-boards.greenhouse.io/branch/jobs/8225841003>",
-"\u2022 Senior Product Manager (Tax) at Branch International (pay not listed) <https://job-boards.greenhouse.io/branch/jobs/8225846003>"
-]
+"summary_buffer": []
 }
