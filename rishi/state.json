@@ -679,6 +679,7 @@
 "glean|forward deployed product manager financial services": "2026-12-04",
 "glean|forward deployed product manager healthcare": "2026-12-04",
 "glean|forward deployed product manager life sciences": "2026-12-04",
+"glean|forward deployed product manager manufacturing": "2026-12-04",
 "glean|founding forward deployed engineer": "2026-11-26",
 "glean|solutions architect": "2026-11-26",
 "glia|solutions architect us": "2026-11-26",
@@ -1780,7 +1781,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-04",
-"last_run": "2026-12-04T18:21:30+00:00",
+"last_run": "2026-12-04T18:36:39+00:00",
 "meh_buffer": [
 "\u2022 Senior Technical Support Engineer - Czechia (Midnight to 9 AM working hours) at Outreach (pay not listed) <https://jobs.lever.co/outreach/dbdbe0ec-5aa7-4942-b296-47d91c31a8a7>"
 ],
@@ -11542,6 +11543,10 @@
 "t": "2026-12-04",
 "tier": "stretch"
 },
+"greenhouse:gleanwork:4761010005": {
+"t": "2026-12-04",
+"tier": "stretch"
+},
 "greenhouse:grafanalabs:6121669004": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -12793,6 +12798,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/databricks-solutions-architect-manufacturing": {
 "t": "2026-12-03"
 },
+"wwr:https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail-travel-hospitality": {
+"t": "2026-12-04"
+},
 "wwr:https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-germany": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -12846,6 +12854,12 @@
 "wwr:https://weworkremotely.com/remote-jobs/glean-enterprise-solutions-engineer-east": {
 "t": "2026-11-27"
 },
+"wwr:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager": {
+"t": "2026-12-04"
+},
+"wwr:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-consumer-retail": {
+"t": "2026-12-04"
+},
 "wwr:https://weworkremotely.com/remote-jobs/glean-founding-forward-deployed-engineer": {
 "t": "2026-11-28"
 },
@@ -12855,6 +12869,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/grafana-labs-commercial-solutions-engineer-uk-remote": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"wwr:https://weworkremotely.com/remote-jobs/instacart-product-manager-ad-formats": {
+"t": "2026-12-04"
 },
 "wwr:https://weworkremotely.com/remote-jobs/intellipet-sales-consultant-uncapped-bonuses": {
 "t": "2026-11-26",
@@ -13009,6 +13026,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/stripe-integration-engineer-metronome": {
 "t": "2026-12-03"
 },
+"wwr:https://weworkremotely.com/remote-jobs/stripe-integration-engineer-metronome-1": {
+"t": "2026-12-04"
+},
 "wwr:https://weworkremotely.com/remote-jobs/talkspace-senior-ai-engineer": {
 "t": "2026-11-27",
 "tier": "stretch"
@@ -13071,6 +13091,7 @@
 },
 "summary_buffer": [
 "\u2022 Senior Product Solutions Architect, APM at Datadog (up to $246k) <https://careers.datadoghq.com/detail/8429524/?gh_jid=8429524>",
-"\u2022 Forward Deployed Product Manager, Consumer & Retail at Glean (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4760899005>"
+"\u2022 Forward Deployed Product Manager, Consumer & Retail at Glean (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4760899005>",
+"\u2022 Forward Deployed Product Manager, Manufacturing at Glean (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4761010005>"
 ]
 }
