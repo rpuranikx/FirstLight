@@ -1115,6 +1115,7 @@
 "onebridge|ai ml presales solutions architect": "2026-11-26",
 "onebrief|group product manager": "2026-11-26",
 "onebrief|senior product manager": "2026-12-02",
+"onebrief|solutions architect": "2026-12-04",
 "oneleet|fullstack engineer ai implementation": "2026-11-26",
 "oneleet|product manager": "2026-11-26",
 "ontic|solutions consultant": "2026-11-26",
@@ -1784,7 +1785,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-04",
-"last_run": "2026-12-04T21:23:13+00:00",
+"last_run": "2026-12-04T21:38:20+00:00",
 "meh_buffer": [
 "\u2022 Senior Technical Support Engineer - Czechia (Midnight to 9 AM working hours) at Outreach (pay not listed) <https://jobs.lever.co/outreach/dbdbe0ec-5aa7-4942-b296-47d91c31a8a7>"
 ],
@@ -2798,6 +2799,10 @@
 "ashby:onebrief:b57402f5-e29d-4d41-8c3e-15a6eadb58ad": {
 "t": "2026-12-02",
 "tier": "stepping"
+},
+"ashby:onebrief:d244a8a0-5bb8-4432-bd6a-b75e77a8ccf6": {
+"t": "2026-12-04",
+"tier": "ringer"
 },
 "ashby:oneleet:6d865ca7-1b9a-404a-b974-7c8a408a92bd": {
 "t": "2026-11-26",
@@ -13136,6 +13141,7 @@
 "\u2022 Forward Deployed Product Manager, Manufacturing at Glean (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4761010005>",
 "\u2022 Customer Solutions Architect at Nokia (pay not listed) <https://www.builtinchicago.org/job/customer-solutions-architect/12867960>",
 "\u2022 Sales Engineer - Medical Device Manufacturing at Trelleborg Sealing Solutions (up to $120k) <https://www.builtinchicago.org/job/sales-engineer-medical-device-manufacturing/12874348>",
-"\u2022 Growth Product Manager, Member Journey at NOCD (up to $160k) <https://www.builtinchicago.org/job/growth-product-manager-member-journey/12874459>"
+"\u2022 Growth Product Manager, Member Journey at NOCD (up to $160k) <https://www.builtinchicago.org/job/growth-product-manager-member-journey/12874459>",
+"\u2022 Solutions Architect at Onebrief (up to $220k) <https://jobs.ashbyhq.com/onebrief/d244a8a0-5bb8-4432-bd6a-b75e77a8ccf6>"
 ]
 }
