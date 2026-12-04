@@ -241,6 +241,8 @@
 "boston scientific|field sales engineer nmd remote": "2026-12-04",
 "bounteous|technical ai product manager": "2026-11-26",
 "braintrust|solutions engineer central region": "2026-11-26",
+"branch international|senior product manager payadmin": "2026-12-04",
+"branch international|senior product manager tax": "2026-12-04",
 "brand ai|forward deployed engineer": "2026-11-26",
 "breeze|solutions engineer": "2026-12-01",
 "brellium|senior product manager enterprise remote": "2026-11-26",
@@ -1785,7 +1787,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-04",
-"last_run": "2026-12-04T21:38:20+00:00",
+"last_run": "2026-12-04T21:53:32+00:00",
 "meh_buffer": [
 "\u2022 Senior Technical Support Engineer - Czechia (Midnight to 9 AM working hours) at Outreach (pay not listed) <https://jobs.lever.co/outreach/dbdbe0ec-5aa7-4942-b296-47d91c31a8a7>"
 ],
@@ -11189,6 +11191,14 @@
 "t": "2026-11-26",
 "tier": "stretch"
 },
+"greenhouse:branch:8225841003": {
+"t": "2026-12-04",
+"tier": "stepping"
+},
+"greenhouse:branch:8225846003": {
+"t": "2026-12-04",
+"tier": "stepping"
+},
 "greenhouse:celonis:7817254003": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -13142,6 +13152,8 @@
 "\u2022 Customer Solutions Architect at Nokia (pay not listed) <https://www.builtinchicago.org/job/customer-solutions-architect/12867960>",
 "\u2022 Sales Engineer - Medical Device Manufacturing at Trelleborg Sealing Solutions (up to $120k) <https://www.builtinchicago.org/job/sales-engineer-medical-device-manufacturing/12874348>",
 "\u2022 Growth Product Manager, Member Journey at NOCD (up to $160k) <https://www.builtinchicago.org/job/growth-product-manager-member-journey/12874459>",
-"\u2022 Solutions Architect at Onebrief (up to $220k) <https://jobs.ashbyhq.com/onebrief/d244a8a0-5bb8-4432-bd6a-b75e77a8ccf6>"
+"\u2022 Solutions Architect at Onebrief (up to $220k) <https://jobs.ashbyhq.com/onebrief/d244a8a0-5bb8-4432-bd6a-b75e77a8ccf6>",
+"\u2022 Senior Product Manager (PayAdmin) at Branch International (pay not listed) <https://job-boards.greenhouse.io/branch/jobs/8225841003>",
+"\u2022 Senior Product Manager (Tax) at Branch International (pay not listed) <https://job-boards.greenhouse.io/branch/jobs/8225846003>"
 ]
 }
