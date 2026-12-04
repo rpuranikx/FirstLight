@@ -30,6 +30,7 @@
 "6sense|senior data scientist forward deployed": "2026-11-26",
 "a team|senior independent ai engineer architect": "2026-11-26",
 "abacus ai|support engineer software": "2026-11-26",
+"abb|sales engineer": "2026-12-04",
 "abnormal ai|l1 technical support engineer spanish speaking": "2026-11-26",
 "abnormal ai|midmarket sales engineer ohio valley": "2026-11-26",
 "abnormal ai|senior product manager cloud email security": "2026-11-26",
@@ -1759,7 +1760,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-03",
-"last_run": "2026-12-04T01:41:43+00:00",
+"last_run": "2026-12-04T01:56:48+00:00",
 "meh_buffer": [
 "\u2022 L1 Technical Support Engineer (Spanish-Speaking) at Abnormal (pay not listed) <https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking>",
 "\u2022 Technical Account Manager at Dropbox (up to $273k) <https://jobs.dropbox.com/listing/8411607?gh_jid=8411607>"
@@ -3742,6 +3743,10 @@
 "builtin:11425664": {
 "dup": "ashby:horizon3ai:24ce76de-ab80-4274-bb7f-4e395dc1ca92",
 "t": "2026-11-26"
+},
+"builtin:11425727": {
+"t": "2026-12-04",
+"tier": "ringer"
 },
 "builtin:11430577": {
 "t": "2026-11-26",
@@ -12869,6 +12874,7 @@
 "summary_buffer": [
 "\u2022 Product Manager - Money Movement at Northern Trust (up to $151k) <https://www.builtinchicago.org/job/product-manager-money-movement/12077971>",
 "\u2022 Forward Deployed Engineer at Alliance Laundry Systems LLC (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/12814716>",
-"\u2022 Senior Technical Consultant at DAS Health (pay not listed) <https://www.builtinchicago.org/job/senior-technical-consultant/12815097>"
+"\u2022 Senior Technical Consultant at DAS Health (pay not listed) <https://www.builtinchicago.org/job/senior-technical-consultant/12815097>",
+"\u2022 Sales Engineer at ABB (pay not listed) <https://www.builtinchicago.org/job/sales-engineer/11425727>"
 ]
 }
