@@ -673,6 +673,9 @@
 "glean|designated technical support engineer west": "2026-11-26",
 "glean|enterprise solutions engineer east": "2026-11-26",
 "glean|enterprise solutions engineer texas": "2026-11-26",
+"glean|forward deployed product manager": "2026-12-04",
+"glean|forward deployed product manager healthcare": "2026-12-04",
+"glean|forward deployed product manager life sciences": "2026-12-04",
 "glean|founding forward deployed engineer": "2026-11-26",
 "glean|solutions architect": "2026-11-26",
 "glia|solutions architect us": "2026-11-26",
@@ -1587,6 +1590,7 @@
 "temporal technologies|senior solutions architect scale": "2026-11-26",
 "temporal|senior solutions architect commercial": "2026-11-26",
 "temporal|senior solutions architect scale": "2026-11-26",
+"tenable|alliance technical consultant": "2026-12-04",
 "tenable|senior technical support engineer": "2026-11-26",
 "tessera labs|data forward deployed engineer applied data ml engineering": "2026-11-26",
 "tessera labs|senior technical project manager enterprise modernization ai delivery": "2026-11-26",
@@ -1773,7 +1777,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-04",
-"last_run": "2026-12-04T17:20:42+00:00",
+"last_run": "2026-12-04T17:36:08+00:00",
 "meh_buffer": [
 "\u2022 Senior Technical Support Engineer - Czechia (Midnight to 9 AM working hours) at Outreach (pay not listed) <https://jobs.lever.co/outreach/dbdbe0ec-5aa7-4942-b296-47d91c31a8a7>"
 ],
@@ -11487,9 +11491,17 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"greenhouse:gleanwork:4651950005": {
+"t": "2026-12-04",
+"tier": "stretch"
+},
 "greenhouse:gleanwork:4651991005": {
 "t": "2026-11-26",
 "tier": "stepping"
+},
+"greenhouse:gleanwork:4659407005": {
+"t": "2026-12-04",
+"tier": "stretch"
 },
 "greenhouse:gleanwork:4734007005": {
 "t": "2026-11-26",
@@ -11506,6 +11518,10 @@
 "greenhouse:gleanwork:4755877005": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"greenhouse:gleanwork:4760878005": {
+"t": "2026-12-04",
+"tier": "stretch"
 },
 "greenhouse:grafanalabs:6121669004": {
 "t": "2026-11-26",
@@ -12089,6 +12105,10 @@
 },
 "greenhouse:techstars57:8920836002": {
 "t": "2026-11-26",
+"tier": "stepping"
+},
+"greenhouse:tenableinc:5288750008": {
+"t": "2026-12-04",
 "tier": "stepping"
 },
 "greenhouse:tenableinc:5457234008": {
@@ -13035,6 +13055,10 @@
 "\u2022 Sr. Sales Engineer at Automation Anywhere (up to $200k) <https://www.builtinchicago.org/job/sr-sales-engineer/12417642>",
 "\u2022 Product Manager, Payments CRM & Reporting at NMI (up to $150k) <https://job-boards.greenhouse.io/nmi/jobs/5501021008>",
 "\u2022 AI Solutions Engineer at Advance Local (pay not listed) <https://www.builtinchicago.org/job/ai-solutions-engineer/12853468>",
-"\u2022 Field Sales Engineer, NMD - Remote at Boston Scientific (up to $154k) <https://www.builtinchicago.org/job/field-sales-engineer-nmd-remote/12682118>"
+"\u2022 Field Sales Engineer, NMD - Remote at Boston Scientific (up to $154k) <https://www.builtinchicago.org/job/field-sales-engineer-nmd-remote/12682118>",
+"\u2022 Forward Deployed Product Manager at Glean (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4651950005>",
+"\u2022 Forward Deployed Product Manager, Healthcare at Glean (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4659407005>",
+"\u2022 Forward Deployed Product Manager, Life Sciences at Glean (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4760878005>",
+"\u2022 Alliance Technical Consultant at Tenable (up to $233k) <https://job-boards.greenhouse.io/tenableinc/jobs/5288750008>"
 ]
 }
