@@ -1761,7 +1761,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-03",
-"last_run": "2026-12-04T03:27:40+00:00",
+"last_run": "2026-12-04T03:42:48+00:00",
 "meh_buffer": [
 "\u2022 L1 Technical Support Engineer (Spanish-Speaking) at Abnormal (pay not listed) <https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking>",
 "\u2022 Technical Account Manager at Dropbox (up to $273k) <https://jobs.dropbox.com/listing/8411607?gh_jid=8411607>"
@@ -6599,6 +6599,12 @@
 "drop": "asks 7+ years",
 "t": "2026-12-04",
 "tier": null
+},
+"builtin:12822240": {
+"t": "2026-12-04"
+},
+"builtin:12822257": {
+"t": "2026-12-04"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
