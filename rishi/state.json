@@ -1295,6 +1295,7 @@
 "rescale|customer success engineer remote in the us": "2026-11-26",
 "rescale|senior solutions architect": "2026-11-26",
 "reserv|product manager": "2026-11-26",
+"reveleer|senior product manager clinical intelligence": "2026-12-05",
 "revenuecat|developer support engineer": "2026-11-26",
 "revenuecat|senior product manager ad monetization": "2026-11-26",
 "revenuecat|senior product manager analytics features": "2026-11-26",
@@ -1796,7 +1797,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-05",
-"last_run": "2026-12-05T16:03:42+00:00",
+"last_run": "2026-12-05T16:18:50+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -13192,6 +13193,10 @@
 "wwr:https://weworkremotely.com/remote-jobs/reddit-product-manager-ecosystem-relevance": {
 "t": "2026-12-03"
 },
+"wwr:https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence": {
+"t": "2026-12-05",
+"tier": "stepping"
+},
 "wwr:https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success": {
 "dup": "getro-222:84391205",
 "t": "2026-11-26"
@@ -13307,6 +13312,7 @@
 "\u2022 Forward Deployed Engineer at P-1 AI (up to $220k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12912231>",
 "\u2022 Sales Engineer - Offensive Security (US Remote) at BreachLock (pay not listed) <https://www.builtinchicago.org/job/sales-engineer-offensive-security-us-remote/12912646>",
 "\u2022 Product Manager, Media Solutions at Avery Dennison (up to $166k) <https://remoteOK.com/remote-jobs/remote-product-manager-media-solutions-avery-dennison-1138563>",
-"\u2022 Bill Payments and Transfers Product Manager at Bank of America (up to $193k) <https://www.builtinchicago.org/job/bill-payments-and-transfers-product-manager/12917903>"
+"\u2022 Bill Payments and Transfers Product Manager at Bank of America (up to $193k) <https://www.builtinchicago.org/job/bill-payments-and-transfers-product-manager/12917903>",
+"\u2022 Senior Product Manager- Clinical Intelligence at Reveleer (pay not listed) <https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>"
 ]
 }
