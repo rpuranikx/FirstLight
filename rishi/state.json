@@ -244,6 +244,7 @@
 "branch international|senior product manager payadmin": "2026-12-04",
 "branch international|senior product manager tax": "2026-12-04",
 "brand ai|forward deployed engineer": "2026-11-26",
+"breachlock|sales engineer offensive security us remote": "2026-12-05",
 "breeze|solutions engineer": "2026-12-01",
 "brellium|senior product manager enterprise remote": "2026-11-26",
 "bretton ai|solutions engineer": "2026-11-26",
@@ -1793,7 +1794,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-04",
-"last_run": "2026-12-05T06:28:28+00:00",
+"last_run": "2026-12-05T06:43:39+00:00",
 "meh_buffer": [
 "\u2022 Senior Technical Support Engineer - Czechia (Midnight to 9 AM working hours) at Outreach (pay not listed) <https://jobs.lever.co/outreach/dbdbe0ec-5aa7-4942-b296-47d91c31a8a7>"
 ],
@@ -6796,6 +6797,10 @@
 "builtin:12912231": {
 "t": "2026-12-05",
 "tier": "stretch"
+},
+"builtin:12912646": {
+"t": "2026-12-05",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -13243,6 +13248,7 @@
 "\u2022 Sales Engineer II at Interra Health, Inc. (up to $135k) <https://www.builtinchicago.org/job/sales-engineer-ii/12886202>",
 "\u2022 Technical Consultant - US Remote at Medius (up to $130k) <https://www.builtinchicago.org/job/technical-consultant-us-remote/12910018>",
 "\u2022 Sales Engineer, Managed Service Providers (MSP/MSSP) at Keeper Security (pay not listed) <https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-managed-service-providers-msp-mssp?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs>",
-"\u2022 Forward Deployed Engineer at P-1 AI (up to $220k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12912231>"
+"\u2022 Forward Deployed Engineer at P-1 AI (up to $220k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12912231>",
+"\u2022 Sales Engineer - Offensive Security (US Remote) at BreachLock (pay not listed) <https://www.builtinchicago.org/job/sales-engineer-offensive-security-us-remote/12912646>"
 ]
 }
