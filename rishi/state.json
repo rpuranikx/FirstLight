@@ -391,6 +391,7 @@
 "coinbase|product manager ii advanced trade": "2026-11-26",
 "coinbase|product manager ii advanced trading": "2026-12-03",
 "coinbase|product manager ii defi borrow": "2026-11-26",
+"coinbase|product manager ii fp a": "2026-12-05",
 "coinbase|product manager ii growth notifications": "2026-11-26",
 "coinbase|product manager ii prime onchain": "2026-11-26",
 "coinbase|product manager ii wallets and defi": "2026-11-26",
@@ -1797,7 +1798,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-05",
-"last_run": "2026-12-05T18:19:59+00:00",
+"last_run": "2026-12-05T18:35:07+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -12954,6 +12955,13 @@
 "wwr:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-advanced-trading": {
 "t": "2026-12-05"
 },
+"wwr:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-defi-borrow": {
+"t": "2026-12-05"
+},
+"wwr:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-fp-a": {
+"t": "2026-12-05",
+"tier": "stepping"
+},
 "wwr:https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer": {
 "t": "2026-11-26",
 "tier": "meh"
@@ -13066,6 +13074,12 @@
 "t": "2026-12-05"
 },
 "wwr:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-healthcare": {
+"t": "2026-12-05"
+},
+"wwr:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-life-sciences": {
+"t": "2026-12-05"
+},
+"wwr:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-manufacturing": {
 "t": "2026-12-05"
 },
 "wwr:https://weworkremotely.com/remote-jobs/glean-founding-forward-deployed-engineer": {
@@ -13313,6 +13327,7 @@
 "\u2022 Sales Engineer - Offensive Security (US Remote) at BreachLock (pay not listed) <https://www.builtinchicago.org/job/sales-engineer-offensive-security-us-remote/12912646>",
 "\u2022 Product Manager, Media Solutions at Avery Dennison (up to $166k) <https://remoteOK.com/remote-jobs/remote-product-manager-media-solutions-avery-dennison-1138563>",
 "\u2022 Bill Payments and Transfers Product Manager at Bank of America (up to $193k) <https://www.builtinchicago.org/job/bill-payments-and-transfers-product-manager/12917903>",
-"\u2022 Senior Product Manager- Clinical Intelligence at Reveleer (pay not listed) <https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>"
+"\u2022 Senior Product Manager- Clinical Intelligence at Reveleer (pay not listed) <https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>",
+"\u2022 Product Manager II, FP&A at Coinbase (up to $175k) <https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-fp-a?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>"
 ]
 }
