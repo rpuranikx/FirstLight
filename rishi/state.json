@@ -991,6 +991,7 @@
 "markt pilot|senior solutions engineer us": "2026-11-26",
 "marlabs|data ai presales solutions architect": "2026-11-26",
 "maven clinic|product manager care delivery": "2026-11-26",
+"maven clinic|senior product manager": "2026-12-05",
 "maven clinic|senior product manager growth": "2026-11-26",
 "medius|technical consultant us remote": "2026-12-05",
 "memq|quantum networking solutions engineer": "2026-11-26",
@@ -1798,7 +1799,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-05",
-"last_run": "2026-12-05T18:35:07+00:00",
+"last_run": "2026-12-05T18:50:16+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -11870,6 +11871,10 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"greenhouse:mavenclinic:8973344002": {
+"t": "2026-12-05",
+"tier": "stepping"
+},
 "greenhouse:mercury:5806201004": {
 "t": "2026-11-26",
 "tier": "stretch"
@@ -13319,15 +13324,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Sales Engineer II at Interra Health, Inc. (up to $135k) <https://www.builtinchicago.org/job/sales-engineer-ii/12886202>",
-"\u2022 Technical Consultant - US Remote at Medius (up to $130k) <https://www.builtinchicago.org/job/technical-consultant-us-remote/12910018>",
-"\u2022 Sales Engineer, Managed Service Providers (MSP/MSSP) at Keeper Security (pay not listed) <https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-managed-service-providers-msp-mssp?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs>",
-"\u2022 Forward Deployed Engineer at P-1 AI (up to $220k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12912231>",
-"\u2022 Sales Engineer - Offensive Security (US Remote) at BreachLock (pay not listed) <https://www.builtinchicago.org/job/sales-engineer-offensive-security-us-remote/12912646>",
-"\u2022 Product Manager, Media Solutions at Avery Dennison (up to $166k) <https://remoteOK.com/remote-jobs/remote-product-manager-media-solutions-avery-dennison-1138563>",
-"\u2022 Bill Payments and Transfers Product Manager at Bank of America (up to $193k) <https://www.builtinchicago.org/job/bill-payments-and-transfers-product-manager/12917903>",
-"\u2022 Senior Product Manager- Clinical Intelligence at Reveleer (pay not listed) <https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>",
-"\u2022 Product Manager II, FP&A at Coinbase (up to $175k) <https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-fp-a?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>"
-]
+"summary_buffer": []
 }
