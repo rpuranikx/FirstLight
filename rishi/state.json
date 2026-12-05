@@ -1162,6 +1162,7 @@
 "overview|vision sales engineer great lakes region": "2026-11-26",
 "overview|vision sales engineer u s expansion": "2026-11-26",
 "ozmo|senior applied ai engineer": "2026-11-26",
+"p 1 ai|forward deployed engineer": "2026-12-05",
 "pager health|forward deployed product engineer client facing": "2026-11-26",
 "pagerduty|senior solutions consultant": "2026-11-26",
 "pallet|sales engineer": "2026-11-26",
@@ -1792,7 +1793,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-04",
-"last_run": "2026-12-05T05:58:10+00:00",
+"last_run": "2026-12-05T06:13:29+00:00",
 "meh_buffer": [
 "\u2022 Senior Technical Support Engineer - Czechia (Midnight to 9 AM working hours) at Outreach (pay not listed) <https://jobs.lever.co/outreach/dbdbe0ec-5aa7-4942-b296-47d91c31a8a7>"
 ],
@@ -6791,6 +6792,10 @@
 "drop": "asks 8+ years",
 "t": "2026-12-05",
 "tier": null
+},
+"builtin:12912231": {
+"t": "2026-12-05",
+"tier": "stretch"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -12884,6 +12889,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/coinbase-payments-infrastructure-product-manager": {
 "t": "2026-12-04"
 },
+"wwr:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-advanced-trading": {
+"t": "2026-12-05"
+},
 "wwr:https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer": {
 "t": "2026-11-26",
 "tier": "meh"
@@ -12929,6 +12937,9 @@
 },
 "wwr:https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail-travel-hospitality": {
 "t": "2026-12-04"
+},
+"wwr:https://weworkremotely.com/remote-jobs/databricks-solutions-architect-strategic-high-tech": {
+"t": "2026-12-05"
 },
 "wwr:https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-germany": {
 "t": "2026-11-26",
@@ -12988,6 +12999,12 @@
 },
 "wwr:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-consumer-retail": {
 "t": "2026-12-04"
+},
+"wwr:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-financial-services": {
+"t": "2026-12-05"
+},
+"wwr:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-healthcare": {
+"t": "2026-12-05"
 },
 "wwr:https://weworkremotely.com/remote-jobs/glean-founding-forward-deployed-engineer": {
 "t": "2026-11-28"
@@ -13225,6 +13242,7 @@
 "summary_buffer": [
 "\u2022 Sales Engineer II at Interra Health, Inc. (up to $135k) <https://www.builtinchicago.org/job/sales-engineer-ii/12886202>",
 "\u2022 Technical Consultant - US Remote at Medius (up to $130k) <https://www.builtinchicago.org/job/technical-consultant-us-remote/12910018>",
-"\u2022 Sales Engineer, Managed Service Providers (MSP/MSSP) at Keeper Security (pay not listed) <https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-managed-service-providers-msp-mssp?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs>"
+"\u2022 Sales Engineer, Managed Service Providers (MSP/MSSP) at Keeper Security (pay not listed) <https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-managed-service-providers-msp-mssp?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs>",
+"\u2022 Forward Deployed Engineer at P-1 AI (up to $220k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12912231>"
 ]
 }
