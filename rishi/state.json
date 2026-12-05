@@ -1,14 +1,14 @@
 {
 "getro_since": {
 "jobs.8vc.com": 1796390231,
-"jobs.accel.com": 1796391145,
+"jobs.accel.com": 1796468613,
 "jobs.craftventures.com": 1796388928,
 "jobs.foundrygroup.com": 1796385470,
 "jobs.generalcatalyst.com": 1796389158,
 "jobs.ggvc.com": 1796384158,
 "jobs.headline.com": 1796386247,
 "jobs.hydeparkvp.com": 1796386832,
-"jobs.insightpartners.com": 1796390537,
+"jobs.insightpartners.com": 1796470084,
 "jobs.khoslaventures.com": 1796386510,
 "jobs.lererhippeau.com": 1796297097,
 "jobs.menlovc.com": 1796389144,
@@ -1795,7 +1795,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-04",
-"last_run": "2026-12-05T11:16:09+00:00",
+"last_run": "2026-12-05T11:31:25+00:00",
 "meh_buffer": [
 "\u2022 Senior Technical Support Engineer - Czechia (Midnight to 9 AM working hours) at Outreach (pay not listed) <https://jobs.lever.co/outreach/dbdbe0ec-5aa7-4942-b296-47d91c31a8a7>"
 ],
@@ -8640,6 +8640,9 @@
 "drop": "asks 8+ years",
 "t": "2026-12-04",
 "tier": null
+},
+"getro-246:102028226": {
+"t": "2026-12-05"
 },
 "getro-246:35107530": {
 "t": "2026-11-26",
