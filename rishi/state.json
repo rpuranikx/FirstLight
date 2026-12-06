@@ -1809,7 +1809,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-06",
-"last_run": "2026-12-06T18:18:39+00:00",
+"last_run": "2026-12-06T18:33:47+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -13011,6 +13011,12 @@
 "wwr:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-growth-notifications": {
 "t": "2026-12-06"
 },
+"wwr:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-prime-onchain": {
+"t": "2026-12-06"
+},
+"wwr:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-wallets-and-defi": {
+"t": "2026-12-06"
+},
 "wwr:https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer": {
 "t": "2026-11-26",
 "tier": "meh"
@@ -13274,6 +13280,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/reddit-product-manager-ecosystem-relevance": {
 "t": "2026-12-03"
 },
+"wwr:https://weworkremotely.com/remote-jobs/reddit-senior-forward-deployed-engineer-ai-enablement": {
+"t": "2026-12-06"
+},
 "wwr:https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence": {
 "t": "2026-12-05",
 "tier": "stepping"
@@ -13325,6 +13334,12 @@
 },
 "wwr:https://weworkremotely.com/remote-jobs/stripe-integration-engineer-metronome-1": {
 "t": "2026-12-04"
+},
+"wwr:https://weworkremotely.com/remote-jobs/tailscale-product-manager-identity": {
+"t": "2026-12-06"
+},
+"wwr:https://weworkremotely.com/remote-jobs/tailscale-product-manager-identity-1": {
+"t": "2026-12-06"
 },
 "wwr:https://weworkremotely.com/remote-jobs/talkspace-senior-ai-engineer": {
 "t": "2026-11-27",
