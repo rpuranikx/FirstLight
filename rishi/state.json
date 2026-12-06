@@ -868,6 +868,7 @@
 "instana|technical sales engineer co op entry level sales program 2027": "2026-11-26",
 "integral ad science|solutions engineer": "2026-11-26",
 "intellipet|sales consultant uncapped bonuses": "2026-11-26",
+"intercom|forward deployed engineer": "2026-12-06",
 "intercom|senior forward deployed data scientist": "2026-11-26",
 "intercom|senior forward deployed product manager": "2026-12-02",
 "intercom|senior forward deployed product manager chicago": "2026-11-26",
@@ -1799,7 +1800,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-05",
-"last_run": "2026-12-06T05:11:11+00:00",
+"last_run": "2026-12-06T05:26:17+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -4242,6 +4243,10 @@
 "builtin:11978978": {
 "dup": "greenhouse:enova:8327756",
 "t": "2026-11-26"
+},
+"builtin:11985450": {
+"t": "2026-12-06",
+"tier": "stretch"
 },
 "builtin:11991570": {
 "t": "2026-11-26",
@@ -13327,5 +13332,7 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Forward Deployed Engineer at Intercom (up to $213k) <https://www.builtinchicago.org/job/forward-deployed-engineer/11985450>"
+]
 }
