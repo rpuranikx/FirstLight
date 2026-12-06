@@ -575,6 +575,7 @@
 "esko|senior presales solution consultant north america": "2026-11-26",
 "ethena|customer success engineer": "2026-11-26",
 "ethena|sales engineer": "2026-11-26",
+"euler|product manager": "2026-12-06",
 "euler|support engineer": "2026-12-02",
 "euna solutions|solutions consultant budget": "2026-11-26",
 "everbridge|enterprise sales engineer": "2026-11-26",
@@ -1807,7 +1808,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-06",
-"last_run": "2026-12-06T14:31:31+00:00",
+"last_run": "2026-12-06T14:46:35+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -12784,6 +12785,10 @@
 "t": "2026-12-06",
 "tier": "stepping"
 },
+"remoteok:1138626": {
+"t": "2026-12-06",
+"tier": "stepping"
+},
 "rippling:bamboo-health-careers:ad3fcc9d-803b-472f-9dc2-d70ab0e3d746": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -13383,6 +13388,7 @@
 "\u2022 Onboarding Engineer at Portnox (pay not listed) <https://weworkremotely.com/remote-jobs/portnox-onboarding-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>",
 "\u2022 Forward Deployed Engineer (Brisbane) at Assignar (pay not listed) <https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623>",
 "\u2022 Forward Deployed Engineer at Intermedia (pay not listed) <https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>",
-"\u2022 Technical Project Manager (Agile Delivery) at Urrly (up to $150k) <https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624>"
+"\u2022 Technical Project Manager (Agile Delivery) at Urrly (up to $150k) <https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624>",
+"\u2022 Product Manager at EULER (pay not listed) <https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626>"
 ]
 }
