@@ -1686,6 +1686,8 @@
 "unify dots|power bi technical consultant": "2026-11-26",
 "unstructured|ai engineer public sector": "2026-11-26",
 "uplevel|executive technical consultant": "2026-11-26",
+"upstart|senior product manager": "2026-12-07",
+"upstart|senior product manager payments": "2026-12-07",
 "urrly|technical project manager agile delivery": "2026-12-06",
 "ursa health|healthcare data solutions architect": "2026-11-26",
 "us bank|bb product manager customer onboarding": "2026-11-26",
@@ -1809,7 +1811,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-06",
-"last_run": "2026-12-07T05:55:23+00:00",
+"last_run": "2026-12-07T06:10:32+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -13400,6 +13402,14 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"wwr:https://weworkremotely.com/remote-jobs/upstart-senior-product-manager": {
+"t": "2026-12-07",
+"tier": "stepping"
+},
+"wwr:https://weworkremotely.com/remote-jobs/upstart-senior-product-manager-payments": {
+"t": "2026-12-07",
+"tier": "stepping"
+},
 "wwr:https://weworkremotely.com/remote-jobs/vercel-customer-support-engineer": {
 "t": "2026-11-26",
 "tier": "meh"
@@ -13425,15 +13435,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Forward Deployed Engineer at Intercom (up to $213k) <https://www.builtinchicago.org/job/forward-deployed-engineer/11985450>",
-"\u2022 Solutions Engineer at CARTO (pay not listed) <https://weworkremotely.com/remote-jobs/carto-solutions-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs>",
-"\u2022 Charm Security-Forward Deployed AI Engineer at Team8 (pay not listed) <https://www.builtinchicago.org/job/charm-security-forward-deployed-ai-engineer/12925432>",
-"\u2022 Onboarding Engineer at Portnox (pay not listed) <https://weworkremotely.com/remote-jobs/portnox-onboarding-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>",
-"\u2022 Forward Deployed Engineer (Brisbane) at Assignar (pay not listed) <https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623>",
-"\u2022 Forward Deployed Engineer at Intermedia (pay not listed) <https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>",
-"\u2022 Technical Project Manager (Agile Delivery) at Urrly (up to $150k) <https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624>",
-"\u2022 Product Manager at EULER (pay not listed) <https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626>",
-"\u2022 Senior Sales Engineer, RN/Technical at MCG Health (up to $175k) <https://www.builtinchicago.org/job/senior-sales-engineer-rn-technical/11473372>"
-]
+"summary_buffer": []
 }
