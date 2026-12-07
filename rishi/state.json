@@ -646,6 +646,7 @@
 "frame io|senior ai systems engineer c applied ai": "2026-11-26",
 "frame io|senior product manager customer journey engagement platform": "2026-11-26",
 "franklin electric|technical support engineer": "2026-12-06",
+"freehand|solutions consultant": "2026-12-07",
 "freshpaint|enterprise implementation engineer": "2026-11-26",
 "freshpaint|product manager data ai": "2026-11-26",
 "fundamental|ai deployment strategist": "2026-11-26",
@@ -1813,7 +1814,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-07",
-"last_run": "2026-12-07T16:16:42+00:00",
+"last_run": "2026-12-07T16:31:53+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -6585,6 +6586,11 @@
 "t": "2026-12-03",
 "tier": "stretch"
 },
+"builtin:12778384": {
+"drop": "asks 7+ years",
+"t": "2026-12-07",
+"tier": null
+},
 "builtin:12782122": {
 "t": "2026-12-03",
 "tier": "stretch"
@@ -6878,6 +6884,10 @@
 "tier": "ringer"
 },
 "builtin:12937256": {
+"t": "2026-12-07",
+"tier": "ringer"
+},
+"builtin:12938255": {
 "t": "2026-12-07",
 "tier": "ringer"
 },
@@ -13452,6 +13462,7 @@
 },
 "summary_buffer": [
 "\u2022 Application Sales Engineer at Element Materials Technology (up to $120k) <https://www.builtinchicago.org/job/application-sales-engineer/12936363>",
-"\u2022 Solutions Engineer - West at Milestone Systems (up to $135k) <https://www.builtinchicago.org/job/solutions-engineer-west/12937256>"
+"\u2022 Solutions Engineer - West at Milestone Systems (up to $135k) <https://www.builtinchicago.org/job/solutions-engineer-west/12937256>",
+"\u2022 Solutions Consultant at Freehand (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/12938255>"
 ]
 }
