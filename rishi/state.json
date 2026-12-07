@@ -584,6 +584,7 @@
 "evercommerce|everpro product manager": "2026-11-30",
 "eve|forward deployed engineer": "2026-12-03",
 "eve|solutions architect ai intake": "2026-11-26",
+"eve|solutions engineer": "2026-12-07",
 "exa|solutions architect us remote": "2026-11-26",
 "exa|support engineer paygo": "2026-11-26",
 "exein spa|senior forward deployed engineer": "2026-11-26",
@@ -973,6 +974,7 @@
 "liquibase|sales engineer remote us based": "2026-11-26",
 "liveeo gmbh|sales engineer f m x infrastructure": "2026-11-26",
 "livekit|full time livekit is building the infrastructure layer for the voice driven era of computing our platform gives developers everything they need to build test deploy scale and observe agents in production hiring solutions architect": "2026-11-26",
+"livekit|full timelivekit is building the infrastructure layer for the voice driven era of computing our platform gives developers everything they need to build test deploy scale and observe agents in production hiring solutions architect": "2026-12-07",
 "logicgate|solutions engineer senior solutions engineer": "2026-12-02",
 "loop|enterprise solution consultant": "2026-11-26",
 "loyalty juggernaut|senior presales consultant": "2026-11-26",
@@ -1816,7 +1818,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-07",
-"last_run": "2026-12-07T18:18:05+00:00",
+"last_run": "2026-12-07T18:33:16+00:00",
 "meh_buffer": [
 "\u2022 Senior Manager, CFC CRM Product Manager at Pfizer (up to $207k) <https://www.builtinchicago.org/job/senior-manager-cfc-crm-product-manager/12940125>"
 ],
@@ -11652,6 +11654,10 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"greenhouse:eve:4204352009": {
+"t": "2026-12-07",
+"tier": "ringer"
+},
 "greenhouse:eve:4462859009": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -12584,6 +12590,10 @@
 "t": "2026-12-03",
 "tier": "stretch"
 },
+"hn:50798628": {
+"t": "2026-12-07",
+"tier": "ringer"
+},
 "lever:CollectlyInc:3970db26-a1e3-4312-84cc-9b93f84b880b": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -13217,6 +13227,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/instacart-product-manager-ad-formats": {
 "t": "2026-12-04"
 },
+"wwr:https://weworkremotely.com/remote-jobs/instacart-sales-engineer": {
+"t": "2026-12-07"
+},
 "wwr:https://weworkremotely.com/remote-jobs/intellipet-sales-consultant-uncapped-bonuses": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -13302,6 +13315,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/ping-identity-partner-sales-engineer-france": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"wwr:https://weworkremotely.com/remote-jobs/ping-identity-technical-account-manager": {
+"t": "2026-12-07"
 },
 "wwr:https://weworkremotely.com/remote-jobs/pinterest-senior-product-manager-deceptive-content": {
 "t": "2026-11-27"
@@ -13398,6 +13414,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/stripe-integration-engineer-metronome-1": {
 "t": "2026-12-04"
 },
+"wwr:https://weworkremotely.com/remote-jobs/stripe-partner-solutions-engineer-ecosystem": {
+"t": "2026-12-07"
+},
 "wwr:https://weworkremotely.com/remote-jobs/tailscale-product-manager-identity": {
 "t": "2026-12-06"
 },
@@ -13476,6 +13495,8 @@
 "\u2022 Application Sales Engineer at Element Materials Technology (up to $120k) <https://www.builtinchicago.org/job/application-sales-engineer/12936363>",
 "\u2022 Solutions Engineer - West at Milestone Systems (up to $135k) <https://www.builtinchicago.org/job/solutions-engineer-west/12937256>",
 "\u2022 Solutions Consultant at Freehand (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/12938255>",
-"\u2022 Product Manager at Nira Energy (pay not listed) <https://job-boards.greenhouse.io/niraenergy/jobs/5166004008>"
+"\u2022 Product Manager at Nira Energy (pay not listed) <https://job-boards.greenhouse.io/niraenergy/jobs/5166004008>",
+"\u2022 Solutions Engineer at Eve (up to $210k OTE) <https://job-boards.greenhouse.io/eve/jobs/4204352009>",
+"\u2022 Full TimeLiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Hiring:>> Solutions Architect at LiveKit (pay not listed) <https://news.ycombinator.com/item?id=50798628>"
 ]
 }
