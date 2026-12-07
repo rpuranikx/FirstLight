@@ -621,6 +621,7 @@
 "fireworks|ai field engineer enterprise": "2026-11-26",
 "fivetran|resident solution architect": "2026-11-26",
 "fivetran|senior product manager orchestration": "2026-11-26",
+"fivetran|senior sales engineer enterprise": "2026-12-07",
 "fivetran|senior solutions architect": "2026-11-26",
 "fivetran|senior solutions architect enterprise": "2026-11-26",
 "floqast|forward deployed accountant": "2026-11-26",
@@ -1818,7 +1819,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-07",
-"last_run": "2026-12-07T18:48:40+00:00",
+"last_run": "2026-12-07T19:03:39+00:00",
 "meh_buffer": [
 "\u2022 Senior Manager, CFC CRM Product Manager at Pfizer (up to $207k) <https://www.builtinchicago.org/job/senior-manager-cfc-crm-product-manager/12940125>"
 ],
@@ -11698,6 +11699,10 @@
 "dup": "getro-222:98473067",
 "t": "2026-11-26"
 },
+"greenhouse:fivetran:8034211003": {
+"t": "2026-12-07",
+"tier": "ringer"
+},
 "greenhouse:fivetran:8042380003": {
 "dup": "getro-222:98121052",
 "t": "2026-11-26"
@@ -13497,6 +13502,7 @@
 "\u2022 Solutions Consultant at Freehand (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/12938255>",
 "\u2022 Product Manager at Nira Energy (pay not listed) <https://job-boards.greenhouse.io/niraenergy/jobs/5166004008>",
 "\u2022 Solutions Engineer at Eve (up to $210k OTE) <https://job-boards.greenhouse.io/eve/jobs/4204352009>",
-"\u2022 Full TimeLiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Hiring:>> Solutions Architect at LiveKit (pay not listed) <https://news.ycombinator.com/item?id=50798628>"
+"\u2022 Full TimeLiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Hiring:>> Solutions Architect at LiveKit (pay not listed) <https://news.ycombinator.com/item?id=50798628>",
+"\u2022 Senior Sales Engineer, Enterprise at Fivetran (up to $260k OTE) <https://www.fivetran.com/careers/job?gh_jid=8034211003>"
 ]
 }
