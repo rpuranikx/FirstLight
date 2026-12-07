@@ -1,10 +1,10 @@
 {
 "getro_since": {
-"jobs.8vc.com": 1796478926,
+"jobs.8vc.com": 1796603067,
 "jobs.accel.com": 1796477911,
 "jobs.craftventures.com": 1796479788,
 "jobs.foundrygroup.com": 1796388122,
-"jobs.generalcatalyst.com": 1796479788,
+"jobs.generalcatalyst.com": 1796603067,
 "jobs.ggvc.com": 1796476469,
 "jobs.headline.com": 1796472088,
 "jobs.hydeparkvp.com": 1796475500,
@@ -1809,7 +1809,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-06",
-"last_run": "2026-12-07T00:22:06+00:00",
+"last_run": "2026-12-07T00:37:12+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -7080,6 +7080,9 @@
 "getro-1005:101992407": {
 "t": "2026-12-04"
 },
+"getro-1005:102137038": {
+"t": "2026-12-07"
+},
 "getro-1005:31734306": {
 "dup": "ashby:ramp:7fd0e6c9-202b-44ad-9742-4284b69b88a1",
 "t": "2026-11-26"
@@ -7983,6 +7986,9 @@
 },
 "getro-222:102099949": {
 "t": "2026-12-05"
+},
+"getro-222:102137038": {
+"t": "2026-12-07"
 },
 "getro-222:31734306": {
 "dup": "ashby:ramp:7fd0e6c9-202b-44ad-9742-4284b69b88a1",
