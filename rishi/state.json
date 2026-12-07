@@ -546,6 +546,7 @@
 "elastic|senior solutions architect mid market west presales": "2026-11-26",
 "elastic|senior solutions architect strategic central east presales": "2026-11-26",
 "elavon|senior group product manager omni commerce payments": "2026-11-26",
+"element materials technology|application sales engineer": "2026-12-07",
 "elevance health|distinguished ai engineer": "2026-11-26",
 "elevenlabs|deployment strategist colombia": "2026-11-26",
 "elevenlabs|deployment strategist public sector federal sled north america": "2026-11-26",
@@ -1811,7 +1812,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-07",
-"last_run": "2026-12-07T14:45:44+00:00",
+"last_run": "2026-12-07T15:00:51+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -6865,6 +6866,10 @@
 "drop": "asks 7+ years",
 "t": "2026-12-07",
 "tier": null
+},
+"builtin:12936363": {
+"t": "2026-12-07",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -13435,5 +13440,7 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Application Sales Engineer at Element Materials Technology (up to $120k) <https://www.builtinchicago.org/job/application-sales-engineer/12936363>"
+]
 }
