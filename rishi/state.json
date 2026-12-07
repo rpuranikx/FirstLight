@@ -1097,6 +1097,7 @@
 "nimble storage|presales solutions architect channel il": "2026-11-26",
 "nimble storage|senior federal technical consultant clearance preferred ts sci with poly va md dc": "2026-11-26",
 "nimble storage|solution architect hpc ai federal": "2026-11-26",
+"nira energy|product manager": "2026-12-07",
 "nirvana insurance|senior product manager": "2026-11-26",
 "nmi|product manager payments crm reporting": "2026-12-04",
 "nmi|senior product manager a2a money movement": "2026-11-26",
@@ -1814,7 +1815,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-07",
-"last_run": "2026-12-07T17:02:13+00:00",
+"last_run": "2026-12-07T17:17:32+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -11956,6 +11957,10 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"greenhouse:niraenergy:5166004008": {
+"t": "2026-12-07",
+"tier": "stepping"
+},
 "greenhouse:nmi:5262738008": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -13463,6 +13468,7 @@
 "summary_buffer": [
 "\u2022 Application Sales Engineer at Element Materials Technology (up to $120k) <https://www.builtinchicago.org/job/application-sales-engineer/12936363>",
 "\u2022 Solutions Engineer - West at Milestone Systems (up to $135k) <https://www.builtinchicago.org/job/solutions-engineer-west/12937256>",
-"\u2022 Solutions Consultant at Freehand (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/12938255>"
+"\u2022 Solutions Consultant at Freehand (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/12938255>",
+"\u2022 Product Manager at Nira Energy (pay not listed) <https://job-boards.greenhouse.io/niraenergy/jobs/5166004008>"
 ]
 }
