@@ -156,6 +156,7 @@
 "ashby|mid market implementation specialist americas": "2026-11-26",
 "ashby|product support engineer namer": "2026-12-08",
 "ashby|senior product manager": "2026-11-26",
+"ashby|technical support engineer namer": "2026-12-08",
 "assignar|forward deployed engineer brisbane": "2026-12-06",
 "assort health|voice support engineer": "2026-11-26",
 "astrazeneca plc|senior forward deployed design researcher evinova remote": "2026-11-26",
@@ -1868,9 +1869,10 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-08T23:19:29+00:00",
+"last_run": "2026-12-08T23:34:35+00:00",
 "meh_buffer": [
-"\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>"
+"\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>",
+"\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -2181,6 +2183,10 @@
 },
 "ashby:ashby:be52a88a-02c5-445f-a7c6-60c96b80f19c": {
 "t": "2026-12-08"
+},
+"ashby:ashby:c7ba0874-6528-4abe-9aa5-75389b994c91": {
+"t": "2026-12-08",
+"tier": "meh"
 },
 "ashby:assorthealth:85d0aabc-2f20-4ca7-bb87-be9f2bb5b750": {
 "t": "2026-11-26",
