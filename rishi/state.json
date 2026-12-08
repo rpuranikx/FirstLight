@@ -1,14 +1,14 @@
 {
 "getro_since": {
 "jobs.8vc.com": 1796603067,
-"jobs.accel.com": 1796622620,
+"jobs.accel.com": 1796676467,
 "jobs.craftventures.com": 1796479788,
 "jobs.foundrygroup.com": 1796388122,
-"jobs.generalcatalyst.com": 1796636777,
+"jobs.generalcatalyst.com": 1796683533,
 "jobs.ggvc.com": 1796476469,
 "jobs.headline.com": 1796472088,
-"jobs.hydeparkvp.com": 1796475500,
-"jobs.insightpartners.com": 1796646552,
+"jobs.hydeparkvp.com": 1796683463,
+"jobs.insightpartners.com": 1796671535,
 "jobs.khoslaventures.com": 1796479127,
 "jobs.lererhippeau.com": 1796478926,
 "jobs.menlovc.com": 1796471937,
@@ -127,6 +127,8 @@
 "anomali|senior technical account manager siem security analytics us remote": "2026-11-26",
 "anovia|dex nexthink support engineer": "2026-12-02",
 "anrok|product manager file and remit": "2026-11-26",
+"anthropic|applied ai architect public sector govtech": "2026-12-08",
+"anthropic|applied ai architect public sector state local government": "2026-12-08",
 "anthropic|field engineer data center design and engineering": "2026-11-26",
 "anysphere|forward deployed engineer": "2026-11-26",
 "apartmentiq|sales engineer": "2026-11-26",
@@ -141,6 +143,7 @@
 "appspace|junior sales engineer": "2026-11-26",
 "aptean|solutions consultant": "2026-11-26",
 "aquant|senior ai engineer": "2026-11-26",
+"arc|senior applied ai engineer": "2026-12-08",
 "argano|oracle cloud erp senior technical consultant client services": "2026-11-26",
 "arize ai|ai sales engineer us": "2026-11-26",
 "arize ai|applied ai engineer": "2026-11-26",
@@ -165,6 +168,7 @@
 "authzed|solutions engineer u s and canada": "2026-11-26",
 "automation anywhere|senior sales engineer": "2026-12-04",
 "automox|product manager": "2026-11-26",
+"automox|senior solutions engineer": "2026-12-08",
 "avant|senior product manager operations technology": "2026-11-30",
 "avery dennison|product manager media solutions": "2026-12-05",
 "avineon|gis solutions consultant": "2026-11-26",
@@ -214,6 +218,7 @@
 "bigpanda|technical project manager value delivery": "2026-11-26",
 "billtrust|solutions consultant": "2026-11-27",
 "binance us|product manager web3 wallet": "2026-12-01",
+"biofire diagnostics|global product manager": "2026-12-08",
 "biorender|senior product manager growth": "2026-11-26",
 "bitmovin|forward deployed engineer": "2026-11-26",
 "bitmovin|product solutions engineer observability": "2026-11-26",
@@ -486,6 +491,7 @@
 "databricks|delivery solutions architect oil gas": "2026-11-26",
 "databricks|delivery solutions architect startups emerging enterprise": "2026-11-26",
 "databricks|manager delivery solutions architect financial services": "2026-12-03",
+"databricks|senior forward deployed engineer retail": "2026-12-08",
 "databricks|senior solutions engineer": "2026-11-26",
 "databricks|solutions architect digital native business named accounts": "2026-11-26",
 "databricks|solutions architect healthcare life sciences team hls": "2026-11-26",
@@ -541,6 +547,7 @@
 "dynatrace|solutions engineer remote midwest": "2026-11-26",
 "echodyne|solutions engineer critical infrastructure": "2026-11-27",
 "eci software solutions|builder product manager ii": "2026-11-30",
+"eci software solutions|senior sales engineer": "2026-12-08",
 "elastic|senior solutions architect enterprise east presales": "2026-11-26",
 "elastic|senior solutions architect enterprise west presales": "2026-11-26",
 "elastic|senior solutions architect mid market west presales": "2026-11-26",
@@ -583,12 +590,20 @@
 "everbridge|senior solutions consultant": "2026-11-26",
 "evercommerce|everpro product manager": "2026-11-30",
 "eve|forward deployed engineer": "2026-12-03",
+"eve|integrations engineer": "2026-12-08",
 "eve|solutions architect ai intake": "2026-11-26",
 "eve|solutions engineer": "2026-12-07",
 "exa|solutions architect us remote": "2026-11-26",
 "exa|support engineer paygo": "2026-11-26",
 "exein spa|senior forward deployed engineer": "2026-11-26",
 "experian|product manager healthcare platforms integrations": "2026-11-30",
+"f lix|ai technical program manager": "2026-12-08",
+"f lix|applied ai engineer l d": "2026-12-08",
+"f lix|product manager": "2026-12-08",
+"f lix|senior ai engineer ops labs": "2026-12-08",
+"f lix|technical product manager payments orchestration": "2026-12-08",
+"f lix|technical product manager payouts": "2026-12-08",
+"f lix|technical product manager wallet card": "2026-12-08",
 "fabric health|technical solutions engineer": "2026-11-26",
 "fabric|technical solutions engineer": "2026-11-26",
 "factory|solutions engineer enterprise central": "2026-11-26",
@@ -874,6 +889,7 @@
 "instana|solution engineer confluent": "2026-11-26",
 "instana|technical consultant threat detection response intelligence": "2026-11-26",
 "instana|technical sales engineer co op entry level sales program 2027": "2026-11-26",
+"instrumentl|founding solutions consultant": "2026-12-08",
 "integral ad science|solutions engineer": "2026-11-26",
 "intellipet|sales consultant uncapped bonuses": "2026-11-26",
 "intercom|forward deployed engineer": "2026-12-06",
@@ -887,6 +903,7 @@
 "invert|solutions engineer": "2026-11-26",
 "inviso corporation|applied ai engineer usa": "2026-11-26",
 "invoca|forward deployed engineer": "2026-11-26",
+"invoca|senior sales engineer": "2026-12-08",
 "island|sales engineer channel remote": "2026-11-30",
 "island|technical account manager remote us": "2026-11-26",
 "it1|senior google presales engineer": "2026-11-26",
@@ -1004,6 +1021,7 @@
 "maven clinic|product manager care delivery": "2026-11-26",
 "maven clinic|senior product manager": "2026-12-05",
 "maven clinic|senior product manager growth": "2026-11-26",
+"mcci|sales engineer": "2026-12-08",
 "mcg health|senior sales engineer rn technical": "2026-12-06",
 "medius|technical consultant us remote": "2026-12-05",
 "memq|quantum networking solutions engineer": "2026-11-26",
@@ -1161,6 +1179,10 @@
 "openrouter|solutions architect partnerships": "2026-11-26",
 "openrouter|solutions architect pre sales": "2026-11-26",
 "opensesame|applied ai engineer internal automation": "2026-12-02",
+"open|customer engineer": "2026-12-08",
+"open|customer engineer arabic speaking": "2026-12-08",
+"open|customer engineer nordics": "2026-12-08",
+"open|customer engineer voice": "2026-12-08",
 "oportun|senior ml engineer r14284": "2026-11-26",
 "oportun|senior product manager r14206": "2026-11-26",
 "opower|planning deployment engineer": "2026-11-26",
@@ -1251,6 +1273,7 @@
 "pwc|ctio ai engineer senior associate": "2026-11-26",
 "pwc|finance transformation onestream solutions architect senior manager": "2026-11-26",
 "pwc|forward deployed data engineering senior associate": "2026-11-26",
+"pwc|forward deployed software engineering experienced associate": "2026-12-08",
 "pwc|forward deployed software engineering senior associate": "2026-11-26",
 "pwc|fraud analytics ai engineer senior associate": "2026-12-01",
 "pwc|guidewire ai engineer consultant senior associate": "2026-11-26",
@@ -1575,6 +1598,7 @@
 "stripe|technical program manager money as a service": "2026-11-26",
 "stripe|technical solutions engineer": "2026-11-26",
 "stryker|senior implementation engineer remote": "2026-11-26",
+"stuut|sales engineer": "2026-12-08",
 "supabase|multigres deployment engineer": "2026-11-26",
 "supabase|orioledb deployment engineer": "2026-11-26",
 "supabase|partner solutions architect ai builder": "2026-11-26",
@@ -1685,6 +1709,8 @@
 "twilio|technical account manager": "2026-11-26",
 "twilio|technical account manager 3": "2026-11-26",
 "twilio|technical support engineer 2": "2026-11-26",
+"tyler technologies|solutions consultant": "2026-12-08",
+"uber freight|product manager": "2026-12-08",
 "uipath|sales engineer healthcare payor": "2026-11-26",
 "uipath|senior sales engineer german speaker": "2026-11-26",
 "ukg|senior presales solution consultant": "2026-11-26",
@@ -1696,6 +1722,7 @@
 "uplevel|executive technical consultant": "2026-11-26",
 "upstart|senior product manager": "2026-12-07",
 "upstart|senior product manager payments": "2026-12-07",
+"ura|senior integration engineer": "2026-12-08",
 "urrly|technical project manager agile delivery": "2026-12-06",
 "ursa health|healthcare data solutions architect": "2026-11-26",
 "us bank|bb product manager customer onboarding": "2026-11-26",
@@ -1819,7 +1846,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-07",
-"last_run": "2026-12-07T19:03:39+00:00",
+"last_run": "2026-12-08T05:18:39+00:00",
 "meh_buffer": [
 "\u2022 Senior Manager, CFC CRM Product Manager at Pfizer (up to $207k) <https://www.builtinchicago.org/job/senior-manager-cfc-crm-product-manager/12940125>"
 ],
@@ -2123,6 +2150,12 @@
 "dup": "ashby:armadin:afb209b9-94dc-47a5-a71a-108554913aa0",
 "t": "2026-11-30"
 },
+"ashby:ashby:9599c771-a837-462f-8e03-39d18be54a51": {
+"t": "2026-12-08"
+},
+"ashby:ashby:be52a88a-02c5-445f-a7c6-60c96b80f19c": {
+"t": "2026-12-08"
+},
 "ashby:assorthealth:85d0aabc-2f20-4ca7-bb87-be9f2bb5b750": {
 "t": "2026-11-26",
 "tier": "meh"
@@ -2417,6 +2450,12 @@
 "ashby:counsel:4bf3a684-803d-4e50-b4d0-d3406002f86d": {
 "t": "2026-11-26",
 "tier": "stretch"
+},
+"ashby:cribl:0d2a16c9-1227-4103-90e3-001e66ca474c": {
+"t": "2026-12-08"
+},
+"ashby:cribl:c9e6e493-ed6d-462c-bd26-29780a1958d9": {
+"t": "2026-12-08"
 },
 "ashby:crogl:621f26f7-c570-4f48-8c2d-1ea4936d88ad": {
 "t": "2026-11-26",
@@ -3301,6 +3340,10 @@
 "t": "2026-11-26",
 "tier": "stretch"
 },
+"ashby:stuut-ai:95105e73-a609-4084-9ff8-343c4a296f7c": {
+"t": "2026-12-08",
+"tier": "ringer"
+},
 "ashby:supabase:282d1dfb-b162-4ce4-a938-c4b2173230e0": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -3537,6 +3580,12 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"ashby:writer:36f26077-4b85-4702-bf39-2f5d6c0ada78": {
+"t": "2026-12-08"
+},
+"ashby:writer:6ac02771-059b-490b-960b-f5616f255b65": {
+"t": "2026-12-08"
+},
 "ashby:zafran-security:86dd03e1-ec13-4919-b54f-f9775afefade": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -3595,6 +3644,10 @@
 },
 "builtin:10394061": {
 "t": "2026-11-26",
+"tier": "stretch"
+},
+"builtin:10394252": {
+"t": "2026-12-08",
 "tier": "stretch"
 },
 "builtin:10427038": {
@@ -4532,6 +4585,10 @@
 "drop": "asks 6+ years",
 "t": "2026-12-05",
 "tier": null
+},
+"builtin:12134031": {
+"t": "2026-12-08",
+"tier": "stepping"
 },
 "builtin:12135777": {
 "t": "2026-11-26",
@@ -6155,6 +6212,11 @@
 "t": "2026-12-01",
 "tier": null
 },
+"builtin:12651383": {
+"drop": "asks 8+ years",
+"t": "2026-12-08",
+"tier": null
+},
 "builtin:12653318": {
 "drop": "needs active clearance",
 "t": "2026-12-01",
@@ -6902,6 +6964,52 @@
 "t": "2026-12-07",
 "tier": "meh"
 },
+"builtin:12942160": {
+"t": "2026-12-08",
+"tier": "ringer"
+},
+"builtin:12944353": {
+"t": "2026-12-08",
+"tier": "stepping"
+},
+"builtin:12946822": {
+"drop": "asks 6+ years",
+"t": "2026-12-08",
+"tier": null
+},
+"builtin:12948166": {
+"dup": "builtin:12948168",
+"t": "2026-12-08"
+},
+"builtin:12948168": {
+"t": "2026-12-08",
+"tier": "stepping"
+},
+"builtin:12951155": {
+"drop": "asks 8+ years",
+"t": "2026-12-08",
+"tier": null
+},
+"builtin:12951198": {
+"drop": "asks 7+ years",
+"t": "2026-12-08",
+"tier": null
+},
+"builtin:12951895": {
+"t": "2026-12-08",
+"tier": "stepping"
+},
+"builtin:12951921": {
+"t": "2026-12-08",
+"tier": "ringer"
+},
+"builtin:12952097": {
+"dup": "lever:Instrumentl:71e46ca5-c888-461b-bd71-31288465b788",
+"t": "2026-12-08"
+},
+"builtin:12952703": {
+"t": "2026-12-08"
+},
 "builtin:3415359": {
 "t": "2026-11-27",
 "tier": "ringer"
@@ -6937,6 +7045,9 @@
 "builtin:8838317": {
 "dup": "ashby:supabase:48950725-e0d9-4025-92d9-f75e1b60ce45",
 "t": "2026-11-26"
+},
+"builtin:8942401": {
+"t": "2026-12-08"
 },
 "builtin:8966632": {
 "t": "2026-12-01",
@@ -7030,6 +7141,10 @@
 "t": "2026-11-27",
 "tier": "ringer"
 },
+"gem:arc:am9icG9zdDq733O6v1fR2uMrriZSEudp": {
+"t": "2026-12-08",
+"tier": "stretch"
+},
 "gem:bigpanda:am9icG9zdDo8Aouwy2eWuA9sV1DEkEiQ": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -7056,6 +7171,54 @@
 },
 "gem:fabrichealth:am9icG9zdDq-e-idkEjAO2zeoaOIERvZ": {
 "t": "2026-12-01"
+},
+"gem:felix:am9icG9zdDoXrjCy0j9hsQWEdBhsaVTd": {
+"dup": "gem:felix:am9icG9zdDrsVsiajZcTognRnnMwyMm3",
+"t": "2026-12-08"
+},
+"gem:felix:am9icG9zdDobv-wmSmcEwHj4dALc8nhz": {
+"t": "2026-12-08",
+"tier": "stepping"
+},
+"gem:felix:am9icG9zdDowU8dn6qq3osjsEvtFT9Hc": {
+"dup": "gem:felix:am9icG9zdDobv-wmSmcEwHj4dALc8nhz",
+"t": "2026-12-08"
+},
+"gem:felix:am9icG9zdDp0vuK2qbxZF5rm21z9Ohyj": {
+"t": "2026-12-08",
+"tier": "stretch"
+},
+"gem:felix:am9icG9zdDp7FCHMQS0aBJ2j_jHQZM5p": {
+"dup": "gem:felix:am9icG9zdDqDgoIsivjTDyjjJRgEQOLM",
+"t": "2026-12-08"
+},
+"gem:felix:am9icG9zdDpgac9W6TwXexs40ZcjYoW5": {
+"t": "2026-12-08",
+"tier": "stepping"
+},
+"gem:felix:am9icG9zdDqDgoIsivjTDyjjJRgEQOLM": {
+"t": "2026-12-08",
+"tier": "stretch"
+},
+"gem:felix:am9icG9zdDqEuTwHaNBxAvsu-UFsCQdK": {
+"t": "2026-12-08",
+"tier": "stepping"
+},
+"gem:felix:am9icG9zdDqUAduSIQNUIw2tBD8DdCSE": {
+"dup": "gem:felix:am9icG9zdDrW8mTXJP1kVQtAp-LdslsZ",
+"t": "2026-12-08"
+},
+"gem:felix:am9icG9zdDqvNDaPV3h41JmDAABRUiUc": {
+"dup": "gem:felix:am9icG9zdDpgac9W6TwXexs40ZcjYoW5",
+"t": "2026-12-08"
+},
+"gem:felix:am9icG9zdDrW8mTXJP1kVQtAp-LdslsZ": {
+"t": "2026-12-08",
+"tier": "stepping"
+},
+"gem:felix:am9icG9zdDrsVsiajZcTognRnnMwyMm3": {
+"t": "2026-12-08",
+"tier": "stepping"
 },
 "gem:kinetic:am9icG9zdDo78PExhWQFjG7dLM0vrRuQ": {
 "t": "2026-11-26",
@@ -10371,6 +10534,13 @@
 "t": "2026-12-02",
 "tier": "ringer"
 },
+"getro-8672:102186467": {
+"t": "2026-12-08"
+},
+"getro-8672:102186468": {
+"t": "2026-12-08",
+"tier": "ringer"
+},
 "getro-8672:56081047": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -11352,6 +11522,14 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"greenhouse:anthropic:5455618008": {
+"t": "2026-12-08",
+"tier": "stretch"
+},
+"greenhouse:anthropic:5460211008": {
+"t": "2026-12-08",
+"tier": "stretch"
+},
 "greenhouse:anthropic:5466517008": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -11603,6 +11781,10 @@
 "t": "2026-12-03",
 "tier": "ringer"
 },
+"greenhouse:databricks:8971681002": {
+"t": "2026-12-08",
+"tier": "stretch"
+},
 "greenhouse:datadog:7857714": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -11666,6 +11848,10 @@
 "greenhouse:eve:4533260009": {
 "t": "2026-12-03",
 "tier": "stretch"
+},
+"greenhouse:eve:4538970009": {
+"t": "2026-12-08",
+"tier": "stepping"
 },
 "greenhouse:figure:8919490002": {
 "t": "2026-11-26",
@@ -11850,6 +12036,9 @@
 "greenhouse:grafanalabs:6239639004": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"greenhouse:grafanalabs:6239641004": {
+"t": "2026-12-08"
 },
 "greenhouse:grafanalabs:6239644004": {
 "t": "2026-11-26",
@@ -12607,6 +12796,10 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"lever:Instrumentl:71e46ca5-c888-461b-bd71-31288465b788": {
+"t": "2026-12-08",
+"tier": "ringer"
+},
 "lever:anomali:5c47504b-aca9-4280-9c13-f44cbf4ca6ca": {
 "t": "2026-11-26",
 "tier": "meh"
@@ -12872,6 +13065,10 @@
 "remoteok:1138648": {
 "t": "2026-12-07"
 },
+"remoteok:1138684": {
+"t": "2026-12-08",
+"tier": "stepping"
+},
 "rippling:bamboo-health-careers:ad3fcc9d-803b-472f-9dc2-d70ab0e3d746": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -12948,6 +13145,22 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"workable:open-252:21D8B52D0E": {
+"t": "2026-12-08",
+"tier": "ringer"
+},
+"workable:open-252:27C2BD835D": {
+"t": "2026-12-08",
+"tier": "ringer"
+},
+"workable:open-252:737499AF48": {
+"dup": "workable:open-252:737499AF48",
+"t": "2026-12-08"
+},
+"workable:open-252:BC0A36CC98": {
+"t": "2026-12-08",
+"tier": "ringer"
+},
 "workable:seeq:624754BDC9": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -12963,6 +13176,12 @@
 "workable:slip-robotics:D8CC550DF3": {
 "t": "2026-11-26",
 "tier": "stepping"
+},
+"workable:weekday-1:C5BDAE85FC": {
+"t": "2026-12-08"
+},
+"workable:weekday-1:D452060BFE": {
+"t": "2026-12-08"
 },
 "workday:avant|wd503|External_Careers:JR100532": {
 "t": "2026-11-30",
@@ -13496,13 +13715,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Application Sales Engineer at Element Materials Technology (up to $120k) <https://www.builtinchicago.org/job/application-sales-engineer/12936363>",
-"\u2022 Solutions Engineer - West at Milestone Systems (up to $135k) <https://www.builtinchicago.org/job/solutions-engineer-west/12937256>",
-"\u2022 Solutions Consultant at Freehand (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/12938255>",
-"\u2022 Product Manager at Nira Energy (pay not listed) <https://job-boards.greenhouse.io/niraenergy/jobs/5166004008>",
-"\u2022 Solutions Engineer at Eve (up to $210k OTE) <https://job-boards.greenhouse.io/eve/jobs/4204352009>",
-"\u2022 Full TimeLiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Hiring:>> Solutions Architect at LiveKit (pay not listed) <https://news.ycombinator.com/item?id=50798628>",
-"\u2022 Senior Sales Engineer, Enterprise at Fivetran (up to $260k OTE) <https://www.fivetran.com/careers/job?gh_jid=8034211003>"
-]
+"summary_buffer": []
 }
