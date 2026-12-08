@@ -1680,6 +1680,7 @@
 "thatch|product manager finfra": "2026-11-26",
 "thinkwell is hiring ai engineers full stack developers business development specialists|remote us thinkwell https thinkwell ai online is an early stage ai consulting and it services company working on generative ai llms autonomous agents intelligent automation and custom software solutions we re seeking mid level and senior level professionals for three positions 1 ai engineer python llms generative ai ai agents api integrations and intelligent automation 2 full stack developer javascript typescript react node js or python databases apis and web application development 3 business development specialist client acquisition market research sales partnerships and business growth in ai and it services location remote united states only": "2026-12-01",
 "thrive market|senior product manager consumer": "2026-11-26",
+"thyme care|senior product manager provider experience": "2026-12-08",
 "tiger analytics|forward deployed engineer fde genai agentic ai": "2026-11-26",
 "tiger analytics|senior data product manager bfs": "2026-11-26",
 "tines|technical support engineer i united states east remote": "2026-11-26",
@@ -1863,7 +1864,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-08T19:47:22+00:00",
+"last_run": "2026-12-08T20:02:32+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -3445,6 +3446,10 @@
 },
 "ashby:tessera-labs:cc07bf2d-089d-4a8d-a6e9-516ef640ae99": {
 "t": "2026-11-26",
+"tier": "stepping"
+},
+"ashby:thyme-care:c8ac7ec2-7f56-4a2e-a441-e72dff1444ae": {
+"t": "2026-12-08",
 "tier": "stepping"
 },
 "ashby:trm-labs:1e08664e-0a83-4c14-8674-d195d15559ec": {
@@ -13878,6 +13883,7 @@
 "\u2022 SAP Technical Project Manager at Tessera Labs (up to $200k) <https://jobs.ashbyhq.com/tessera-labs/c959765f-252c-454b-b49a-ba758cac81b3>",
 "\u2022 Senior Product Manager, Data Product & Integrations at TRM Labs (up to $250k) <https://jobs.ashbyhq.com/trm-labs/1e08664e-0a83-4c14-8674-d195d15559ec>",
 "\u2022 Enterprise Sales Engineer - Benelux at Datadog (pay not listed) <https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-benelux?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs>",
-"\u2022 Software and Analytics Solution Specialist at Experian (up to $150k) <https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727>"
+"\u2022 Software and Analytics Solution Specialist at Experian (up to $150k) <https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727>",
+"\u2022 Senior Product Manager, Provider Experience at Thyme Care (up to $190k) <https://jobs.ashbyhq.com/thyme-care/c8ac7ec2-7f56-4a2e-a441-e72dff1444ae>"
 ]
 }
