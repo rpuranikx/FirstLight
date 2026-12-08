@@ -1,19 +1,19 @@
 {
 "getro_since": {
-"jobs.8vc.com": 1796603067,
-"jobs.accel.com": 1796726646,
-"jobs.craftventures.com": 1796479788,
-"jobs.foundrygroup.com": 1796388122,
-"jobs.generalcatalyst.com": 1796683533,
+"jobs.8vc.com": 1796743430,
+"jobs.accel.com": 1796747849,
+"jobs.craftventures.com": 1796734146,
+"jobs.foundrygroup.com": 1796748015,
+"jobs.generalcatalyst.com": 1796748327,
 "jobs.ggvc.com": 1796476469,
-"jobs.headline.com": 1796472088,
-"jobs.hydeparkvp.com": 1796683463,
-"jobs.insightpartners.com": 1796671535,
-"jobs.khoslaventures.com": 1796479127,
-"jobs.lererhippeau.com": 1796478926,
-"jobs.menlovc.com": 1796471937,
+"jobs.headline.com": 1796745466,
+"jobs.hydeparkvp.com": 1796743652,
+"jobs.insightpartners.com": 1796747094,
+"jobs.khoslaventures.com": 1796740457,
+"jobs.lererhippeau.com": 1796737784,
+"jobs.menlovc.com": 1796748327,
 "jobs.primary.vc": 1796304571,
-"jobs.thrivecap.com": 1796479127,
+"jobs.thrivecap.com": 1796743430,
 "jobs.uncorkcapital.com": 1796473292
 },
 "keys": {
@@ -260,6 +260,7 @@
 "brillio|ai builder forward deployed engineer": "2026-11-26",
 "broadcom|senior mainframe technical consultant": "2026-11-26",
 "burq|senior solutions engineer": "2026-11-27",
+"busright|implementation specialist": "2026-12-08",
 "bvnk|solutions engineer": "2026-11-26",
 "c1|solutions architect customer success": "2026-11-26",
 "camp systems international|ai solutions sales engineer": "2026-11-26",
@@ -320,6 +321,7 @@
 "chestnut|forward deployed product manager": "2026-11-26",
 "chime|ai ml engineer": "2026-11-26",
 "chiri|applied ai engineer document intelligence": "2026-11-26",
+"chiri|forward deployed operator": "2026-12-08",
 "choco|solutions engineer": "2026-12-03",
 "circleci|senior support engineer": "2026-11-26",
 "cisco|solutions engineer splunk remote": "2026-11-26",
@@ -378,8 +380,10 @@
 "cognition|forward deployed engineer mena": "2026-11-26",
 "cognyte|sales engineer": "2026-11-26",
 "cohere|forward deployed engineer agentic platform": "2026-11-26",
+"cohesity|ai solutions architect west coast": "2026-12-08",
 "cohesity|channel sales engineer federal": "2026-11-26",
 "cohesity|federal senior sales engineer hawaii": "2026-11-26",
+"cohesity|sales engineer federal doe": "2026-12-08",
 "cohesity|senior channel sales engineer": "2026-11-26",
 "cohesity|senior sales engineer": "2026-11-26",
 "cohesity|senior sales engineer acquisitions east region": "2026-11-26",
@@ -666,6 +670,7 @@
 "freehand|solutions consultant": "2026-12-07",
 "freshpaint|enterprise implementation engineer": "2026-11-26",
 "freshpaint|product manager data ai": "2026-11-26",
+"freshpaint|sales engineer": "2026-12-08",
 "fundamental|ai deployment strategist": "2026-11-26",
 "fundamental|forward deployed data scientist": "2026-11-26",
 "fundamental|forward deployed full stack engineer": "2026-11-26",
@@ -688,6 +693,7 @@
 "genea|sales engineer video": "2026-12-08",
 "gigawatt|integration solutions architect": "2026-11-26",
 "gitlab|customer success engineer": "2026-11-26",
+"gitlab|customer success engineer mea": "2026-12-08",
 "gitlab|senior applied ai engineer enterprise ai": "2026-11-26",
 "gitlab|senior assigned support engineer amer": "2026-11-26",
 "gitlab|senior manager solutions architect smb": "2026-11-26",
@@ -714,6 +720,7 @@
 "glean|forward deployed product manager manufacturing": "2026-12-04",
 "glean|founding forward deployed engineer": "2026-11-26",
 "glean|solutions architect": "2026-11-26",
+"glia|sales engineer midwest": "2026-12-08",
 "glia|solutions architect us": "2026-11-26",
 "globo|sales engineer": "2026-12-01",
 "glow|technical account manager": "2026-11-26",
@@ -1658,6 +1665,7 @@
 "temporal|senior solutions architect commercial": "2026-11-26",
 "temporal|senior solutions architect scale": "2026-11-26",
 "tenable|alliance technical consultant": "2026-12-04",
+"tenable|associate pre sales engineer cybersecurity": "2026-12-08",
 "tenable|senior technical support engineer": "2026-11-26",
 "tessera labs|data forward deployed engineer applied data ml engineering": "2026-11-26",
 "tessera labs|senior technical project manager enterprise modernization ai delivery": "2026-11-26",
@@ -1850,11 +1858,9 @@
 "zscaler|commercial sales engineer south": "2026-12-02",
 "zumper|product manager data": "2026-11-26"
 },
-"last_daily": "2026-12-07",
-"last_run": "2026-12-08T10:51:44+00:00",
-"meh_buffer": [
-"\u2022 Senior Manager, CFC CRM Product Manager at Pfizer (up to $207k) <https://www.builtinchicago.org/job/senior-manager-cfc-crm-product-manager/12940125>"
-],
+"last_daily": "2026-12-08",
+"last_run": "2026-12-08T17:00:44+00:00",
+"meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
 "t": "2026-11-26",
@@ -2605,6 +2611,10 @@
 "ashby:freshpaint:7560ce21-df4d-41e3-b2cf-81e8dfa8c6ae": {
 "t": "2026-11-26",
 "tier": "stepping"
+},
+"ashby:freshpaint:a5fe63d9-ca07-4372-a387-da3bd71d24a5": {
+"t": "2026-12-08",
+"tier": "ringer"
 },
 "ashby:fundamental:0a275165-dea3-45dd-aa11-92028bf0c32c": {
 "t": "2026-11-26",
@@ -7039,6 +7049,23 @@
 "t": "2026-12-08",
 "tier": "stepping"
 },
+"builtin:12965077": {
+"drop": "asks 12+ years",
+"t": "2026-12-08",
+"tier": null
+},
+"builtin:12972321": {
+"t": "2026-12-08"
+},
+"builtin:12976261": {
+"t": "2026-12-08",
+"tier": "stretch"
+},
+"builtin:12976312": {
+"drop": "asks 7+ years",
+"t": "2026-12-08",
+"tier": null
+},
 "builtin:3415359": {
 "t": "2026-11-27",
 "tier": "ringer"
@@ -7658,6 +7685,9 @@
 "getro-2105:101992407": {
 "t": "2026-12-04"
 },
+"getro-2105:102234230": {
+"t": "2026-12-08"
+},
 "getro-2105:31734306": {
 "dup": "ashby:ramp:7fd0e6c9-202b-44ad-9742-4284b69b88a1",
 "t": "2026-11-26"
@@ -8229,6 +8259,14 @@
 },
 "getro-222:102137038": {
 "t": "2026-12-07"
+},
+"getro-222:102234230": {
+"t": "2026-12-08"
+},
+"getro-222:102249374": {
+"drop": "asks 8+ years",
+"t": "2026-12-08",
+"tier": null
 },
 "getro-222:31734306": {
 "dup": "ashby:ramp:7fd0e6c9-202b-44ad-9742-4284b69b88a1",
@@ -8954,6 +8992,13 @@
 "getro-246:102037520": {
 "t": "2026-12-05"
 },
+"getro-246:102278851": {
+"t": "2026-12-08"
+},
+"getro-246:102281445": {
+"t": "2026-12-08",
+"tier": "ringer"
+},
 "getro-246:35107530": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -9509,6 +9554,9 @@
 "getro-257:101889215": {
 "t": "2026-12-03"
 },
+"getro-257:102234230": {
+"t": "2026-12-08"
+},
 "getro-257:55022220": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -9751,6 +9799,10 @@
 },
 "getro-340:102099949": {
 "t": "2026-12-05"
+},
+"getro-340:102249374": {
+"dup": "getro-222:102249374",
+"t": "2026-12-08"
 },
 "getro-340:43722188": {
 "dup": "greenhouse:gleanwork:4508312005",
@@ -10567,6 +10619,14 @@
 "t": "2026-12-08"
 },
 "getro-8672:102186468": {
+"t": "2026-12-08",
+"tier": "ringer"
+},
+"getro-8672:102235222": {
+"t": "2026-12-08",
+"tier": "ringer"
+},
+"getro-8672:102235225": {
 "t": "2026-12-08",
 "tier": "ringer"
 },
@@ -11990,6 +12050,10 @@
 "t": "2026-12-02",
 "tier": "ringer"
 },
+"greenhouse:gitlab:8968436002": {
+"t": "2026-12-08",
+"tier": "meh"
+},
 "greenhouse:gitlab:8970747002": {
 "t": "2026-12-03",
 "tier": "ringer"
@@ -12645,6 +12709,10 @@
 "t": "2026-11-26",
 "tier": "meh"
 },
+"greenhouse:tenableinc:5504997008": {
+"t": "2026-12-08",
+"tier": "ringer"
+},
 "greenhouse:thatch:5226930008": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -13095,6 +13163,10 @@
 "t": "2026-12-07"
 },
 "remoteok:1138684": {
+"t": "2026-12-08",
+"tier": "stepping"
+},
+"remoteok:1138720": {
 "t": "2026-12-08",
 "tier": "stepping"
 },
@@ -13757,11 +13829,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Enterprise Core Sales Engineer - DACH at Samsara (pay not listed) <https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-dach?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs>",
-"\u2022 Sales Engineer (Video) at Genea (up to $175k) <https://www.builtinchicago.org/job/sales-engineer-video/12209167>",
-"\u2022 Solutions Engineer - West at Milestone Technologies, Inc. (up to $135k) <https://www.builtinchicago.org/job/solutions-engineer-west/12955371>",
-"\u2022 Forward Deployed Engineer at Skai (up to $180k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12955634>",
-"\u2022 Senior Technical Consultant, Ellucian Colleague at Strata Information Group (SIG) (up to $125k) <https://www.builtinchicago.org/job/senior-technical-consultant-ellucian-colleague/12956913>"
-]
+"summary_buffer": []
 }
