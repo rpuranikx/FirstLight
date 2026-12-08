@@ -7,11 +7,11 @@
 "jobs.generalcatalyst.com": 1796748327,
 "jobs.ggvc.com": 1796476469,
 "jobs.headline.com": 1796745466,
-"jobs.hydeparkvp.com": 1796743652,
+"jobs.hydeparkvp.com": 1796749488,
 "jobs.insightpartners.com": 1796747094,
 "jobs.khoslaventures.com": 1796750025,
 "jobs.lererhippeau.com": 1796737784,
-"jobs.menlovc.com": 1796748327,
+"jobs.menlovc.com": 1796749488,
 "jobs.primary.vc": 1796304571,
 "jobs.thrivecap.com": 1796743430,
 "jobs.uncorkcapital.com": 1796473292
@@ -1859,7 +1859,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-08T17:15:53+00:00",
+"last_run": "2026-12-08T17:31:03+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -12660,6 +12660,9 @@
 "greenhouse:stripe:8393939": {
 "t": "2026-11-26",
 "tier": "stepping"
+},
+"greenhouse:stripe:8395851": {
+"t": "2026-12-08"
 },
 "greenhouse:stripe:8406140": {
 "t": "2026-11-26",
