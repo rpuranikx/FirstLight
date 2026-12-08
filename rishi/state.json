@@ -1,11 +1,11 @@
 {
 "getro_since": {
-"jobs.8vc.com": 1796751316,
+"jobs.8vc.com": 1796754528,
 "jobs.accel.com": 1796751956,
 "jobs.craftventures.com": 1796753708,
 "jobs.foundrygroup.com": 1796748015,
 "jobs.generalcatalyst.com": 1796752234,
-"jobs.ggvc.com": 1796476469,
+"jobs.ggvc.com": 1796754289,
 "jobs.headline.com": 1796753147,
 "jobs.hydeparkvp.com": 1796749488,
 "jobs.insightpartners.com": 1796753216,
@@ -1709,6 +1709,7 @@
 "trm labs|deployment strategist public sector regulators": "2026-11-26",
 "trm labs|group product manager onchain compliance": "2026-11-26",
 "trm labs|senior product manager": "2026-11-26",
+"trm labs|senior product manager data product integrations": "2026-12-08",
 "trm labs|solutions architect onchain compliance": "2026-11-26",
 "trm labs|solutions architect public sector": "2026-11-26",
 "trueaccord|product manager platform": "2026-11-26",
@@ -1860,7 +1861,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-08T18:16:32+00:00",
+"last_run": "2026-12-08T18:31:37+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -3442,6 +3443,10 @@
 },
 "ashby:tessera-labs:cc07bf2d-089d-4a8d-a6e9-516ef640ae99": {
 "t": "2026-11-26",
+"tier": "stepping"
+},
+"ashby:trm-labs:1e08664e-0a83-4c14-8674-d195d15559ec": {
+"t": "2026-12-08",
 "tier": "stepping"
 },
 "ashby:trm-labs:34ec2f41-d2d1-4197-a97a-f833b9898453": {
@@ -13728,6 +13733,9 @@
 "t": "2026-12-08",
 "tier": "stepping"
 },
+"wwr:https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-midwest": {
+"t": "2026-12-08"
+},
 "wwr:https://weworkremotely.com/remote-jobs/sezzle-product-manager-intern-shopx-rewards": {
 "t": "2026-12-02",
 "tier": "stepping"
@@ -13846,6 +13854,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 SAP Technical Project Manager at Tessera Labs (up to $200k) <https://jobs.ashbyhq.com/tessera-labs/c959765f-252c-454b-b49a-ba758cac81b3>"
+"\u2022 SAP Technical Project Manager at Tessera Labs (up to $200k) <https://jobs.ashbyhq.com/tessera-labs/c959765f-252c-454b-b49a-ba758cac81b3>",
+"\u2022 Senior Product Manager, Data Product & Integrations at TRM Labs (up to $250k) <https://jobs.ashbyhq.com/trm-labs/1e08664e-0a83-4c14-8674-d195d15559ec>"
 ]
 }
