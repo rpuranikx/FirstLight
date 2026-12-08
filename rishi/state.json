@@ -685,6 +685,7 @@
 "gem|solutions support engineer us east": "2026-11-26",
 "gem|technical account manager central": "2026-11-26",
 "gem|technical account manager southeast": "2026-11-26",
+"genea|sales engineer video": "2026-12-08",
 "gigawatt|integration solutions architect": "2026-11-26",
 "gitlab|customer success engineer": "2026-11-26",
 "gitlab|senior applied ai engineer enterprise ai": "2026-11-26",
@@ -1847,7 +1848,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-07",
-"last_run": "2026-12-08T07:34:45+00:00",
+"last_run": "2026-12-08T07:49:59+00:00",
 "meh_buffer": [
 "\u2022 Senior Manager, CFC CRM Product Manager at Pfizer (up to $207k) <https://www.builtinchicago.org/job/senior-manager-cfc-crm-product-manager/12940125>"
 ],
@@ -4746,6 +4747,10 @@
 },
 "builtin:12207335": {
 "t": "2026-11-26",
+"tier": "ringer"
+},
+"builtin:12209167": {
+"t": "2026-12-08",
 "tier": "ringer"
 },
 "builtin:12209247": {
@@ -13733,6 +13738,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Enterprise Core Sales Engineer - DACH at Samsara (pay not listed) <https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-dach?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs>"
+"\u2022 Enterprise Core Sales Engineer - DACH at Samsara (pay not listed) <https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-dach?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs>",
+"\u2022 Sales Engineer (Video) at Genea (up to $175k) <https://www.builtinchicago.org/job/sales-engineer-video/12209167>"
 ]
 }
