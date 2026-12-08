@@ -1378,6 +1378,7 @@
 "sambanova systems|forward deployment engineer": "2026-11-26",
 "samsara|ai engineer customer success": "2026-11-26",
 "samsara|associate sales engineer se desk mexico": "2026-11-26",
+"samsara|enterprise core sales engineer dach": "2026-12-08",
 "samsara|enterprise core sales engineer midwest": "2026-11-26",
 "samsara|enterprise core sales engineer northeast": "2026-11-26",
 "samsara|enterprise core sales engineer southeast": "2026-11-26",
@@ -1846,7 +1847,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-07",
-"last_run": "2026-12-08T05:48:53+00:00",
+"last_run": "2026-12-08T06:04:05+00:00",
 "meh_buffer": [
 "\u2022 Senior Manager, CFC CRM Product Manager at Pfizer (up to $207k) <https://www.builtinchicago.org/job/senior-manager-cfc-crm-product-manager/12940125>"
 ],
@@ -13217,6 +13218,12 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"wwr:https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-govtech": {
+"t": "2026-12-08"
+},
+"wwr:https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-state-local-government": {
+"t": "2026-12-08"
+},
 "wwr:https://weworkremotely.com/remote-jobs/anthropic-field-engineer-data-center-design-and-engineering": {
 "t": "2026-12-01"
 },
@@ -13492,6 +13499,9 @@
 "t": "2026-12-05",
 "tier": "stepping"
 },
+"wwr:https://weworkremotely.com/remote-jobs/keeper-security-senior-product-manager-consumer-b2c": {
+"t": "2026-12-08"
+},
 "wwr:https://weworkremotely.com/remote-jobs/launchdarkly-senior-applied-ai-specialist": {
 "t": "2026-12-02"
 },
@@ -13597,6 +13607,10 @@
 "wwr:https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-mexico": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"wwr:https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-dach": {
+"t": "2026-12-08",
+"tier": "stepping"
 },
 "wwr:https://weworkremotely.com/remote-jobs/sezzle-product-manager-intern-shopx-rewards": {
 "t": "2026-12-02",
@@ -13715,5 +13729,7 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Enterprise Core Sales Engineer - DACH at Samsara (pay not listed) <https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-dach?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs>"
+]
 }
