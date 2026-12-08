@@ -278,6 +278,7 @@
 "candex|account executive programs solution consultant tech bkgd desired": "2026-11-26",
 "candex|product manager": "2026-11-26",
 "canonical|solutions architect for automotive": "2026-12-01",
+"capital one|manager product manager identity theft protection": "2026-12-08",
 "capital one|product manager consumer and developer experience": "2026-11-26",
 "capital one|senior manager product manager risk management compliance and ethics": "2026-11-26",
 "capital technology group|solutions architect": "2026-11-26",
@@ -1864,7 +1865,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-08T20:02:32+00:00",
+"last_run": "2026-12-08T20:17:41+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5694,6 +5695,10 @@
 "t": "2026-11-26",
 "tier": null
 },
+"builtin:12445357": {
+"t": "2026-12-08",
+"tier": "stepping"
+},
 "builtin:12445688": {
 "t": "2026-11-28",
 "tier": "stretch"
@@ -7087,6 +7092,9 @@
 "drop": "asks 10+ years",
 "t": "2026-12-08",
 "tier": null
+},
+"builtin:12995131": {
+"t": "2026-12-08"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -13884,6 +13892,7 @@
 "\u2022 Senior Product Manager, Data Product & Integrations at TRM Labs (up to $250k) <https://jobs.ashbyhq.com/trm-labs/1e08664e-0a83-4c14-8674-d195d15559ec>",
 "\u2022 Enterprise Sales Engineer - Benelux at Datadog (pay not listed) <https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-benelux?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs>",
 "\u2022 Software and Analytics Solution Specialist at Experian (up to $150k) <https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727>",
-"\u2022 Senior Product Manager, Provider Experience at Thyme Care (up to $190k) <https://jobs.ashbyhq.com/thyme-care/c8ac7ec2-7f56-4a2e-a441-e72dff1444ae>"
+"\u2022 Senior Product Manager, Provider Experience at Thyme Care (up to $190k) <https://jobs.ashbyhq.com/thyme-care/c8ac7ec2-7f56-4a2e-a441-e72dff1444ae>",
+"\u2022 Manager, Product Manager - Identity Theft Protection at Capital One (up to $205k) <https://www.builtinchicago.org/job/manager-product-manager-identity-theft-protection/12445357>"
 ]
 }
