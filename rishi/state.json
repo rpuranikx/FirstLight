@@ -1571,6 +1571,7 @@
 "stelo labs|stelo support engineer oracle dba": "2026-11-26",
 "storyblok|technical support engineer ii costa rica colombia mexico": "2026-11-26",
 "strata information group sig|colleague technical consultant": "2026-11-26",
+"strata information group sig|senior technical consultant ellucian colleague": "2026-12-08",
 "stripe|ai engineer": "2026-11-26",
 "stripe|forward deployed ai accelerator marketing": "2026-11-26",
 "stripe|implementation consultant professional services": "2026-11-26",
@@ -1850,7 +1851,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-07",
-"last_run": "2026-12-08T09:51:10+00:00",
+"last_run": "2026-12-08T10:06:21+00:00",
 "meh_buffer": [
 "\u2022 Senior Manager, CFC CRM Product Manager at Pfizer (up to $207k) <https://www.builtinchicago.org/job/senior-manager-cfc-crm-product-manager/12940125>"
 ],
@@ -7033,6 +7034,10 @@
 "builtin:12955634": {
 "t": "2026-12-08",
 "tier": "stretch"
+},
+"builtin:12956913": {
+"t": "2026-12-08",
+"tier": "stepping"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -13756,6 +13761,7 @@
 "\u2022 Enterprise Core Sales Engineer - DACH at Samsara (pay not listed) <https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-dach?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs>",
 "\u2022 Sales Engineer (Video) at Genea (up to $175k) <https://www.builtinchicago.org/job/sales-engineer-video/12209167>",
 "\u2022 Solutions Engineer - West at Milestone Technologies, Inc. (up to $135k) <https://www.builtinchicago.org/job/solutions-engineer-west/12955371>",
-"\u2022 Forward Deployed Engineer at Skai (up to $180k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12955634>"
+"\u2022 Forward Deployed Engineer at Skai (up to $180k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12955634>",
+"\u2022 Senior Technical Consultant, Ellucian Colleague at Strata Information Group (SIG) (up to $125k) <https://www.builtinchicago.org/job/senior-technical-consultant-ellucian-colleague/12956913>"
 ]
 }
