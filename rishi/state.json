@@ -1847,7 +1847,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-07",
-"last_run": "2026-12-08T06:04:05+00:00",
+"last_run": "2026-12-08T06:19:07+00:00",
 "meh_buffer": [
 "\u2022 Senior Manager, CFC CRM Product Manager at Pfizer (up to $207k) <https://www.builtinchicago.org/job/senior-manager-cfc-crm-product-manager/12940125>"
 ],
@@ -7009,6 +7009,9 @@
 "t": "2026-12-08"
 },
 "builtin:12952703": {
+"t": "2026-12-08"
+},
+"builtin:12953736": {
 "t": "2026-12-08"
 },
 "builtin:3415359": {
