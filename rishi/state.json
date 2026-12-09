@@ -220,6 +220,7 @@
 "bigpanda|technical account manager": "2026-11-26",
 "bigpanda|technical project manager value delivery": "2026-11-26",
 "billtrust|solutions consultant": "2026-11-27",
+"billtrust|solutions consultant payments": "2026-12-09",
 "binance us|product manager web3 wallet": "2026-12-01",
 "biofire diagnostics|global product manager": "2026-12-08",
 "biorender|senior product manager growth": "2026-11-26",
@@ -1877,7 +1878,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-09T02:21:08+00:00",
+"last_run": "2026-12-09T02:36:18+00:00",
 "meh_buffer": [
 "\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>",
 "\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>"
@@ -4119,6 +4120,10 @@
 "builtin:11690359": {
 "dup": "greenhouse:cleo:4733431005",
 "t": "2026-11-26"
+},
+"builtin:11704826": {
+"t": "2026-12-09",
+"tier": "ringer"
 },
 "builtin:11704827": {
 "t": "2026-11-27",
@@ -13967,6 +13972,7 @@
 "\u2022 Solutions Architect, AI/ML at Snowflake (up to $204k) <https://jobs.ashbyhq.com/snowflake/b03d6227-9b7e-4159-8aa3-bac14c8eaf73>",
 "\u2022 Forward Deployed Engineer at Authenticx (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/13009854>",
 "\u2022 AI Solutions Engineer at YA Group (pay not listed) <https://www.builtinchicago.org/job/ai-solutions-engineer/13013073>",
-"\u2022 Solutions Engineer at Omatic (pay not listed) <https://www.builtinchicago.org/job/senior-sales-enablement-engineer/12488593>"
+"\u2022 Solutions Engineer at Omatic (pay not listed) <https://www.builtinchicago.org/job/senior-sales-enablement-engineer/12488593>",
+"\u2022 Solutions Consultant, Payments at Billtrust (up to $188k) <https://www.builtinchicago.org/job/manager-solutions-consulting-payments/11704826>"
 ]
 }
