@@ -251,6 +251,7 @@
 "boomi|senior presales solutions engineer sled": "2026-11-26",
 "boomi|services solutions architect": "2026-11-26",
 "boston scientific|field sales engineer nmd remote": "2026-12-04",
+"boundless networks|applied ai ml engineer": "2026-12-09",
 "bounteous|technical ai product manager": "2026-11-26",
 "braintrust|solutions engineer central region": "2026-11-26",
 "branch international|senior product manager payadmin": "2026-12-04",
@@ -1887,7 +1888,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-09T07:39:11+00:00",
+"last_run": "2026-12-09T07:54:20+00:00",
 "meh_buffer": [
 "\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>",
 "\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>",
@@ -7268,6 +7269,10 @@
 "drop": "asks 8+ years",
 "t": "2026-12-09",
 "tier": null
+},
+"builtin:13040020": {
+"t": "2026-12-09",
+"tier": "stretch"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14082,6 +14087,7 @@
 "summary_buffer": [
 "\u2022 Forward Deployed Engineer at Rwazi (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/13029978>",
 "\u2022 Customer Solutions Engineer - Quote to Cash at Zuora (up to $176k) <https://www.builtinchicago.org/job/customer-solution-engineer-quote-cash/12517378>",
-"\u2022 Applied AI Engineer at LanguageLine Solutions (up to $170k) <https://www.builtinchicago.org/job/applied-ai-engineer/13039002>"
+"\u2022 Applied AI Engineer at LanguageLine Solutions (up to $170k) <https://www.builtinchicago.org/job/applied-ai-engineer/13039002>",
+"\u2022 Applied AI/ML Engineer at Boundless Networks, Inc. (up to $250k) <https://www.builtinchicago.org/job/applied-ai-ml-engineer/13040020>"
 ]
 }
