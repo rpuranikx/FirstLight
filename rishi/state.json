@@ -1,10 +1,10 @@
 {
 "getro_since": {
-"jobs.8vc.com": 1796820248,
-"jobs.accel.com": 1796819467,
+"jobs.8vc.com": 1796820872,
+"jobs.accel.com": 1796821100,
 "jobs.craftventures.com": 1796818452,
 "jobs.foundrygroup.com": 1796748015,
-"jobs.generalcatalyst.com": 1796820569,
+"jobs.generalcatalyst.com": 1796820872,
 "jobs.ggvc.com": 1796754289,
 "jobs.headline.com": 1796753147,
 "jobs.hydeparkvp.com": 1796817649,
@@ -13,7 +13,7 @@
 "jobs.lererhippeau.com": 1796737784,
 "jobs.menlovc.com": 1796818452,
 "jobs.primary.vc": 1796304571,
-"jobs.thrivecap.com": 1796816181,
+"jobs.thrivecap.com": 1796821946,
 "jobs.uncorkcapital.com": 1796473292
 },
 "keys": {
@@ -1904,7 +1904,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-09T12:57:34+00:00",
+"last_run": "2026-12-09T13:12:45+00:00",
 "meh_buffer": [
 "\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>",
 "\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>",
@@ -10939,6 +10939,9 @@
 "getro-8672:102235225": {
 "t": "2026-12-08",
 "tier": "ringer"
+},
+"getro-8672:102422448": {
+"t": "2026-12-09"
 },
 "getro-8672:56081047": {
 "t": "2026-11-26",
