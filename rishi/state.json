@@ -194,18 +194,27 @@
 "baseten|solutions architect emea": "2026-11-26",
 "baseten|technical program manager model performance": "2026-11-26",
 "basis technologies|senior technical product manager identity": "2026-11-26",
+"bask health|applied ai engineer patient experience": "2026-12-09",
+"bask health|deployment engineer merchant solutions": "2026-12-09",
 "bask health|forward deployed engineer ai automation": "2026-11-26",
 "bask health|forward deployed engineer ai solutions": "2026-11-26",
+"bask health|forward deployed engineer merchant solutions": "2026-12-09",
+"bask health|forward deployed engineer pharmacy integrations": "2026-12-09",
 "bask health|forward deployed product engineer": "2026-11-26",
 "bask health|implementation engineer": "2026-11-26",
 "bask health|junior applied ai engineer": "2026-11-26",
 "bask health|junior implementation engineer": "2026-11-26",
 "bask health|partner solutions engineer": "2026-11-26",
 "bask health|sales engineer": "2026-11-26",
+"bask health|senior applied ai engineer patient experience": "2026-12-09",
 "bask health|senior forward deployed engineer ai automation": "2026-11-26",
+"bask health|senior forward deployed engineer merchant solutions": "2026-12-09",
+"bask health|senior solutions engineer merchant platform": "2026-12-09",
 "bask health|solutions architect": "2026-11-26",
+"bask health|solutions architect healthcare commerce": "2026-12-09",
 "bask health|solutions engineer": "2026-11-26",
 "bask health|solutions engineer ai integrations": "2026-11-26",
+"bask health|solutions engineer merchant platform": "2026-12-09",
 "beacon biosignals|fulfillment automation solutions engineer": "2026-11-26",
 "benchling|enterprise solutions architect": "2026-11-26",
 "benchling|solution consultant r d": "2026-11-26",
@@ -1892,7 +1901,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-09T10:41:06+00:00",
+"last_run": "2026-12-09T10:56:15+00:00",
 "meh_buffer": [
 "\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>",
 "\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>",
@@ -7307,6 +7316,42 @@
 "t": "2026-12-09"
 },
 "builtin:13051310": {
+"t": "2026-12-09",
+"tier": "stepping"
+},
+"builtin:13052260": {
+"t": "2026-12-09",
+"tier": "ringer"
+},
+"builtin:13052261": {
+"t": "2026-12-09",
+"tier": "ringer"
+},
+"builtin:13052275": {
+"t": "2026-12-09",
+"tier": "ringer"
+},
+"builtin:13052287": {
+"t": "2026-12-09",
+"tier": "stretch"
+},
+"builtin:13052296": {
+"t": "2026-12-09",
+"tier": "stretch"
+},
+"builtin:13052305": {
+"t": "2026-12-09",
+"tier": "stretch"
+},
+"builtin:13052306": {
+"t": "2026-12-09",
+"tier": "stretch"
+},
+"builtin:13052331": {
+"t": "2026-12-09",
+"tier": "stretch"
+},
+"builtin:13052339": {
 "t": "2026-12-09",
 "tier": "stepping"
 },
@@ -14120,14 +14165,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Forward Deployed Engineer at Rwazi (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/13029978>",
-"\u2022 Customer Solutions Engineer - Quote to Cash at Zuora (up to $176k) <https://www.builtinchicago.org/job/customer-solution-engineer-quote-cash/12517378>",
-"\u2022 Applied AI Engineer at LanguageLine Solutions (up to $170k) <https://www.builtinchicago.org/job/applied-ai-engineer/13039002>",
-"\u2022 Applied AI/ML Engineer at Boundless Networks, Inc. (up to $250k) <https://www.builtinchicago.org/job/applied-ai-ml-engineer/13040020>",
-"\u2022 Digital Product Manager at US Bank (up to $145k) <https://www.builtinchicago.org/job/digital-product-manager/13043615>",
-"\u2022 Solutions Architect - Azure AI & Copilot at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/solutions-architect-azure-ai-copilot/13044558>",
-"\u2022 Leader, Pre-Sales Solutions Engineer-Federal at Cisco (up to $345k) <https://www.builtinchicago.org/job/leader-pre-sales-solutions-engineer-federal/13045985>",
-"\u2022 Solutions Delivery Consultant at RLDatix (pay not listed) <https://www.builtinchicago.org/job/solutions-delivery-consultant/13051310>"
-]
+"summary_buffer": []
 }
