@@ -397,6 +397,7 @@
 "cognite|senior field engineer pre sales forward deployed": "2026-11-26",
 "cognition|forward deployed engineer mena": "2026-11-26",
 "cognyte|sales engineer": "2026-11-26",
+"cohere health|ai engineer ii": "2026-12-09",
 "cohere|forward deployed engineer agentic platform": "2026-11-26",
 "cohere|senior technical program manager gpu infrastructure capacity management": "2026-12-09",
 "cohesity|ai solutions architect west coast": "2026-12-08",
@@ -807,6 +808,7 @@
 "health care service corporation|senior strategic product manager pricing": "2026-11-26",
 "health care service corporation|strategic product manager": "2026-11-26",
 "hebbia|solutions engineer": "2026-12-09",
+"hebbia|solutions engineer middle east": "2026-12-09",
 "helius|senior product manager": "2026-11-26",
 "helius|solutions engineer": "2026-11-26",
 "helmsted|founding ai engineer": "2026-11-26",
@@ -1908,7 +1910,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-09",
-"last_run": "2026-12-09T18:01:15+00:00",
+"last_run": "2026-12-09T18:16:23+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -7383,6 +7385,14 @@
 "builtin:13056087": {
 "t": "2026-12-09",
 "tier": "meh"
+},
+"builtin:13065304": {
+"t": "2026-12-09",
+"tier": "ringer"
+},
+"builtin:13065309": {
+"t": "2026-12-09",
+"tier": "stretch"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14214,6 +14224,8 @@
 "\u2022 Senior Sales Engineer VAR&NSP at Ericsson (up to $155k) <https://www.builtinchicago.org/job/senior-sales-engineer-channel/12367934>",
 "\u2022 Senior Product Manager at SeatGeek (up to $188k) <https://seatgeek.com/jobs/8469078?gh_jid=8469078>",
 "\u2022 Solutions Engineer at Hebbia (pay not listed) <https://jobs.ashbyhq.com/hebbia-ai/22618d56-c3a4-4d6d-bdd2-21a59ec16375>",
-"\u2022 Senior Technical Program Manager, GPU Infrastructure & Capacity Management at Cohere (up to $280k) <https://jobs.ashbyhq.com/cohere/1dfe3a84-7870-4f3c-a342-f921847288c8>"
+"\u2022 Senior Technical Program Manager, GPU Infrastructure & Capacity Management at Cohere (up to $280k) <https://jobs.ashbyhq.com/cohere/1dfe3a84-7870-4f3c-a342-f921847288c8>",
+"\u2022 Solutions Engineer (Middle East) at Hebbia (pay not listed) <https://www.builtinchicago.org/job/solutions-engineer-middle-east/13065304>",
+"\u2022 AI Engineer II at Cohere Health (up to $145k) <https://www.builtinchicago.org/job/ai-engineer-ii/13065309>"
 ]
 }
