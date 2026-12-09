@@ -1886,7 +1886,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-09T05:53:12+00:00",
+"last_run": "2026-12-09T06:08:20+00:00",
 "meh_buffer": [
 "\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>",
 "\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>",
@@ -7243,6 +7243,11 @@
 },
 "builtin:13031373": {
 "drop": "asks 7+ years",
+"t": "2026-12-09",
+"tier": null
+},
+"builtin:13033291": {
+"drop": "asks 8+ years",
 "t": "2026-12-09",
 "tier": null
 },
@@ -13854,6 +13859,9 @@
 "wwr:https://weworkremotely.com/remote-jobs/oportun-senior-product-manager-r14206": {
 "t": "2026-11-26",
 "tier": "stepping"
+},
+"wwr:https://weworkremotely.com/remote-jobs/pagerduty-senior-solution-consultant-pubsec": {
+"t": "2026-12-09"
 },
 "wwr:https://weworkremotely.com/remote-jobs/ping-identity-partner-sales-engineer-france": {
 "t": "2026-11-26",
