@@ -805,6 +805,7 @@
 "health care service corporation|senior strategic product manager portfolio go to market": "2026-11-26",
 "health care service corporation|senior strategic product manager pricing": "2026-11-26",
 "health care service corporation|strategic product manager": "2026-11-26",
+"hebbia|solutions engineer": "2026-12-09",
 "helius|senior product manager": "2026-11-26",
 "helius|solutions engineer": "2026-11-26",
 "helmsted|founding ai engineer": "2026-11-26",
@@ -1906,7 +1907,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-09",
-"last_run": "2026-12-09T17:00:31+00:00",
+"last_run": "2026-12-09T17:15:51+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -2726,6 +2727,10 @@
 "ashby:headway:61d675b9-b127-4aae-a615-1dea90bc9a40": {
 "t": "2026-11-26",
 "tier": "stretch"
+},
+"ashby:hebbia-ai:22618d56-c3a4-4d6d-bdd2-21a59ec16375": {
+"dup": "ashby:hebbia-ai:22618d56-c3a4-4d6d-bdd2-21a59ec16375",
+"t": "2026-12-09"
 },
 "ashby:helius:ada91c04-22a5-4f89-b49e-b3f834c40180": {
 "t": "2026-11-26",
@@ -14196,6 +14201,7 @@
 "\u2022 Sr. Solutions Engineer at Help Scout (up to $180k) <https://www.builtinchicago.org/job/sr-solutions-engineer/13053896>",
 "\u2022 Senior Product Manager II, Payments at Bestow (up to $195k) <https://jobs.ashbyhq.com/bestow/9504c41b-0369-479d-a79c-18dbb4fa39a2>",
 "\u2022 Senior Sales Engineer VAR&NSP at Ericsson (up to $155k) <https://www.builtinchicago.org/job/senior-sales-engineer-channel/12367934>",
-"\u2022 Senior Product Manager at SeatGeek (up to $188k) <https://seatgeek.com/jobs/8469078?gh_jid=8469078>"
+"\u2022 Senior Product Manager at SeatGeek (up to $188k) <https://seatgeek.com/jobs/8469078?gh_jid=8469078>",
+"\u2022 Solutions Engineer at Hebbia (pay not listed) <https://jobs.ashbyhq.com/hebbia-ai/22618d56-c3a4-4d6d-bdd2-21a59ec16375>"
 ]
 }
