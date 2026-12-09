@@ -1128,6 +1128,7 @@
 "n8n|senior solutions engineer west coast remote": "2026-12-02",
 "nash|enterprise solutions consultant regional launcher latam": "2026-11-26",
 "nash|forward deployed engineer": "2026-11-26",
+"navigate power verde solutions|business utility sales consultant": "2026-12-09",
 "navistar|aem solutions architect": "2026-11-26",
 "navistar|senior ai ml engineer": "2026-11-26",
 "nebius|forward deployed engineer physical ai cloud platform": "2026-11-26",
@@ -1888,6 +1889,7 @@
 "worksoft|sales engineer": "2026-11-26",
 "world wide technology|cisco security technical solutions architect ii": "2026-11-26",
 "world wide technology|technical solutions architect ii google cloud": "2026-12-02",
+"wrapbook|implementation specialist film television": "2026-12-09",
 "wrapbook|senior product manager ii fraud identity": "2026-11-26",
 "wrapbook|senior product manager ii vendor spend": "2026-11-26",
 "wrike|senior business value consultant": "2026-11-26",
@@ -1916,7 +1918,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-09",
-"last_run": "2026-12-09T21:33:39+00:00",
+"last_run": "2026-12-09T21:48:41+00:00",
 "meh_buffer": [
 "\u2022 Technical Support Engineer at BeyondTrust (pay not listed) <https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>"
 ],
@@ -3695,6 +3697,10 @@
 },
 "ashby:wrapbook:bdec6f85-c0ee-4251-8afa-a450d539354f": {
 "t": "2026-11-26",
+"tier": "stepping"
+},
+"ashby:wrapbook:f4f0be7b-49c3-460a-8828-04786a65b8a0": {
+"t": "2026-12-09",
 "tier": "stepping"
 },
 "ashby:writer:36f26077-4b85-4702-bf39-2f5d6c0ada78": {
@@ -14041,6 +14047,10 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"wwr:https://weworkremotely.com/remote-jobs/navigate-power-verde-solutions-business-utility-sales-consultant": {
+"t": "2026-12-09",
+"tier": "ringer"
+},
 "wwr:https://weworkremotely.com/remote-jobs/oddball-integration-engineer": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -14265,6 +14275,8 @@
 "summary_buffer": [
 "\u2022 Founding Sales Engineer at FixturFab (up to $125k) <https://www.builtinchicago.org/job/founding-sales-engineer/13069492>",
 "\u2022 Solutions Engineer at Cloudera (up to $240k) <https://www.builtinchicago.org/job/solutions-engineer/13071662>",
-"\u2022 Sr. AI Engineer at 6sense (up to $248k) <https://boards.greenhouse.io/6sense/jobs/8257108?gh_jid=8257108>"
+"\u2022 Sr. AI Engineer at 6sense (up to $248k) <https://boards.greenhouse.io/6sense/jobs/8257108?gh_jid=8257108>",
+"\u2022 Business Utility Sales Consultant at Navigate Power & Verde Solutions (up to $250k) <https://weworkremotely.com/remote-jobs/navigate-power-verde-solutions-business-utility-sales-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs>",
+"\u2022 Implementation Specialist, Film & Television at Wrapbook (up to $121k) <https://jobs.ashbyhq.com/wrapbook/f4f0be7b-49c3-460a-8828-04786a65b8a0>"
 ]
 }
