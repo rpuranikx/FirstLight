@@ -1,7 +1,7 @@
 {
 "getro_since": {
 "jobs.8vc.com": 1796754528,
-"jobs.accel.com": 1796751956,
+"jobs.accel.com": 1796813966,
 "jobs.craftventures.com": 1796753708,
 "jobs.foundrygroup.com": 1796748015,
 "jobs.generalcatalyst.com": 1796752234,
@@ -805,6 +805,7 @@
 "helius|senior product manager": "2026-11-26",
 "helius|solutions engineer": "2026-11-26",
 "helmsted|founding ai engineer": "2026-11-26",
+"help scout|senior solutions engineer": "2026-12-09",
 "here technologies|automotive sales solutions architect solutions demonstrations": "2026-11-26",
 "here technologies|automotive sales solutions architect strategic accounts": "2026-11-26",
 "hewlett packard enterprise|advanced deployment technical consultant": "2026-11-26",
@@ -1901,7 +1902,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-09T10:56:15+00:00",
+"last_run": "2026-12-09T11:11:25+00:00",
 "meh_buffer": [
 "\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>",
 "\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>",
@@ -7354,6 +7355,10 @@
 "builtin:13052339": {
 "t": "2026-12-09",
 "tier": "stepping"
+},
+"builtin:13053896": {
+"t": "2026-12-09",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14165,5 +14170,7 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Sr. Solutions Engineer at Help Scout (up to $180k) <https://www.builtinchicago.org/job/sr-solutions-engineer/13053896>"
+]
 }
