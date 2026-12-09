@@ -978,6 +978,7 @@
 "lacework|named sales engineer": "2026-11-26",
 "lacework|regional sales engineer": "2026-11-26",
 "laminar|forward deployed engineer": "2026-11-26",
+"languageline solutions|applied ai engineer": "2026-12-09",
 "laravel|solutions engineer": "2026-11-26",
 "laravel|technical support engineer pacific time": "2026-12-04",
 "latent|implementation project manager": "2026-11-26",
@@ -1886,7 +1887,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-09T07:24:11+00:00",
+"last_run": "2026-12-09T07:39:11+00:00",
 "meh_buffer": [
 "\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>",
 "\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>",
@@ -7253,6 +7254,18 @@
 },
 "builtin:13037416": {
 "drop": "asks 14+ years",
+"t": "2026-12-09",
+"tier": null
+},
+"builtin:13039002": {
+"t": "2026-12-09",
+"tier": "stretch"
+},
+"builtin:13039148": {
+"t": "2026-12-09"
+},
+"builtin:13039490": {
+"drop": "asks 8+ years",
 "t": "2026-12-09",
 "tier": null
 },
@@ -14068,6 +14081,7 @@
 },
 "summary_buffer": [
 "\u2022 Forward Deployed Engineer at Rwazi (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/13029978>",
-"\u2022 Customer Solutions Engineer - Quote to Cash at Zuora (up to $176k) <https://www.builtinchicago.org/job/customer-solution-engineer-quote-cash/12517378>"
+"\u2022 Customer Solutions Engineer - Quote to Cash at Zuora (up to $176k) <https://www.builtinchicago.org/job/customer-solution-engineer-quote-cash/12517378>",
+"\u2022 Applied AI Engineer at LanguageLine Solutions (up to $170k) <https://www.builtinchicago.org/job/applied-ai-engineer/13039002>"
 ]
 }
