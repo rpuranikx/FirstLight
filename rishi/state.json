@@ -1891,7 +1891,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-09T09:55:40+00:00",
+"last_run": "2026-12-09T10:10:49+00:00",
 "meh_buffer": [
 "\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>",
 "\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>",
@@ -7293,6 +7293,9 @@
 "drop": "asks 9+ years",
 "t": "2026-12-09",
 "tier": null
+},
+"builtin:13049405": {
+"t": "2026-12-09"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
