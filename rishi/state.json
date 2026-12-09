@@ -988,6 +988,7 @@
 "kinetic|product manager agentic ai": "2026-11-26",
 "kinetic|senior product manager data platform": "2026-11-26",
 "kong|forward deployed engineer gtm": "2026-11-26",
+"kong|senior partner solutions engineer": "2026-12-09",
 "kovo|product manager growth technical or ex product engineer": "2026-12-02",
 "kovo|product manager new vertical ex founder or ex private equity": "2026-12-02",
 "kpler|senior product manager distribution channels": "2026-11-26",
@@ -1911,7 +1912,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-09",
-"last_run": "2026-12-09T19:01:56+00:00",
+"last_run": "2026-12-09T19:17:02+00:00",
 "meh_buffer": [
 "\u2022 Technical Support Engineer at BeyondTrust (pay not listed) <https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>"
 ],
@@ -2857,6 +2858,14 @@
 "ashby:kong:33442c96-802c-450c-8200-16bbdf911142": {
 "t": "2026-11-26",
 "tier": "stretch"
+},
+"ashby:kong:c9e61deb-abb7-4235-a1a8-cfa801a302cb": {
+"dup": "ashby:kong:d2f6c570-0783-4f4a-918b-51600e520804",
+"t": "2026-12-09"
+},
+"ashby:kong:d2f6c570-0783-4f4a-918b-51600e520804": {
+"t": "2026-12-09",
+"tier": "ringer"
 },
 "ashby:laminar-jobs:f6d22990-9c1e-453e-8485-1168c9edabb6": {
 "t": "2026-11-26",
@@ -14236,6 +14245,7 @@
 "\u2022 Solutions Engineer at Hebbia (pay not listed) <https://jobs.ashbyhq.com/hebbia-ai/22618d56-c3a4-4d6d-bdd2-21a59ec16375>",
 "\u2022 Senior Technical Program Manager, GPU Infrastructure & Capacity Management at Cohere (up to $280k) <https://jobs.ashbyhq.com/cohere/1dfe3a84-7870-4f3c-a342-f921847288c8>",
 "\u2022 Solutions Engineer (Middle East) at Hebbia (pay not listed) <https://www.builtinchicago.org/job/solutions-engineer-middle-east/13065304>",
-"\u2022 AI Engineer II at Cohere Health (up to $145k) <https://www.builtinchicago.org/job/ai-engineer-ii/13065309>"
+"\u2022 AI Engineer II at Cohere Health (up to $145k) <https://www.builtinchicago.org/job/ai-engineer-ii/13065309>",
+"\u2022 Senior Partner Solutions Engineer at Kong (up to $220k) <https://jobs.ashbyhq.com/kong/d2f6c570-0783-4f4a-918b-51600e520804>"
 ]
 }
