@@ -1179,6 +1179,7 @@
 "northern trust|product manager money movement": "2026-12-03",
 "northern trust|senior client solutions consultant wealth management": "2026-11-26",
 "northern trust|specialist product manager": "2026-11-26",
+"northern trust|specialist product manager managed data services": "2026-12-09",
 "ntiva|solutions consultant": "2026-11-26",
 "ntop|field solutions engineer": "2026-11-26",
 "ntop|field solutions engineer ai emerging workflows aerospace and defense": "2026-11-26",
@@ -1920,7 +1921,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-09",
-"last_run": "2026-12-09T23:04:33+00:00",
+"last_run": "2026-12-09T23:19:44+00:00",
 "meh_buffer": [
 "\u2022 Technical Support Engineer at BeyondTrust (pay not listed) <https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>"
 ],
@@ -7438,6 +7439,10 @@
 "builtin:13071662": {
 "t": "2026-12-09",
 "tier": "ringer"
+},
+"builtin:13075473": {
+"t": "2026-12-09",
+"tier": "stepping"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14292,6 +14297,7 @@
 "\u2022 Business Utility Sales Consultant at Navigate Power & Verde Solutions (up to $250k) <https://weworkremotely.com/remote-jobs/navigate-power-verde-solutions-business-utility-sales-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs>",
 "\u2022 Implementation Specialist, Film & Television at Wrapbook (up to $121k) <https://jobs.ashbyhq.com/wrapbook/f4f0be7b-49c3-460a-8828-04786a65b8a0>",
 "\u2022 In-Home Sales Consultant at Closets By Design - Greater Cincinnati (pay not listed) <https://weworkremotely.com/remote-jobs/closets-by-design-greater-cincinnati-in-home-sales-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs>",
-"\u2022 Deployment Strategist - Army at Code Metal (up to $250k) <https://jobs.ashbyhq.com/code-metal/abc29e4e-1e16-4337-a2f3-649c1dd99ee2>"
+"\u2022 Deployment Strategist - Army at Code Metal (up to $250k) <https://jobs.ashbyhq.com/code-metal/abc29e4e-1e16-4337-a2f3-649c1dd99ee2>",
+"\u2022 Specialist Product Manager \u2013 Managed Data Services at Northern Trust (up to $234k) <https://www.builtinchicago.org/job/specialist-product-manager-managed-data-services/13075473>"
 ]
 }
