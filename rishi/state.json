@@ -330,6 +330,7 @@
 "chiri|forward deployed operator": "2026-12-08",
 "choco|solutions engineer": "2026-12-03",
 "circleci|senior support engineer": "2026-11-26",
+"cisco|leader pre sales solutions engineer federal": "2026-12-09",
 "cisco|solutions engineer splunk remote": "2026-11-26",
 "civicplus|technical support engineer iii": "2026-11-26",
 "clarium|data integration engineer": "2026-11-26",
@@ -1890,7 +1891,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-09T08:55:04+00:00",
+"last_run": "2026-12-09T09:10:12+00:00",
 "meh_buffer": [
 "\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>",
 "\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>",
@@ -7283,6 +7284,15 @@
 "builtin:13044558": {
 "t": "2026-12-09",
 "tier": "ringer"
+},
+"builtin:13045985": {
+"t": "2026-12-09",
+"tier": "stepping"
+},
+"builtin:13045995": {
+"drop": "asks 9+ years",
+"t": "2026-12-09",
+"tier": null
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14100,6 +14110,7 @@
 "\u2022 Applied AI Engineer at LanguageLine Solutions (up to $170k) <https://www.builtinchicago.org/job/applied-ai-engineer/13039002>",
 "\u2022 Applied AI/ML Engineer at Boundless Networks, Inc. (up to $250k) <https://www.builtinchicago.org/job/applied-ai-ml-engineer/13040020>",
 "\u2022 Digital Product Manager at US Bank (up to $145k) <https://www.builtinchicago.org/job/digital-product-manager/13043615>",
-"\u2022 Solutions Architect - Azure AI & Copilot at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/solutions-architect-azure-ai-copilot/13044558>"
+"\u2022 Solutions Architect - Azure AI & Copilot at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/solutions-architect-azure-ai-copilot/13044558>",
+"\u2022 Leader, Pre-Sales Solutions Engineer-Federal at Cisco (up to $345k) <https://www.builtinchicago.org/job/leader-pre-sales-solutions-engineer-federal/13045985>"
 ]
 }
