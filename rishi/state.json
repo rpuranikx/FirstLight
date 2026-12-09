@@ -27,6 +27,7 @@
 "1mind|solutions consultant": "2026-11-26",
 "4m analytics|senior forward deployed product manager": "2026-11-26",
 "66degrees|senior google workspace deployment engineer": "2026-11-26",
+"6sense|senior ai engineer": "2026-12-09",
 "6sense|senior data scientist forward deployed": "2026-11-26",
 "a team|senior independent ai engineer architect": "2026-11-26",
 "abacus ai|support engineer software": "2026-11-26",
@@ -1915,7 +1916,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-09",
-"last_run": "2026-12-09T21:18:17+00:00",
+"last_run": "2026-12-09T21:33:39+00:00",
 "meh_buffer": [
 "\u2022 Technical Support Engineer at BeyondTrust (pay not listed) <https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>"
 ],
@@ -11903,6 +11904,10 @@
 "dup": "ashby:skydio:4b4218a0-0025-4859-98a2-b6f2a23fc47e",
 "t": "2026-11-26"
 },
+"greenhouse:6sense:8257108": {
+"t": "2026-12-09",
+"tier": "stretch"
+},
 "greenhouse:6sense:8304082": {
 "t": "2026-11-26",
 "tier": "stretch"
@@ -14259,6 +14264,7 @@
 },
 "summary_buffer": [
 "\u2022 Founding Sales Engineer at FixturFab (up to $125k) <https://www.builtinchicago.org/job/founding-sales-engineer/13069492>",
-"\u2022 Solutions Engineer at Cloudera (up to $240k) <https://www.builtinchicago.org/job/solutions-engineer/13071662>"
+"\u2022 Solutions Engineer at Cloudera (up to $240k) <https://www.builtinchicago.org/job/solutions-engineer/13071662>",
+"\u2022 Sr. AI Engineer at 6sense (up to $248k) <https://boards.greenhouse.io/6sense/jobs/8257108?gh_jid=8257108>"
 ]
 }
