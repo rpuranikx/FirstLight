@@ -398,6 +398,7 @@
 "cognition|forward deployed engineer mena": "2026-11-26",
 "cognyte|sales engineer": "2026-11-26",
 "cohere|forward deployed engineer agentic platform": "2026-11-26",
+"cohere|senior technical program manager gpu infrastructure capacity management": "2026-12-09",
 "cohesity|ai solutions architect west coast": "2026-12-08",
 "cohesity|channel sales engineer federal": "2026-11-26",
 "cohesity|federal senior sales engineer hawaii": "2026-11-26",
@@ -1907,7 +1908,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-09",
-"last_run": "2026-12-09T17:30:54+00:00",
+"last_run": "2026-12-09T17:46:14+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -2497,6 +2498,10 @@
 "ashby:cognition:0ad5c578-71c4-47aa-b0b3-6c79a6343c96": {
 "t": "2026-11-26",
 "tier": "stretch"
+},
+"ashby:cohere:1dfe3a84-7870-4f3c-a342-f921847288c8": {
+"t": "2026-12-09",
+"tier": "stepping"
 },
 "ashby:cohere:b0bcef37-1d20-414f-aade-c54942d63df9": {
 "t": "2026-11-26",
@@ -3378,6 +3383,9 @@
 "ashby:snowflake:e9d99bbb-52cf-46f2-94c4-7d59f0babe9f": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"ashby:snowflake:fe77a5fd-b18a-4da5-b725-94555fd9d44f": {
+"t": "2026-12-09"
 },
 "ashby:socket:0a24dd34-159f-4c30-b662-5abf20f2d8a1": {
 "t": "2026-11-26",
@@ -14202,6 +14210,7 @@
 "\u2022 Senior Product Manager II, Payments at Bestow (up to $195k) <https://jobs.ashbyhq.com/bestow/9504c41b-0369-479d-a79c-18dbb4fa39a2>",
 "\u2022 Senior Sales Engineer VAR&NSP at Ericsson (up to $155k) <https://www.builtinchicago.org/job/senior-sales-engineer-channel/12367934>",
 "\u2022 Senior Product Manager at SeatGeek (up to $188k) <https://seatgeek.com/jobs/8469078?gh_jid=8469078>",
-"\u2022 Solutions Engineer at Hebbia (pay not listed) <https://jobs.ashbyhq.com/hebbia-ai/22618d56-c3a4-4d6d-bdd2-21a59ec16375>"
+"\u2022 Solutions Engineer at Hebbia (pay not listed) <https://jobs.ashbyhq.com/hebbia-ai/22618d56-c3a4-4d6d-bdd2-21a59ec16375>",
+"\u2022 Senior Technical Program Manager, GPU Infrastructure & Capacity Management at Cohere (up to $280k) <https://jobs.ashbyhq.com/cohere/1dfe3a84-7870-4f3c-a342-f921847288c8>"
 ]
 }
