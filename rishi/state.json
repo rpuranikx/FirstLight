@@ -1235,6 +1235,7 @@
 "pfizer|senior manager cfc crm product manager": "2026-12-07",
 "phantom|ai engineer": "2026-11-26",
 "phantom|senior product manager prediction markets": "2026-11-26",
+"phdata|forward deployed strategist": "2026-12-09",
 "phil|senior product manager launch and client success": "2026-11-26",
 "pico pico net|network implementation engineer": "2026-11-26",
 "pine services group|sage intacct sales engineer": "2026-12-03",
@@ -1872,7 +1873,7 @@
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-09T00:04:54+00:00",
+"last_run": "2026-12-09T00:20:00+00:00",
 "meh_buffer": [
 "\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>",
 "\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>"
@@ -7130,6 +7131,10 @@
 "tier": "stepping"
 },
 "builtin:13004818": {
+"t": "2026-12-09",
+"tier": "stretch"
+},
+"builtin:13005487": {
 "t": "2026-12-09",
 "tier": "stretch"
 },
@@ -13928,5 +13933,7 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Forward Deployed Strategist at phData (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-strategist/13005487>"
+]
 }
