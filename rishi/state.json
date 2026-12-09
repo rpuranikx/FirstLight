@@ -804,6 +804,7 @@
 "hex|sales engineer enterprise": "2026-11-26",
 "higharc|senior product manager studio": "2026-11-26",
 "higharc|senior product manager studio data platform": "2026-11-26",
+"highmark health|product manager government insurance special needs plans": "2026-12-09",
 "highstreet it solutions|oracle cloud hcm solutions architect 1658": "2026-11-26",
 "hightouch|software engineer applied ai research": "2026-11-26",
 "hightouch|solutions engineer delivery": "2026-12-01",
@@ -1292,7 +1293,9 @@
 "protagona|presales solutions architect": "2026-11-26",
 "protege|forward deployed engineer healthcare": "2026-11-26",
 "providence management and development company incorporated|solutions architect": "2026-11-26",
+"pwc|ai engineer data scientist ai senior associate": "2026-12-09",
 "pwc|ctio ai engineer senior associate": "2026-11-26",
+"pwc|cybersecurity privacy and forensics agentic ai engineer": "2026-12-09",
 "pwc|finance transformation onestream solutions architect senior manager": "2026-11-26",
 "pwc|forward deployed data engineering senior associate": "2026-11-26",
 "pwc|forward deployed software engineering experienced associate": "2026-12-08",
@@ -1300,6 +1303,7 @@
 "pwc|fraud analytics ai engineer senior associate": "2026-12-01",
 "pwc|guidewire ai engineer consultant senior associate": "2026-11-26",
 "pwc|managed services generative ai solutions architect senior associate": "2026-11-26",
+"pwc|senior associate azure ai engineer": "2026-12-09",
 "pwc|servicenow solution consultant ai engineer senior associate": "2026-12-03",
 "quadric|field application customer engineer npu hardware": "2026-11-26",
 "quadric|forward deployed engineer": "2026-12-01",
@@ -1875,14 +1879,16 @@
 "zip|enterprise solution engineer pre sales": "2026-11-26",
 "zip|solution engineer pre sales": "2026-11-26",
 "zscaler|commercial sales engineer east": "2026-11-27",
+"zscaler|commercial sales engineer smb": "2026-12-09",
 "zscaler|commercial sales engineer south": "2026-12-02",
 "zumper|product manager data": "2026-11-26"
 },
 "last_daily": "2026-12-08",
-"last_run": "2026-12-09T04:07:06+00:00",
+"last_run": "2026-12-09T04:22:14+00:00",
 "meh_buffer": [
 "\u2022 Product Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb>",
-"\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>"
+"\u2022 Technical Support Engineer - NAMER at Ashby (up to $140k) <https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91>",
+"\u2022 Product Manager, Government Insurance | Special Needs Plans at Highmark Health (up to $141k) <https://www.builtinchicago.org/job/product-manager-government-insurance-special-needs-plans/13024970>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -4752,6 +4758,10 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"builtin:12178676": {
+"t": "2026-12-09",
+"tier": "stretch"
+},
 "builtin:12185754": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -7191,6 +7201,22 @@
 "drop": "asks 10+ years",
 "t": "2026-12-09",
 "tier": null
+},
+"builtin:13024282": {
+"t": "2026-12-09",
+"tier": "stretch"
+},
+"builtin:13024290": {
+"t": "2026-12-09",
+"tier": "stretch"
+},
+"builtin:13024297": {
+"t": "2026-12-09",
+"tier": "ringer"
+},
+"builtin:13024970": {
+"t": "2026-12-09",
+"tier": "meh"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -13990,13 +14016,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Forward Deployed Strategist at phData (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-strategist/13005487>",
-"\u2022 Solutions Architect, AI/ML at Snowflake (up to $204k) <https://jobs.ashbyhq.com/snowflake/b03d6227-9b7e-4159-8aa3-bac14c8eaf73>",
-"\u2022 Forward Deployed Engineer at Authenticx (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/13009854>",
-"\u2022 AI Solutions Engineer at YA Group (pay not listed) <https://www.builtinchicago.org/job/ai-solutions-engineer/13013073>",
-"\u2022 Solutions Engineer at Omatic (pay not listed) <https://www.builtinchicago.org/job/senior-sales-enablement-engineer/12488593>",
-"\u2022 Solutions Consultant, Payments at Billtrust (up to $188k) <https://www.builtinchicago.org/job/manager-solutions-consulting-payments/11704826>",
-"\u2022 Solutions Consultant at Malbek (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/13018639>"
-]
+"summary_buffer": []
 }
