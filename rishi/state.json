@@ -1450,6 +1450,7 @@
 "scaleops|technical account manager": "2026-11-26",
 "schneider geospatial|solutions consultant": "2026-11-26",
 "scotch|product manager": "2026-11-26",
+"seatgeek|senior product manager": "2026-12-09",
 "second front systems|customer support engineer": "2026-11-26",
 "second front systems|solutions engineer": "2026-11-26",
 "secure code warrior|sales engineer us east": "2026-11-27",
@@ -1905,7 +1906,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-09",
-"last_run": "2026-12-09T15:44:27+00:00",
+"last_run": "2026-12-09T15:59:41+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -12802,6 +12803,10 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"greenhouse:seatgeek:8469078": {
+"t": "2026-12-09",
+"tier": "stepping"
+},
 "greenhouse:sigmacomputing:8109440003": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -14190,6 +14195,7 @@
 "summary_buffer": [
 "\u2022 Sr. Solutions Engineer at Help Scout (up to $180k) <https://www.builtinchicago.org/job/sr-solutions-engineer/13053896>",
 "\u2022 Senior Product Manager II, Payments at Bestow (up to $195k) <https://jobs.ashbyhq.com/bestow/9504c41b-0369-479d-a79c-18dbb4fa39a2>",
-"\u2022 Senior Sales Engineer VAR&NSP at Ericsson (up to $155k) <https://www.builtinchicago.org/job/senior-sales-engineer-channel/12367934>"
+"\u2022 Senior Sales Engineer VAR&NSP at Ericsson (up to $155k) <https://www.builtinchicago.org/job/senior-sales-engineer-channel/12367934>",
+"\u2022 Senior Product Manager at SeatGeek (up to $188k) <https://seatgeek.com/jobs/8469078?gh_jid=8469078>"
 ]
 }
