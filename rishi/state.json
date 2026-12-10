@@ -611,7 +611,9 @@
 "engflow|implementation enginner": "2026-11-26",
 "engflow|sales engineer": "2026-11-26",
 "engine|senior product manager applied ai": "2026-11-26",
+"engine|senior product manager engine x": "2026-12-10",
 "engine|senior product manager omni": "2026-12-10",
+"engine|senior product manager travel programs": "2026-12-10",
 "enova|platform product manager hybrid": "2026-11-26",
 "enverus|qa technical consultant 1 26413": "2026-11-26",
 "enverus|technical consultant aud 26412": "2026-11-26",
@@ -1113,6 +1115,7 @@
 "mirantis|technical product manager observability remote in the us": "2026-11-26",
 "mission uk eu|applied ai engineer": "2026-11-26",
 "mistral ai|compute solution architect": "2026-11-26",
+"miter|pre sales solutions engineer": "2026-12-10",
 "mitratech|compliance solutions consultant": "2026-11-26",
 "modmed|pre sales solutions consultant clinical": "2026-11-27",
 "modmed|pre sales solutions consultant financial": "2026-12-02",
@@ -1949,7 +1952,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-10T20:01:59+00:00",
+"last_run": "2026-12-10T20:17:08+00:00",
 "meh_buffer": [
 "\u2022 Application Support Engineer - AI-First Development at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/application-support-engineer-ai-first-development/13044553>"
 ],
@@ -7618,6 +7621,23 @@
 "tier": null
 },
 "builtin:13142683": {
+"t": "2026-12-10",
+"tier": "ringer"
+},
+"builtin:13146344": {
+"t": "2026-12-10",
+"tier": "stepping"
+},
+"builtin:13146345": {
+"t": "2026-12-10",
+"tier": "stepping"
+},
+"builtin:13147346": {
+"drop": "contract/temp/part-time",
+"t": "2026-12-10",
+"tier": null
+},
+"builtin:13147391": {
 "t": "2026-12-10",
 "tier": "ringer"
 },
@@ -14511,6 +14531,9 @@
 }
 },
 "summary_buffer": [
-"\u2022 Senior Pre-Sales Solutions Consultant, Anthropic Professional Services at NewRocket (pay not listed) <https://www.builtinchicago.org/job/senior-pre-sales-solutions-consultant-anthropic-professional-services/13142683>"
+"\u2022 Senior Pre-Sales Solutions Consultant, Anthropic Professional Services at NewRocket (pay not listed) <https://www.builtinchicago.org/job/senior-pre-sales-solutions-consultant-anthropic-professional-services/13142683>",
+"\u2022 Pre-Sales Solutions Engineer at Miter (up to $160k) <https://www.builtinchicago.org/job/pre-sales-solutions-engineer/13147391>",
+"\u2022 Senior Product Manager, Travel Programs at Engine (up to $213k) <https://www.builtinchicago.org/job/senior-product-manager-travel-programs/13146345>",
+"\u2022 Senior Product Manager, Engine X at Engine (up to $213k) <https://www.builtinchicago.org/job/senior-product-manager-engine-x/13146344>"
 ]
 }
