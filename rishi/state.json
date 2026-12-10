@@ -606,6 +606,7 @@
 "engflow|implementation enginner": "2026-11-26",
 "engflow|sales engineer": "2026-11-26",
 "engine|senior product manager applied ai": "2026-11-26",
+"engine|senior product manager omni": "2026-12-10",
 "enova|platform product manager hybrid": "2026-11-26",
 "enverus|qa technical consultant 1 26413": "2026-11-26",
 "enverus|technical consultant aud 26412": "2026-11-26",
@@ -1930,7 +1931,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-09",
-"last_run": "2026-12-10T05:53:25+00:00",
+"last_run": "2026-12-10T06:08:37+00:00",
 "meh_buffer": [
 "\u2022 Technical Support Engineer at BeyondTrust (pay not listed) <https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>"
 ],
@@ -7502,6 +7503,10 @@
 "drop": "asks 6+ years",
 "t": "2026-12-10",
 "tier": null
+},
+"builtin:13088432": {
+"t": "2026-12-10",
+"tier": "stepping"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14360,6 +14365,7 @@
 "\u2022 Product Manager - Clinical Member Data at Highmark Health (up to $141k) <https://www.builtinchicago.org/job/product-manager-clinical-member-data/13085552>",
 "\u2022 Forward Deployed Engineer, Agentic AI (Must be located in EST) at PolyAI (up to $180k) <https://www.builtinchicago.org/job/forward-deployed-engineer-agentic-ai-must-be-located-est/13086250>",
 "\u2022 Forward Deployed Engineer, Agentic AI (Must be located in PST/CST/MST) at PolyAI (up to $180k) <https://www.builtinchicago.org/job/forward-deployed-engineer-agentic-ai-must-be-located-pst-cst-mst/13086233>",
-"\u2022 Product Manager, Platform Solutions at Advyzon (up to $130k) <https://www.builtinchicago.org/job/product-manager-platform-solutions/13086611>"
+"\u2022 Product Manager, Platform Solutions at Advyzon (up to $130k) <https://www.builtinchicago.org/job/product-manager-platform-solutions/13086611>",
+"\u2022 Senior Product Manager, Omni at Engine (up to $213k) <https://www.builtinchicago.org/job/senior-product-manager-omni/13088432>"
 ]
 }
