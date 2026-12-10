@@ -1531,6 +1531,7 @@
 "signal advisors|product manager": "2026-11-26",
 "signifyd|senior product manager authorization optimization": "2026-11-26",
 "signifyd|senior technical program manager": "2026-12-03",
+"signode|product manager automation solutions": "2026-12-10",
 "signoz|product manager open source growth": "2026-11-28",
 "signoz|senior product manager ic": "2026-11-26",
 "silkline|software engineer deployment strategist": "2026-11-26",
@@ -1941,7 +1942,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-10T16:29:40+00:00",
+"last_run": "2026-12-10T16:44:57+00:00",
 "meh_buffer": [
 "\u2022 Application Support Engineer - AI-First Development at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/application-support-engineer-ai-first-development/13044553>"
 ],
@@ -7584,6 +7585,10 @@
 },
 "builtin:13122342": {
 "t": "2026-12-10"
+},
+"builtin:13123956": {
+"t": "2026-12-10",
+"tier": "stepping"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14462,6 +14467,7 @@
 "\u2022 Sales Engineer - Saudi Arabia at Snowflake (pay not listed) <https://jobs.ashbyhq.com/snowflake/9f0e1373-7391-4a1e-b90c-80339683d265>",
 "\u2022 Digital Product Manager at Vantage Group Holdings Ltd. (up to $160k) <https://www.builtinchicago.org/job/digital-project-manager/13061268>",
 "\u2022 AI Engineer, Merchant Copilots at Bask Health (pay not listed) <https://www.builtinchicago.org/job/ai-engineer-merchant-copilots/13052303>",
-"\u2022 Senior AI/ML Engineer at Cable ONE (pay not listed) <https://www.builtinchicago.org/job/senior-ai-ml-engineer/13064393>"
+"\u2022 Senior AI/ML Engineer at Cable ONE (pay not listed) <https://www.builtinchicago.org/job/senior-ai-ml-engineer/13064393>",
+"\u2022 Product Manager, Automation Solutions at Signode (up to $140k) <https://www.builtinchicago.org/job/product-manager-automation-solutions/13123956>"
 ]
 }
