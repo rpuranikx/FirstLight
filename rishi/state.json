@@ -265,6 +265,7 @@
 "boomi|senior presales solutions engineer": "2026-11-26",
 "boomi|senior presales solutions engineer sled": "2026-11-26",
 "boomi|services solutions architect": "2026-11-26",
+"boredm|implementation engineer remote": "2026-12-10",
 "boston scientific|field sales engineer nmd remote": "2026-12-04",
 "boundless networks|applied ai ml engineer": "2026-12-09",
 "bounteous|technical ai product manager": "2026-11-26",
@@ -1428,6 +1429,7 @@
 "root|solutions engineer pre sales us": "2026-11-26",
 "rsm us llp|product manager": "2026-11-26",
 "rubrik|advisory solutions architect msp new product intro": "2026-11-26",
+"rubrik|senior sales engineer italy": "2026-12-10",
 "rudderstack|solutions engineer post sales us remote west coast": "2026-12-02",
 "rula|senior forward deployed engineer applied ai": "2026-12-09",
 "runlayer|deployment strategist": "2026-11-26",
@@ -1932,7 +1934,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-09",
-"last_run": "2026-12-10T09:25:25+00:00",
+"last_run": "2026-12-10T09:40:32+00:00",
 "meh_buffer": [
 "\u2022 Technical Support Engineer at BeyondTrust (pay not listed) <https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>"
 ],
@@ -7518,6 +7520,10 @@
 "t": "2026-12-10",
 "tier": "stepping"
 },
+"builtin:13092623": {
+"t": "2026-12-10",
+"tier": "stepping"
+},
 "builtin:3415359": {
 "t": "2026-11-27",
 "tier": "ringer"
@@ -12888,6 +12894,10 @@
 "t": "2026-11-26",
 "tier": "meh"
 },
+"greenhouse:rubrik:8420410": {
+"t": "2026-12-10",
+"tier": "ringer"
+},
 "greenhouse:samsara:7848428": {
 "t": "2026-11-29",
 "tier": "stepping"
@@ -14368,15 +14378,5 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": [
-"\u2022 Solutions Engineer at Northwestern Medicine (pay not listed) <https://www.builtinchicago.org/job/solutions-engineer/13081256>",
-"\u2022 Technical Sales Engineer (West Coast) at Amphenol CMT (up to $120k) <https://www.builtinchicago.org/job/technical-sales-engineer-west-coast/13081605>",
-"\u2022 Sr. Services Solutions Consultant, Advanced Services at Everpure (up to $242k) <https://remoteOK.com/remote-jobs/remote-sr-services-solutions-consultant-advanced-services-everpure-1138795>",
-"\u2022 Product Manager - Clinical Member Data at Highmark Health (up to $141k) <https://www.builtinchicago.org/job/product-manager-clinical-member-data/13085552>",
-"\u2022 Forward Deployed Engineer, Agentic AI (Must be located in EST) at PolyAI (up to $180k) <https://www.builtinchicago.org/job/forward-deployed-engineer-agentic-ai-must-be-located-est/13086250>",
-"\u2022 Forward Deployed Engineer, Agentic AI (Must be located in PST/CST/MST) at PolyAI (up to $180k) <https://www.builtinchicago.org/job/forward-deployed-engineer-agentic-ai-must-be-located-pst-cst-mst/13086233>",
-"\u2022 Product Manager, Platform Solutions at Advyzon (up to $130k) <https://www.builtinchicago.org/job/product-manager-platform-solutions/13086611>",
-"\u2022 Senior Product Manager, Omni at Engine (up to $213k) <https://www.builtinchicago.org/job/senior-product-manager-omni/13088432>",
-"\u2022 Commercial Construction Sales Engineer at Sky Climber LLC (pay not listed) <https://www.builtinchicago.org/job/commercial-construction-sales-engineer/13091992>"
-]
+"summary_buffer": []
 }
