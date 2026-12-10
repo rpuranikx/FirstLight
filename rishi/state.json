@@ -341,6 +341,7 @@
 "certik|solutions consultant digital assets": "2026-11-26",
 "chainalysis|solutions architect": "2026-11-26",
 "chamber cardio|senior product manager platform integrations": "2026-11-26",
+"champro|product manager customization decoration": "2026-12-10",
 "check technologies|partner engineer": "2026-11-26",
 "check technologies|senior product manager": "2026-11-26",
 "checkly|full timethe best developers don t wait for a customer to tell them something s broken they catch it first in the pull request in staging or in the checkout flow at 3am before a single user notices that instinct is checkly s whole reason to exist we give developers and their agents the tools to own reliability the way they own their code monitoring defined as code powered by opentelemetry and playwright versioned and reviewed like everything else they ship from pull request to post mortem in one place open roles senior product engineer incident response remote utc 3 to utc 3 support engineer devtools ai reliability remote us eastern time zoneall roles compensation and applications https jobs ashbyhq com checkly utm source hn": "2026-12-01",
@@ -552,7 +553,9 @@
 "datadog|senior partner solutions architect pan emea gsi": "2026-11-26",
 "datadog|senior product solutions architect apm": "2026-12-04",
 "datadome|senior solutions engineer us": "2026-11-30",
+"dataiku|sales engineer east": "2026-12-10",
 "dataiku|sales engineer ii east": "2026-12-10",
+"dataiku|senior sales engineer i west": "2026-12-10",
 "datarails|solutions consultant": "2026-11-26",
 "datavations|solutions architect": "2026-11-26",
 "dataxstream|solutions engineer na": "2026-11-27",
@@ -1961,7 +1964,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-10T22:48:44+00:00",
+"last_run": "2026-12-10T23:03:53+00:00",
 "meh_buffer": [
 "\u2022 Application Support Engineer - AI-First Development at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/application-support-engineer-ai-first-development/13044553>"
 ],
@@ -7696,6 +7699,10 @@
 "t": "2026-12-10",
 "tier": "stepping"
 },
+"builtin:13162290": {
+"t": "2026-12-10",
+"tier": "stepping"
+},
 "builtin:3415359": {
 "t": "2026-11-27",
 "tier": "ringer"
@@ -12555,7 +12562,15 @@
 "t": "2026-12-04",
 "tier": "ringer"
 },
+"greenhouse:dataiku:6275319004": {
+"t": "2026-12-10",
+"tier": "ringer"
+},
 "greenhouse:dataiku:6275321004": {
+"t": "2026-12-10",
+"tier": "ringer"
+},
+"greenhouse:dataiku:6275323004": {
 "t": "2026-12-10",
 "tier": "ringer"
 },
@@ -14602,6 +14617,9 @@
 "summary_buffer": [
 "\u2022 Forward Deployed Engineer at Athelas (up to $190k) <https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0>",
 "\u2022 Sales Engineer II (East) at Dataiku (up to $176k) <https://job-boards.greenhouse.io/dataiku/jobs/6275321004>",
-"\u2022 Technical Program Manager, Data at Omada Health (up to $195k) <https://job-boards.greenhouse.io/omadahealth/jobs/8464628>"
+"\u2022 Technical Program Manager, Data at Omada Health (up to $195k) <https://job-boards.greenhouse.io/omadahealth/jobs/8464628>",
+"\u2022 Sales Engineer (East) at Dataiku (up to $160k) <https://job-boards.greenhouse.io/dataiku/jobs/6275323004>",
+"\u2022 Sr Sales Engineer I (West) at Dataiku (up to $200k) <https://job-boards.greenhouse.io/dataiku/jobs/6275319004>",
+"\u2022 Product Manager \u2013 Customization & Decoration at CHAMPRO (up to $120k) <https://www.builtinchicago.org/job/product-manager-customization-decoration/13162290>"
 ]
 }
