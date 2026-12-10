@@ -566,6 +566,7 @@
 "delinea|senior product manager": "2026-11-26",
 "delinea|senior product manager non human identity security": "2026-11-26",
 "delinea|senior sales engineer": "2026-11-26",
+"demandbase|solutions architect": "2026-12-10",
 "descope|solution engineer commercial sales": "2026-11-26",
 "desotec|sales engineer mobile solutions mid atlantic region": "2026-11-26",
 "desotec|sales engineer mobile solutions socal": "2026-11-26",
@@ -1275,6 +1276,7 @@
 "orca security|sales engineer ai appsec cloud security": "2026-11-26",
 "orderful|product support engineer": "2026-11-26",
 "orderful|solution architect": "2026-11-26",
+"oscilar|product solutions engineer": "2026-12-10",
 "otter ai|senior solution architect": "2026-11-26",
 "outcome labs|customer solutions engineer": "2026-11-26",
 "outreach|senior forward deployed engineer managed services": "2026-11-26",
@@ -1656,6 +1658,7 @@
 "sprout social|senior applied ai ml scientist": "2026-12-01",
 "spruce infotech|fusion technical consultant": "2026-11-26",
 "spruce systems|senior forward deployed engineer": "2026-11-26",
+"spruce systems|senior solutions engineer": "2026-12-10",
 "sprypoint|solutions architect ii": "2026-11-26",
 "sps commerce|product manager": "2026-11-30",
 "stacks|ai deployment strategist": "2026-11-26",
@@ -1964,7 +1967,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-10T23:03:53+00:00",
+"last_run": "2026-12-10T23:19:01+00:00",
 "meh_buffer": [
 "\u2022 Application Support Engineer - AI-First Development at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/application-support-engineer-ai-first-development/13044553>"
 ],
@@ -3499,6 +3502,10 @@
 },
 "ashby:socure:7a5e6026-eb48-4b5b-937e-3319259cd023": {
 "t": "2026-11-26",
+"tier": "ringer"
+},
+"ashby:spruceid:8d4119fe-8b6e-43ed-95b4-ff1d60b06a7a": {
+"t": "2026-12-10",
 "tier": "ringer"
 },
 "ashby:spruceid:ce6b050f-d846-4694-81c4-203c935c96ad": {
@@ -7700,6 +7707,10 @@
 "tier": "stepping"
 },
 "builtin:13162290": {
+"t": "2026-12-10",
+"tier": "stepping"
+},
+"builtin:13163137": {
 "t": "2026-12-10",
 "tier": "stepping"
 },
@@ -13897,6 +13908,10 @@
 "t": "2026-12-10",
 "tier": "ringer"
 },
+"remoteok:1138825": {
+"t": "2026-12-10",
+"tier": "ringer"
+},
 "rippling:bamboo-health-careers:ad3fcc9d-803b-472f-9dc2-d70ab0e3d746": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -14620,6 +14635,9 @@
 "\u2022 Technical Program Manager, Data at Omada Health (up to $195k) <https://job-boards.greenhouse.io/omadahealth/jobs/8464628>",
 "\u2022 Sales Engineer (East) at Dataiku (up to $160k) <https://job-boards.greenhouse.io/dataiku/jobs/6275323004>",
 "\u2022 Sr Sales Engineer I (West) at Dataiku (up to $200k) <https://job-boards.greenhouse.io/dataiku/jobs/6275319004>",
-"\u2022 Product Manager \u2013 Customization & Decoration at CHAMPRO (up to $120k) <https://www.builtinchicago.org/job/product-manager-customization-decoration/13162290>"
+"\u2022 Product Manager \u2013 Customization & Decoration at CHAMPRO (up to $120k) <https://www.builtinchicago.org/job/product-manager-customization-decoration/13162290>",
+"\u2022 Product Solutions Engineer at Oscilar (up to $574k) <https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825>",
+"\u2022 Senior Solutions Engineer at Spruce Systems (pay not listed) <https://jobs.ashbyhq.com/spruceid/8d4119fe-8b6e-43ed-95b4-ff1d60b06a7a>",
+"\u2022 Solutions Architect at Demandbase (pay not listed) <https://www.builtinchicago.org/job/solutions-architect/13163137>"
 ]
 }
