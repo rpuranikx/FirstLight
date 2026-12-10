@@ -112,6 +112,7 @@
 "alpaca|product manager digital assets crypto": "2026-11-26",
 "alpaca|product manager market data": "2026-11-26",
 "alpaca|senior sales engineer": "2026-11-26",
+"alternative funding group afg|applied ai engineer": "2026-12-10",
 "alteryx|consulting sales engineer": "2026-11-26",
 "alteryx|forward deployed engineer": "2026-11-26",
 "alteryx|senior partner sales engineer": "2026-11-26",
@@ -1935,7 +1936,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-10T14:28:30+00:00",
+"last_run": "2026-12-10T14:43:38+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -13400,6 +13401,10 @@
 "t": "2026-12-07",
 "tier": "ringer"
 },
+"hn:50838670": {
+"t": "2026-12-10",
+"tier": "stretch"
+},
 "lever:CollectlyInc:3970db26-a1e3-4312-84cc-9b93f84b880b": {
 "t": "2026-11-26",
 "tier": "ringer"
@@ -14399,6 +14404,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Senior Product Manager, Billing Engine & Platforms Monetization at GitLab (up to $235k) <https://job-boards.greenhouse.io/gitlab/jobs/8845483002>"
+"\u2022 Senior Product Manager, Billing Engine & Platforms Monetization at GitLab (up to $235k) <https://job-boards.greenhouse.io/gitlab/jobs/8845483002>",
+"\u2022 Applied AI Engineer at Alternative Funding Group (AFG) (up to $160k) <https://news.ycombinator.com/item?id=50838670>"
 ]
 }
