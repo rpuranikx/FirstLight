@@ -1562,6 +1562,7 @@
 "smx|portfolio solutions architect strategy and technology epod 5715": "2026-11-26",
 "snaplogic|forward deployed engineer": "2026-11-26",
 "snap|product manager signals measurement": "2026-12-02",
+"snowflake|sales engineer saudi arabia": "2026-12-10",
 "snowflake|senior solution engineer": "2026-11-26",
 "snowflake|senior solution engineer acquisition": "2026-11-26",
 "snowflake|senior solution engineer expansion": "2026-11-26",
@@ -1826,6 +1827,7 @@
 "vannevar|forward deployed engineer secret clearance required": "2026-11-26",
 "vannevar|product manager digital forensics clearance required": "2026-11-26",
 "vannevar|product manager digital investigations clearance required": "2026-11-26",
+"vantage group holdings|digital product manager": "2026-12-10",
 "vanta|senior ai engineer": "2026-11-26",
 "vanta|senior product manager commitments": "2026-11-26",
 "vanta|senior product manager grc platform": "2026-11-26",
@@ -1936,7 +1938,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-10T15:29:05+00:00",
+"last_run": "2026-12-10T15:44:14+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -3399,6 +3401,10 @@
 },
 "ashby:snowflake:737e26ff-7ac1-493e-8385-868093ec4b78": {
 "t": "2026-11-26",
+"tier": "ringer"
+},
+"ashby:snowflake:9f0e1373-7391-4a1e-b90c-80339683d265": {
+"t": "2026-12-10",
 "tier": "ringer"
 },
 "ashby:snowflake:a2c9754a-80d0-45fe-82a5-3f272c44c24e": {
@@ -7430,6 +7436,10 @@
 "builtin:13056087": {
 "t": "2026-12-09",
 "tier": "meh"
+},
+"builtin:13061268": {
+"t": "2026-12-10",
+"tier": "stepping"
 },
 "builtin:13065304": {
 "t": "2026-12-09",
@@ -14405,6 +14415,8 @@
 },
 "summary_buffer": [
 "\u2022 Senior Product Manager, Billing Engine & Platforms Monetization at GitLab (up to $235k) <https://job-boards.greenhouse.io/gitlab/jobs/8845483002>",
-"\u2022 Applied AI Engineer at Alternative Funding Group (AFG) (up to $160k) <https://news.ycombinator.com/item?id=50838670>"
+"\u2022 Applied AI Engineer at Alternative Funding Group (AFG) (up to $160k) <https://news.ycombinator.com/item?id=50838670>",
+"\u2022 Sales Engineer - Saudi Arabia at Snowflake (pay not listed) <https://jobs.ashbyhq.com/snowflake/9f0e1373-7391-4a1e-b90c-80339683d265>",
+"\u2022 Digital Product Manager at Vantage Group Holdings Ltd. (up to $160k) <https://www.builtinchicago.org/job/digital-project-manager/13061268>"
 ]
 }
