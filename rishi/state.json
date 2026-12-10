@@ -1934,11 +1934,9 @@
 "zumper|product manager data": "2026-11-26",
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
-"last_daily": "2026-12-09",
-"last_run": "2026-12-10T13:58:12+00:00",
-"meh_buffer": [
-"\u2022 Technical Support Engineer at BeyondTrust (pay not listed) <https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>"
-],
+"last_daily": "2026-12-10",
+"last_run": "2026-12-10T14:13:19+00:00",
+"meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
 "t": "2026-11-26",
@@ -4027,6 +4025,9 @@
 "drop": "listing expired 2026-10-30",
 "t": "2026-12-07",
 "tier": null
+},
+"builtin:11444536": {
+"t": "2026-12-10"
 },
 "builtin:11450030": {
 "t": "2026-11-26",
