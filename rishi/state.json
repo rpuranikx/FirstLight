@@ -1911,6 +1911,7 @@
 "wex|senior ai product manager context engineering": "2026-12-02",
 "wgsn|senior solutions consultant enterprise data solutions": "2026-11-26",
 "wispr flow|ai engineer internal systems": "2026-11-26",
+"witnessai|senior sales engineer": "2026-12-10",
 "wiz|senior partner solutions architect gsi": "2026-11-26",
 "wiz|solutions support engineer us east": "2026-11-26",
 "wiz|technical account manager central": "2026-11-26",
@@ -1954,7 +1955,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-10T21:32:53+00:00",
+"last_run": "2026-12-10T21:48:04+00:00",
 "meh_buffer": [
 "\u2022 Application Support Engineer - AI-First Development at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/application-support-engineer-ai-first-development/13044553>"
 ],
@@ -7377,6 +7378,9 @@
 "t": "2026-12-09",
 "tier": null
 },
+"builtin:13038199": {
+"t": "2026-12-10"
+},
 "builtin:13039002": {
 "t": "2026-12-09",
 "tier": "stretch"
@@ -7392,6 +7396,10 @@
 "builtin:13040020": {
 "t": "2026-12-09",
 "tier": "stretch"
+},
+"builtin:13042802": {
+"t": "2026-12-10",
+"tier": "ringer"
 },
 "builtin:13043615": {
 "t": "2026-12-09",
@@ -14556,6 +14564,7 @@
 "\u2022 Senior Product Manager, Travel Programs at Engine (up to $213k) <https://www.builtinchicago.org/job/senior-product-manager-travel-programs/13146345>",
 "\u2022 Senior Product Manager, Engine X at Engine (up to $213k) <https://www.builtinchicago.org/job/senior-product-manager-engine-x/13146344>",
 "\u2022 Senior Semantic Solutions Architect at Cloudera (pay not listed) <https://www.builtinchicago.org/job/senior-semantic-solutions-architect/13152550>",
-"\u2022 Forward Deployed Engineer, Partners at Webflow (up to $190k) <https://jobs.ashbyhq.com/webflow/b9d5ffc3-6a7a-4c0e-8506-7548c7397a71>"
+"\u2022 Forward Deployed Engineer, Partners at Webflow (up to $190k) <https://jobs.ashbyhq.com/webflow/b9d5ffc3-6a7a-4c0e-8506-7548c7397a71>",
+"\u2022 Senior Sales Engineer at WitnessAI (up to $295k) <https://www.builtinchicago.org/job/senior-sales-engineer/13042802>"
 ]
 }
