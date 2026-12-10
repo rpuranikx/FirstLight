@@ -22,6 +22,12 @@ DEFAULTS = {
     "drop_type": r"\b(contract(or)?|temporary|temp|part[- ]time|freelance|seasonal|1099)\b",
     "clearance": r"\b(active|current)\s+(ts|top secret|secret|ts/sci|security)\s*(/sci)?\s*clearance\b|"
                  r"\bclearance\s+(is\s+)?required\b",
+    # Industrial / hardware employers and titles stay out of the pings (he doesn't want
+    # embedded or industrial-adjacent roles); they go to the daily meh digest instead
+    "industrial_title": r"\b(construction|manufactur\w*|industrial|plc|controls|sealing|machinery|hvac|"
+                        r"oil (and|&) gas|semiconductor|firmware|embedded|factory|wholesale)\b",
+    "industrial_companies": ["gea group", "trelleborg", "signode", "ericsson", "danaher", "overview",
+                             "mainspring", "ultima genomics", "biofire", "fortune brands", "champro", "sky climber"],
     "surveillance": ["clearview", "soundthinking", "shotspotter", "fog data", "babel street", "anomaly six"],
 }
 
@@ -32,18 +38,23 @@ FAMILIES = [
     ("stretch", r"\bforward[- ]deployed\b|\bapplied (ai|ml)\b|\bai engineer\b|\b(ml|ai|llm) (solutions|engineer)\b|"
                 r"\bassociate product manager\b|\bapm\b|\bdeployment strategist\b|\bagent engineer\b"),
     ("stepping", r"\bimplementation\b|\bdeployment engineer\b|\bintegrations?\s+engineer\b|\bonboarding engineer\b|"
-                 r"\btechnical (program|project|product) manager\b|\bproduct manager\b|\bfield (application|applications)? ?engineer\b|"
+                 r"\btechnical project manager\b|\bfield (application|applications)? ?engineer\b|"
                  r"\btechnical consultant\b|\bsolutions? (delivery|specialist)\b|\bpartner engineer\b"),
-    ("meh", r"\btechnical account manager\b|\bsupport engineer\b|\bcustomer success engineer\b|\bsolutions analyst\b|"
+    # Product and program management are a different ladder from SE/FDE: digest, not pings (2026-12-10)
+    ("meh", r"\b(technical )?(product|program) manager\b|\btechnical account manager\b|\bsupport engineer\b|\bcustomer success engineer\b|\bsolutions analyst\b|"
             r"\btechnical success\b"),
 ]
+# Never wanted, even when the title also says "product manager" (which skips the level check)
+HARD_DROP_TITLE = re.compile(r"\b(intern|internship|new grad|group product manager)\b|^manager\b", re.I)
 FAMILY_RE = [(tier, re.compile(p, re.I)) for tier, p in FAMILIES]
 SENIOR = re.compile(r"\bsenior\b|\bsr\.?\b", re.I)
 FOREIGN = re.compile(r"\b(uk|united kingdom|london|dublin|ireland|germany|berlin|munich|paris|france|amsterdam|"
                      r"netherlands|spain|madrid|barcelona|lisbon|portugal|poland|warsaw|india|bangalore|bengaluru|"
                      r"hyderabad|singapore|sydney|melbourne|australia|tokyo|japan|toronto|vancouver|canada|"
                      r"mexico|brazil|são paulo|sao paulo|tel aviv|israel|emea|apac|latam|europe|stockholm|zurich|"
-                     r"switzerland|seoul|korea|dubai|uae|philippines|manila)\b", re.I)
+                     r"switzerland|seoul|korea|dubai|uae|philippines|manila|dach|nordics|benelux|sweden|norway|denmark|finland|"
+                     r"bulgaria|romania|czech|hungary|ukraine|argentina|colombia|chile|egypt|nigeria|south africa|"
+                     r"pakistan|vietnam|indonesia|malaysia|thailand|new zealand|costa rica)\b", re.I)
 # A "remote" job whose title names another US city is usually based there (RemoteOK tags
 # everything remote; "Senior Sales Engineer - Atlanta" isn't)
 US_CITY_TITLE = re.compile(r"[-–(,/|]\s*(atlanta|austin|boston|dallas|denver|houston|los angeles|la|miami|new york|nyc|"
@@ -121,6 +132,8 @@ def check(job: dict, company: dict, profile: dict | None = None) -> dict:
     j["family"] = family(title)
     if not j["family"]:
         return drop("title not in a target family")
+    if HARD_DROP_TITLE.search(title):
+        return drop("title level")
     if re.search(cfg["drop_title"], title, re.I) and not re.search(cfg["keep_title_even_if"], title, re.I):
         return drop("title level")
     if re.search(cfg["drop_type"], title, re.I) or re.search(r"\b(contract|temporary|part[- ]time) (role|position)\b", desc, re.I):
@@ -153,11 +166,18 @@ def check(job: dict, company: dict, profile: dict | None = None) -> dict:
             return drop(f"pay tops out at ${pay['max']:,}")
 
     j["tier"] = j["family"]
-    # Travel-heavy roles drop a tier: "Chicago is meaningless if travelling"
+    # Travel: 75%+ is meh ("Chicago is meaningless if travelling"). 50-74% keeps its real tier with a
+    # note, so a 50%-travel SE doesn't show up dressed as a stepping stone (2026-12-10)
     travel = re.search(r"(\d{2})\s*%\s*(?:of the time\s*)?travel|travel\s*(?:up to\s*)?(\d{2})\s*%", desc, re.I)
-    if travel and int(travel.group(1) or travel.group(2)) >= 50:
-        j["tier"] = {"ringer": "stepping", "stretch": "stepping", "stepping": "meh"}.get(j["tier"], "meh")
-        j["note"] = (j.get("note", "") + f" {travel.group(0)}").strip()
+    if travel:
+        pct = int(travel.group(1) or travel.group(2))
+        if pct >= 75:
+            j["tier"] = "meh"
+        if pct >= 50:
+            j["note"] = ((j.get("note") or "") + f" {pct}% travel").strip()
+    if re.search(cfg["industrial_title"], title, re.I) or \
+            any(c in (company.get("name") or "").lower() for c in cfg["industrial_companies"]):
+        j["tier"], j["note"] = "meh", ((j.get("note") or "") + " industrial").strip()
     if any(s in (company.get("name") or "").lower() for s in cfg["surveillance"]):
         j["tag"] = "surveillance"
     return j
