@@ -165,6 +165,7 @@
 "assort health|voice support engineer": "2026-11-26",
 "astrazeneca plc|senior forward deployed design researcher evinova remote": "2026-11-26",
 "astrazeneca|senior forward deployed design researcher evinova remote": "2026-11-26",
+"athelas|forward deployed engineer": "2026-12-10",
 "athelas|sales engineer": "2026-11-26",
 "athelas|sales engineer ambient ai": "2026-11-26",
 "athelas|senior forward deployed engineer": "2026-11-26",
@@ -1958,7 +1959,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-10T22:18:25+00:00",
+"last_run": "2026-12-10T22:33:34+00:00",
 "meh_buffer": [
 "\u2022 Application Support Engineer - AI-First Development at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/application-support-engineer-ai-first-development/13044553>"
 ],
@@ -2026,6 +2027,10 @@
 "ashby:Commure:f4ab2a70-ab0a-4163-84b8-62efbaea942b": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"ashby:Commure:faeeff7f-b1f9-4db2-93ff-99da570f85b0": {
+"dup": "ashby:Commure:faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+"t": "2026-12-10"
 },
 "ashby:Deepgram:1645ceac-3ef9-45ba-8386-49c7c43b14f0": {
 "t": "2026-11-26",
@@ -7850,6 +7855,9 @@
 },
 "gem:fabrichealth:am9icG9zdDq-e-idkEjAO2zeoaOIERvZ": {
 "t": "2026-12-01"
+},
+"gem:felix:am9icG9zdDo8Ke_gLHgueSK-NyNoSrWE": {
+"t": "2026-12-10"
 },
 "gem:felix:am9icG9zdDoKuhi4Kqq1Uo2FYFcxSUDB": {
 "t": "2026-12-10"
@@ -14581,5 +14589,7 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Forward Deployed Engineer at Athelas (up to $190k) <https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0>"
+]
 }
