@@ -1171,6 +1171,7 @@
 "netbox labs|solutions engineer": "2026-11-26",
 "neurohire|forward deployed engineer": "2026-11-26",
 "newcode ai|forward deployed engineer": "2026-11-26",
+"newrocket|senior pre sales solutions consultant anthropic professional services": "2026-12-10",
 "nexcess|cloud implementation engineer ii": "2026-12-09",
 "nice|forward deployed engineer": "2026-11-26",
 "nielsen company|pre sales fde ai solutions gracenote division": "2026-12-03",
@@ -1948,7 +1949,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-10T19:31:47+00:00",
+"last_run": "2026-12-10T19:46:49+00:00",
 "meh_buffer": [
 "\u2022 Application Support Engineer - AI-First Development at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/application-support-engineer-ai-first-development/13044553>"
 ],
@@ -7615,6 +7616,10 @@
 "drop": "asks 6+ years",
 "t": "2026-12-10",
 "tier": null
+},
+"builtin:13142683": {
+"t": "2026-12-10",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14505,5 +14510,7 @@
 "tier": "ringer"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Senior Pre-Sales Solutions Consultant, Anthropic Professional Services at NewRocket (pay not listed) <https://www.builtinchicago.org/job/senior-pre-sales-solutions-consultant-anthropic-professional-services/13142683>"
+]
 }
