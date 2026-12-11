@@ -914,6 +914,7 @@
 "humana|forward deployed engineer senior data analytics": "2026-11-26",
 "huntress|sales engineer ii vars": "2026-11-26",
 "huron|microsoft dynamics 365 technical consultant developer": "2026-11-26",
+"hypernative|senior security solutions engineer us": "2026-12-11",
 "icertis|product manager gtm systems ai": "2026-12-03",
 "iceye|sales engineer missions business": "2026-11-26",
 "iceye|senior sales engineer missions business": "2026-11-26",
@@ -1980,7 +1981,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-11T10:55:42+00:00",
+"last_run": "2026-12-11T11:10:53+00:00",
 "meh_buffer": [
 "\u2022 Application Support Engineer - AI-First Development at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/application-support-engineer-ai-first-development/13044553>"
 ],
@@ -7777,6 +7778,10 @@
 "builtin:13182809": {
 "t": "2026-12-11",
 "tier": "stretch"
+},
+"builtin:13186319": {
+"t": "2026-12-11",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14705,6 +14710,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Security AI Engineer at Crowe Global (up to $217k) <https://www.builtinchicago.org/job/security-ai-engineer/13182809>"
+"\u2022 Security AI Engineer at Crowe Global (up to $217k) <https://www.builtinchicago.org/job/security-ai-engineer/13182809>",
+"\u2022 Senior Security Solutions Engineer - US at Hypernative (pay not listed) <https://www.builtinchicago.org/job/senior-security-solutions-engineer-us/13186319>"
 ]
 }
