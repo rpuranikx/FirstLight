@@ -213,6 +213,51 @@ def weworkremotely() -> list[dict]:
     return out
 
 
+# ── Indeed, through JobSpy (github.com/speedyapply/JobSpy) ──
+# Reaches big and non-startup companies that are on none of our lists. Google Jobs and
+# LinkedIn are left out: Google returned nothing in testing and LinkedIn throttles after a
+# few pages. Indeed's own recency filter ignores the search term, so we search without it
+# and let the seen-state and the 30-day aggregator age rule handle old listings.
+INDEED_TERMS = ["solutions engineer", "sales engineer", "solutions architect", "solutions consultant",
+                "forward deployed engineer", "implementation engineer"]
+
+
+def indeed(terms=INDEED_TERMS, per_search: int = 50) -> list[dict]:
+    try:
+        from jobspy import scrape_jobs
+    except ImportError:
+        print("  [feeds] Indeed skipped: python-jobspy not installed")
+        return []
+    out, seen = [], set()
+    searches = [("Chicago, IL", False), ("United States", True)]
+    for term in terms:
+        for location, remote in searches:
+            try:
+                df = scrape_jobs(site_name=["indeed"], search_term=term, location=location, is_remote=remote,
+                                 results_wanted=per_search, country_indeed="USA", description_format="markdown",
+                                 verbose=0)
+            except Exception as e:
+                print(f"  [feeds] Indeed '{term}' {location}: {e}")
+                continue
+            for r in df.to_dict("records"):
+                jid = str(r.get("id") or r.get("job_url"))
+                if jid in seen:
+                    continue
+                seen.add(jid)
+                clean = lambda v: None if v is None or v != v else v  # pandas NaN -> None
+                pay = clean(r.get("max_amount")) if clean(r.get("interval")) == "yearly" and \
+                    (clean(r.get("currency")) or "USD") == "USD" else None
+                url = clean(r.get("job_url_direct")) or r.get("job_url")  # the company's own posting when Indeed has it
+                posted = clean(r.get("date_posted"))
+                out.append(_job("indeed", jid, r.get("title"), url, clean(r.get("company")),
+                                clean(r.get("location")) or "", bool(clean(r.get("is_remote"))),
+                                str(posted) if posted else "", clean(r.get("description")) or "",
+                                pay_max=int(pay) if pay else None, workplace="remote" if clean(r.get("is_remote")) else "",
+                                domain=domain_of(clean(r.get("company_url_direct")) or "")))
+    print(f"  [feeds] Indeed: {len(out)} jobs")
+    return out
+
+
 def collect(profile: dict, since: dict | None = None) -> list[dict]:
     """All broad-feed jobs for a profile. `since` maps a Getro host to the newest created_at seen."""
     f = profile.get("feeds") or {}
@@ -227,4 +272,6 @@ def collect(profile: dict, since: dict | None = None) -> list[dict]:
         jobs += hn_whos_hiring()
     if f.get("remote_boards", True):
         jobs += remotive(terms) + remoteok() + weworkremotely()
+    if f.get("indeed", True):
+        jobs += indeed(f.get("indeed_terms") or INDEED_TERMS)
     return jobs
