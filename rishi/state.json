@@ -7,7 +7,7 @@
 "jobs.generalcatalyst.com": 1797013603,
 "jobs.ggvc.com": 1797009849,
 "jobs.headline.com": 1796753147,
-"jobs.hydeparkvp.com": 1797007855,
+"jobs.hydeparkvp.com": 1797009091,
 "jobs.insightpartners.com": 1797013677,
 "jobs.khoslaventures.com": 1797011792,
 "jobs.lererhippeau.com": 1796907232,
@@ -118,6 +118,7 @@
 "alpaca|product manager digital assets crypto": "2026-11-26",
 "alpaca|product manager market data": "2026-11-26",
 "alpaca|senior sales engineer": "2026-11-26",
+"alphasense|solutions engineer": "2026-12-11",
 "alta vista technology|sales engineer": "2026-12-11",
 "alternative funding group afg|applied ai engineer": "2026-12-10",
 "alteryx|consulting sales engineer": "2026-11-26",
@@ -329,6 +330,7 @@
 "cargill|advisor global product manager real estate": "2026-11-26",
 "carto|solutions engineer": "2026-12-06",
 "catena labs|forward deployed engineer": "2026-11-26",
+"cbiz compudata|cloud solutions engineer": "2026-12-11",
 "cbiz|hr solutions sales consultant": "2026-11-27",
 "cdata software|senior product manager": "2026-11-26",
 "cdata software|senior solutions engineer": "2026-11-26",
@@ -877,6 +879,7 @@
 "halo investing|product manager execution domain": "2026-11-26",
 "hammerspace|forward deployed engineer": "2026-12-11",
 "handytube corporation|technical sales engineer": "2026-11-26",
+"hanover insurance group|risk solutions consultant georgia": "2026-12-11",
 "hanover insurance group|senior cgl claims technical consultant litigation": "2026-11-26",
 "happyrobot|forward deployed engineer": "2026-11-26",
 "harbor harborglobal|consultant implementation engineer": "2026-11-26",
@@ -1159,6 +1162,7 @@
 "magnitude software|enterprise solutions engineer": "2026-11-27",
 "mainspring energy|senior operations program manager change implementation": "2026-12-03",
 "malbek|solutions consultant": "2026-12-09",
+"manifest financial|solutions engineer": "2026-12-11",
 "mapbox|product manager ii maps ai": "2026-11-26",
 "mapbox|solutions architect enterprise": "2026-11-26",
 "marigold|product manager growth strategy": "2026-11-26",
@@ -1400,6 +1404,7 @@
 "phantom|ai engineer": "2026-11-26",
 "phantom|senior product manager prediction markets": "2026-11-26",
 "phdata|forward deployed strategist": "2026-12-09",
+"phenom|solutions consultant": "2026-12-11",
 "phil|senior product manager launch and client success": "2026-11-26",
 "pico pico net|network implementation engineer": "2026-11-26",
 "pine services group|sage intacct sales engineer": "2026-12-03",
@@ -1456,6 +1461,7 @@
 "proscia|senior implementation engineer": "2026-11-26",
 "protagona|presales solutions architect": "2026-11-26",
 "protege|forward deployed engineer healthcare": "2026-11-26",
+"protiviti|microsoft fabric solution architect manager": "2026-12-11",
 "providence management and development company incorporated|solutions architect": "2026-11-26",
 "pwc|ai engineer data scientist ai senior associate": "2026-12-09",
 "pwc|ctio ai engineer senior associate": "2026-11-26",
@@ -1704,6 +1710,7 @@
 "smx|portfolio solutions architect strategy and technology epod 5715": "2026-11-26",
 "snaplogic|forward deployed engineer": "2026-11-26",
 "snap|product manager signals measurement": "2026-12-02",
+"snowflake|implementation engineer observe": "2026-12-11",
 "snowflake|sales engineer saudi arabia": "2026-12-10",
 "snowflake|senior solution engineer": "2026-11-26",
 "snowflake|senior solution engineer acquisition": "2026-11-26",
@@ -2000,6 +2007,7 @@
 "vega ventures|regional sales engineer south east": "2026-11-26",
 "vega ventures|regional sales engineer west": "2026-11-26",
 "vega ventures|solutions architect cto office": "2026-11-26",
+"velera|senior risk mitigation solutions consultant": "2026-12-11",
 "venmo|product manager deposits paypal bank": "2026-11-26",
 "venmo|senior product manager": "2026-11-26",
 "venmo|senior product manager technical": "2026-11-26",
@@ -2101,7 +2109,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-11T19:47:24+00:00",
+"last_run": "2026-12-11T20:02:38+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -3632,6 +3640,10 @@
 "ashby:snowflake:737e26ff-7ac1-493e-8385-868093ec4b78": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"ashby:snowflake:7e7eb6a8-fc30-46dd-b9d7-c881447b04c9": {
+"t": "2026-12-11",
+"tier": "stepping"
 },
 "ashby:snowflake:9f0e1373-7391-4a1e-b90c-80339683d265": {
 "t": "2026-12-10",
@@ -7989,6 +8001,10 @@
 "tier": "stretch"
 },
 "builtin:13196734": {
+"t": "2026-12-11",
+"tier": "ringer"
+},
+"builtin:13198606": {
 "t": "2026-12-11",
 "tier": "ringer"
 },
@@ -13976,6 +13992,10 @@
 "t": "2026-12-11",
 "tier": "ringer"
 },
+"indeed:in-05f3c13b43a8d552": {
+"t": "2026-12-11",
+"tier": "ringer"
+},
 "indeed:in-05fd1f76d811d9ee": {
 "t": "2026-12-11",
 "tier": "ringer"
@@ -14043,6 +14063,10 @@
 },
 "indeed:in-20fd380c60f25fd4": {
 "t": "2026-12-11"
+},
+"indeed:in-21e92a1abdf8cf99": {
+"t": "2026-12-11",
+"tier": "ringer"
 },
 "indeed:in-237e4bc57f7f9bb4": {
 "t": "2026-12-11",
@@ -14112,6 +14136,10 @@
 "tier": "ringer"
 },
 "indeed:in-44fbf63619dee040": {
+"t": "2026-12-11",
+"tier": "ringer"
+},
+"indeed:in-457ad30614919b26": {
 "t": "2026-12-11",
 "tier": "ringer"
 },
@@ -14307,6 +14335,10 @@
 "t": "2026-12-11",
 "tier": "stretch"
 },
+"indeed:in-a604044ae297667c": {
+"t": "2026-12-11",
+"tier": "ringer"
+},
 "indeed:in-a6da253f47a9ad66": {
 "t": "2026-12-11"
 },
@@ -14344,6 +14376,10 @@
 "t": "2026-12-11",
 "tier": "stretch"
 },
+"indeed:in-bceb06ad39885177": {
+"t": "2026-12-11",
+"tier": "ringer"
+},
 "indeed:in-bd446aaae5ffe16f": {
 "t": "2026-12-11",
 "tier": "ringer"
@@ -14375,6 +14411,10 @@
 "indeed:in-ca22d4e33b88924f": {
 "t": "2026-12-11",
 "tier": "stretch"
+},
+"indeed:in-cc4371c81b732237": {
+"t": "2026-12-11",
+"tier": "ringer"
 },
 "indeed:in-cdfa3820a40098b8": {
 "t": "2026-12-11"
@@ -15569,5 +15609,14 @@
 "tier": "meh"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Solutions Engineer at AlphaSense (up to $180k) <https://grnh.se/u4au8zqn2us>",
+"\u2022 Cloud Solutions Engineer at CBIZ CompuData (up to $128k) <https://www.indeed.com/viewjob?jk=05f3c13b43a8d552>",
+"\u2022 Solutions Engineer at Manifest Financial (up to $160k) <https://manifestfinancial.applytojob.com/apply/TWqb2RilJF/Solutions-Engineer?source=INDE&~>",
+"\u2022 Solutions Consultant at Phenom (up to $150k) <https://careers.phenom.com/us/en/job/P-104772/Solutions-Consultant>",
+"\u2022 Microsoft Fabric Solution Architect Manager at Protiviti (up to $259k) <https://roberthalf.wd1.myworkdayjobs.com/en-US/ProtivitiExperiencedCareers/job/CHICAGO/Microsoft-Fabric-Solution-Architect-Manager_JR-262346-1>",
+"\u2022 Risk Solutions Consultant (Georgia) at The Hanover Insurance Group (up to $115k) <https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49381>",
+"\u2022 Senior Risk Mitigation Solutions Consultant at Velera (up to $132k) <https://www.builtinchicago.org/job/senior-risk-mitigation-solutions-consultant/13198606>",
+"\u2022 Implementation Engineer, Observe at Snowflake (up to $156k) <https://jobs.ashbyhq.com/snowflake/7e7eb6a8-fc30-46dd-b9d7-c881447b04c9>"
+]
 }
