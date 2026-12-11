@@ -1220,6 +1220,7 @@
 "moneygram international|product manager pricing delivery and display": "2026-12-01",
 "mongodb|product manager tax and treasury systems": "2026-12-02",
 "mongodb|senior forward deployment engineer": "2026-11-26",
+"mongodb|senior product manager": "2026-12-11",
 "mongodb|senior solutions architect": "2026-12-11",
 "mongodb|senior solutions architect pre sales": "2026-11-26",
 "monte carlo|applied ai engineer": "2026-11-26",
@@ -2109,7 +2110,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-11T20:02:38+00:00",
+"last_run": "2026-12-11T20:17:46+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -2137,7 +2138,8 @@
 "\u2022 Program Manager, AI Expert at Weekday (pay not listed) <https://apply.workable.com/j/4969C4FF29>",
 "\u2022 Critical Accounts Program Manager at Zscaler (up to $182k) <https://weworkremotely.com/remote-jobs/zscaler-critical-accounts-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>",
 "\u2022 Product Manager, Growth at ClickHouse (up to $270k) <https://jobs.ashbyhq.com/clickhouse/93797c26-90bb-42c9-8674-c33529059fe5>",
-"\u2022 Senior Data Product Manager, Provider Interventions at Thyme Care (up to $190k) <https://jobs.ashbyhq.com/thyme-care/aac6c1f5-8c59-44ad-ac20-92ea4754182d>"
+"\u2022 Senior Data Product Manager, Provider Interventions at Thyme Care (up to $190k) <https://jobs.ashbyhq.com/thyme-care/aac6c1f5-8c59-44ad-ac20-92ea4754182d>",
+"\u2022 Senior Product Manager at MongoDB (pay not listed) <https://www.builtinchicago.org/job/senior-product-manager/13198642>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -8007,6 +8009,13 @@
 "builtin:13198606": {
 "t": "2026-12-11",
 "tier": "ringer"
+},
+"builtin:13198642": {
+"t": "2026-12-11",
+"tier": "meh"
+},
+"builtin:13198644": {
+"t": "2026-12-11"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
