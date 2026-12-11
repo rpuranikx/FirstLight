@@ -535,6 +535,7 @@
 "crowdstrike|senior gtm ai engineer remote": "2026-12-04",
 "crowe global|microsoft ai business solutions implementation consultant": "2026-12-04",
 "crowe global|security ai engineer": "2026-12-11",
+"crowe|microsoft ai business solutions implementation consultant": "2026-12-11",
 "csaa insurance group|ai ml engineer remote": "2026-11-30",
 "csaa insurance group|data solutions architect remote": "2026-11-26",
 "csaa insurance group|product manager product innovation remote": "2026-12-02",
@@ -1965,6 +1966,7 @@
 "uipath|sales engineer healthcare payor": "2026-11-26",
 "uipath|senior sales engineer german speaker": "2026-11-26",
 "ukg|senior presales solution consultant": "2026-11-26",
+"ukg|senior presales value consultant": "2026-12-11",
 "ultima genomics|senior software integration engineer": "2026-11-26",
 "unanet|product manager contracts projects": "2026-11-26",
 "unanet|product manager erp": "2026-11-26",
@@ -2120,7 +2122,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-11T21:33:34+00:00",
+"last_run": "2026-12-11T21:48:50+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -8051,6 +8053,10 @@
 "drop": "asks 8+ years",
 "t": "2026-12-11",
 "tier": null
+},
+"builtin:13201532": {
+"t": "2026-12-11",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14109,6 +14115,10 @@
 "indeed:in-1beef84ce3bbdebb": {
 "t": "2026-12-11"
 },
+"indeed:in-1e653dad4d4c9d6f": {
+"t": "2026-12-11",
+"tier": "stepping"
+},
 "indeed:in-206752d1ce683590": {
 "t": "2026-12-11",
 "tier": "ringer"
@@ -15691,6 +15701,8 @@
 },
 "summary_buffer": [
 "\u2022 Solutions Engineer at peregrine technologies (up to $185k) <https://grnh.se/u92u7rul5us>",
-"\u2022 Solutions Architect at Atomic Financial (up to $120k) <https://www.builtinchicago.org/job/solutions-architect/13200410>"
+"\u2022 Solutions Architect at Atomic Financial (up to $120k) <https://www.builtinchicago.org/job/solutions-architect/13200410>",
+"\u2022 Senior Presales Value Consultant at UKG (up to $151k) <https://www.builtinchicago.org/job/senior-presales-value-consultant/13201532>",
+"\u2022 Microsoft AI Business Solutions Implementation Consultant at Crowe (up to $116k) <https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Microsoft-AI-Business-Solutions-Implementation-Consultant_R-52746>"
 ]
 }
