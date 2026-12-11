@@ -1941,6 +1941,7 @@
 "workday|enterprise architect solutions engineer identity": "2026-11-26",
 "workday|senior ai deployment engineer": "2026-11-26",
 "workday|senior technical consultant integrations higher education nonprofit": "2026-11-26",
+"workera|solutions architect": "2026-12-11",
 "worksoft|sales engineer": "2026-11-26",
 "world wide technology|cisco security technical solutions architect ii": "2026-11-26",
 "world wide technology|technical solutions architect ii google cloud": "2026-12-02",
@@ -1973,7 +1974,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-11T03:21:18+00:00",
+"last_run": "2026-12-11T03:36:36+00:00",
 "meh_buffer": [
 "\u2022 Application Support Engineer - AI-First Development at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/application-support-engineer-ai-first-development/13044553>"
 ],
@@ -7034,6 +7035,10 @@
 "drop": "asks 7+ years",
 "t": "2026-12-04",
 "tier": null
+},
+"builtin:12821842": {
+"t": "2026-12-11",
+"tier": "stepping"
 },
 "builtin:12822240": {
 "t": "2026-12-04"
@@ -14668,6 +14673,7 @@
 "\u2022 Google Workspace Deployment Engineer at 66degrees (pay not listed) <https://www.builtinchicago.org/job/google-workspace-deployment-engineer/13169949>",
 "\u2022 Sales Engineer at Datavations (up to $130k) <https://www.builtinchicago.org/job/sales-engineer/13170402>",
 "\u2022 Applied AI Engineer at ActiveProspect (pay not listed) <https://www.builtinchicago.org/job/applied-ai-engineer/13171016>",
-"\u2022 AI Engineer - Go To Market at Verizon (up to $231k) <https://www.builtinchicago.org/job/ai-engineer-go-market/11849223>"
+"\u2022 AI Engineer - Go To Market at Verizon (up to $231k) <https://www.builtinchicago.org/job/ai-engineer-go-market/11849223>",
+"\u2022 Solutions Architect at Workera (pay not listed) <https://www.builtinchicago.org/job/value-architect/12821842>"
 ]
 }
