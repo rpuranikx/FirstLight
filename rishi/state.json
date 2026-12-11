@@ -303,6 +303,7 @@
 "bryant park consulting|solutions architect remote": "2026-12-11",
 "burq|senior solutions engineer": "2026-11-27",
 "busright|implementation specialist": "2026-12-08",
+"buynomics|sales engineer m f d": "2026-12-11",
 "bvnk|solutions engineer": "2026-11-26",
 "c1|solutions architect customer success": "2026-11-26",
 "c5mi insight|solutions architect": "2026-12-11",
@@ -619,6 +620,7 @@
 "digitalowl|senior project manager implementation": "2026-11-26",
 "digitalzone|sales engineer": "2026-12-11",
 "distru|senior erp product manager remote": "2026-12-02",
+"dla piper|senior ai solutions engineer": "2026-12-11",
 "docusign|solution consultant future opportunities": "2026-11-26",
 "doppel|mid enterprise sales engineer": "2026-11-26",
 "doppel|sales engineer dach": "2026-11-26",
@@ -661,6 +663,7 @@
 "emi labs|implementation engineer": "2026-11-26",
 "endeavor ai|forward deployed engineer 2027 graduate": "2026-11-27",
 "endor labs|solutions architect central": "2026-11-26",
+"endor labs|solutions architect east": "2026-12-11",
 "energy vault|senior software engineer applied ai": "2026-11-30",
 "engflow|implementation engineer": "2026-11-26",
 "engflow|implementation enginner": "2026-11-26",
@@ -848,6 +851,7 @@
 "grafana labs|senior product manager app o11y us remote": "2026-11-26",
 "grafana labs|senior solutions engineer acquisition central remote": "2026-11-26",
 "grafana labs|senior solutions engineer acquisition east coast remote": "2026-11-26",
+"grafana labs|senior solutions engineer acquisition mid atlantic or southeast remote": "2026-12-11",
 "grafana labs|senior solutions engineer acquisition west coast remote": "2026-11-26",
 "grafana labs|senior solutions engineer growth mid atlantic or southeast remote": "2026-11-26",
 "grafana labs|senior solutions engineer partner us remote": "2026-11-26",
@@ -1973,7 +1977,9 @@
 "ursa health|healthcare data solutions architect": "2026-11-26",
 "us bank|bb product manager customer onboarding": "2026-11-26",
 "us bank|digital product manager": "2026-12-09",
+"us bank|growth studio product manager deposits acquisition": "2026-12-11",
 "us bank|healthcare payment solutions consultant enterprise market": "2026-11-26",
+"us bank|product manager": "2026-12-11",
 "us bank|senior solutions consultant technical sales specialist": "2026-11-26",
 "us bank|software engineer 1 ai ml engineer mlops": "2026-12-02",
 "useblocky|senior product manager blockchain": "2026-12-03",
@@ -2110,7 +2116,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-11T20:17:46+00:00",
+"last_run": "2026-12-11T20:32:55+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -2139,7 +2145,9 @@
 "\u2022 Critical Accounts Program Manager at Zscaler (up to $182k) <https://weworkremotely.com/remote-jobs/zscaler-critical-accounts-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>",
 "\u2022 Product Manager, Growth at ClickHouse (up to $270k) <https://jobs.ashbyhq.com/clickhouse/93797c26-90bb-42c9-8674-c33529059fe5>",
 "\u2022 Senior Data Product Manager, Provider Interventions at Thyme Care (up to $190k) <https://jobs.ashbyhq.com/thyme-care/aac6c1f5-8c59-44ad-ac20-92ea4754182d>",
-"\u2022 Senior Product Manager at MongoDB (pay not listed) <https://www.builtinchicago.org/job/senior-product-manager/13198642>"
+"\u2022 Senior Product Manager at MongoDB (pay not listed) <https://www.builtinchicago.org/job/senior-product-manager/13198642>",
+"\u2022 Product Manager at US Bank (up to $151k) <https://www.builtinchicago.org/job/product-manager/13199671>",
+"\u2022 Growth Studio Product Manager - Deposits Acquisition at US Bank (up to $162k) <https://www.builtinchicago.org/job/growth-studio-product-manager-deposits-acquisition/13199668>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -8016,6 +8024,18 @@
 },
 "builtin:13198644": {
 "t": "2026-12-11"
+},
+"builtin:13199668": {
+"t": "2026-12-11",
+"tier": "meh"
+},
+"builtin:13199671": {
+"t": "2026-12-11",
+"tier": "meh"
+},
+"builtin:13199818": {
+"t": "2026-12-11",
+"tier": "ringer"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14059,6 +14079,10 @@
 "t": "2026-12-11",
 "tier": "ringer"
 },
+"indeed:in-19d121bf2c62f083": {
+"t": "2026-12-11",
+"tier": "ringer"
+},
 "indeed:in-1b5291b5eb8f49fa": {
 "t": "2026-12-11",
 "tier": "stepping"
@@ -14183,6 +14207,10 @@
 },
 "indeed:in-500fc5376dd9553a": {
 "t": "2026-12-11"
+},
+"indeed:in-5079f6f9fcd9074f": {
+"t": "2026-12-11",
+"tier": "ringer"
 },
 "indeed:in-524d2564f4a71391": {
 "t": "2026-12-11"
@@ -14358,6 +14386,9 @@
 "t": "2026-12-11",
 "tier": "stretch"
 },
+"indeed:in-ab27ed5d7c6f8dc5": {
+"t": "2026-12-11"
+},
 "indeed:in-ada81b481318b5bd": {
 "t": "2026-12-11",
 "tier": "ringer"
@@ -14412,6 +14443,9 @@
 "indeed:in-c3c573a5ef1e389c": {
 "t": "2026-12-11",
 "tier": "ringer"
+},
+"indeed:in-c48e642bcf39dc25": {
+"t": "2026-12-11"
 },
 "indeed:in-c620351149a05e8b": {
 "t": "2026-12-11",
@@ -14503,6 +14537,9 @@
 "dup": "indeed:in-a5e8b510f7ef2576",
 "t": "2026-12-11"
 },
+"indeed:in-eb58a3a59c786ca8": {
+"t": "2026-12-11"
+},
 "indeed:in-eb68bb2bc91517ab": {
 "t": "2026-12-11",
 "tier": "ringer"
@@ -14524,6 +14561,10 @@
 "indeed:in-f6072f9cace18e0b": {
 "t": "2026-12-11",
 "tier": "stretch"
+},
+"indeed:in-f7100aadfc4361a9": {
+"t": "2026-12-11",
+"tier": "ringer"
 },
 "indeed:in-fbd4b55b1b200030": {
 "t": "2026-12-11"
@@ -15618,14 +15659,5 @@
 "tier": "meh"
 }
 },
-"summary_buffer": [
-"\u2022 Solutions Engineer at AlphaSense (up to $180k) <https://grnh.se/u4au8zqn2us>",
-"\u2022 Cloud Solutions Engineer at CBIZ CompuData (up to $128k) <https://www.indeed.com/viewjob?jk=05f3c13b43a8d552>",
-"\u2022 Solutions Engineer at Manifest Financial (up to $160k) <https://manifestfinancial.applytojob.com/apply/TWqb2RilJF/Solutions-Engineer?source=INDE&~>",
-"\u2022 Solutions Consultant at Phenom (up to $150k) <https://careers.phenom.com/us/en/job/P-104772/Solutions-Consultant>",
-"\u2022 Microsoft Fabric Solution Architect Manager at Protiviti (up to $259k) <https://roberthalf.wd1.myworkdayjobs.com/en-US/ProtivitiExperiencedCareers/job/CHICAGO/Microsoft-Fabric-Solution-Architect-Manager_JR-262346-1>",
-"\u2022 Risk Solutions Consultant (Georgia) at The Hanover Insurance Group (up to $115k) <https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49381>",
-"\u2022 Senior Risk Mitigation Solutions Consultant at Velera (up to $132k) <https://www.builtinchicago.org/job/senior-risk-mitigation-solutions-consultant/13198606>",
-"\u2022 Implementation Engineer, Observe at Snowflake (up to $156k) <https://jobs.ashbyhq.com/snowflake/7e7eb6a8-fc30-46dd-b9d7-c881447b04c9>"
-]
+"summary_buffer": []
 }
