@@ -1614,6 +1614,7 @@
 "samsara|solutions integration engineer iii": "2026-11-26",
 "samsara|strategic implementation consultant": "2026-11-26",
 "sand technologies|forward deployed engineer": "2026-11-26",
+"sapio sciences|solutions consultant": "2026-12-11",
 "sardine|sales engineer": "2026-11-26",
 "sardine|senior applied ai research scientist": "2026-11-26",
 "sargent lundy|forward deployed ai automation engineer grid projects": "2026-11-26",
@@ -2123,7 +2124,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-11T22:03:55+00:00",
+"last_run": "2026-12-11T22:19:05+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -4083,6 +4084,10 @@
 },
 "builtin:10429338": {
 "t": "2026-11-27"
+},
+"builtin:10437789": {
+"t": "2026-12-11",
+"tier": "ringer"
 },
 "builtin:10463662": {
 "t": "2026-11-26",
@@ -15716,6 +15721,7 @@
 "\u2022 Solutions Architect at Atomic Financial (up to $120k) <https://www.builtinchicago.org/job/solutions-architect/13200410>",
 "\u2022 Senior Presales Value Consultant at UKG (up to $151k) <https://www.builtinchicago.org/job/senior-presales-value-consultant/13201532>",
 "\u2022 Microsoft AI Business Solutions Implementation Consultant at Crowe (up to $116k) <https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Microsoft-AI-Business-Solutions-Implementation-Consultant_R-52746>",
-"\u2022 GTM AI Engineer (Automation & AI) at New Relic (up to $119k) <https://job-boards.greenhouse.io/newrelic/jobs/5436245008>"
+"\u2022 GTM AI Engineer (Automation & AI) at New Relic (up to $119k) <https://job-boards.greenhouse.io/newrelic/jobs/5436245008>",
+"\u2022 Solutions Consultant at Sapio Sciences LLC (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/10437789>"
 ]
 }
