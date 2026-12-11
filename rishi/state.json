@@ -392,6 +392,7 @@
 "cleo|solutions architect": "2026-11-26",
 "clickhouse|langfuse product manager": "2026-11-26",
 "clickhouse|product manager core engineering security features": "2026-11-26",
+"clickhouse|product manager growth": "2026-12-11",
 "clickhouse|senior forward deployed engineer data plane": "2026-11-26",
 "clickhouse|senior product manager billing marketplaces": "2026-11-26",
 "clickhouse|senior product manager sql console": "2026-11-26",
@@ -831,6 +832,7 @@
 "glow|technical account manager": "2026-11-26",
 "google|ads solutions engineer gtech agency and partner engineering": "2026-11-26",
 "google|forward deployed engineer iii applied ai google cloud": "2026-12-11",
+"google|forward deployed engineer iii data cloud google cloud": "2026-12-11",
 "google|forward deployed engineer iii generative ai google cloud healthcare": "2026-11-26",
 "google|product deployment engineer gtech ads": "2026-11-26",
 "google|product deployment engineer gtech ads consumer goods and entertainment youtube": "2026-11-26",
@@ -1214,6 +1216,7 @@
 "moneygram international|product manager pricing delivery and display": "2026-12-01",
 "mongodb|product manager tax and treasury systems": "2026-12-02",
 "mongodb|senior forward deployment engineer": "2026-11-26",
+"mongodb|senior solutions architect": "2026-12-11",
 "mongodb|senior solutions architect pre sales": "2026-11-26",
 "monte carlo|applied ai engineer": "2026-11-26",
 "monte carlo|applied forward deployed engineer post sales": "2026-11-26",
@@ -1731,6 +1734,7 @@
 "spacex|field engineer healthcare": "2026-11-30",
 "spacex|field engineer life sciences": "2026-11-30",
 "spacex|forward deployed engineer": "2026-11-30",
+"sparetech gmbh|product manager forward deployed ai": "2026-12-11",
 "sparetech|product manager forward deployed ai": "2026-11-26",
 "specterops|sales engineer federal": "2026-12-01",
 "spellbook|legal solutions architect post sales": "2026-12-02",
@@ -1891,6 +1895,7 @@
 "thatch|product manager finfra": "2026-11-26",
 "thinkwell is hiring ai engineers full stack developers business development specialists|remote us thinkwell https thinkwell ai online is an early stage ai consulting and it services company working on generative ai llms autonomous agents intelligent automation and custom software solutions we re seeking mid level and senior level professionals for three positions 1 ai engineer python llms generative ai ai agents api integrations and intelligent automation 2 full stack developer javascript typescript react node js or python databases apis and web application development 3 business development specialist client acquisition market research sales partnerships and business growth in ai and it services location remote united states only": "2026-12-01",
 "thrive market|senior product manager consumer": "2026-11-26",
+"thyme care|senior data product manager provider interventions": "2026-12-11",
 "thyme care|senior product manager provider experience": "2026-12-08",
 "tiger analytics|forward deployed engineer fde genai agentic ai": "2026-11-26",
 "tiger analytics|senior data product manager bfs": "2026-11-26",
@@ -2096,7 +2101,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-11T19:31:37+00:00",
+"last_run": "2026-12-11T19:47:24+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -2122,7 +2127,9 @@
 "\u2022 Partner Program Manager at Twilio (up to $142k) <https://job-boards.greenhouse.io/twilio/jobs/8370335>",
 "\u2022 External Field Operations Audit- Remediation Program Manager at Waymo (up to $196k) <https://careers.withwaymo.com/jobs?gh_jid=8047200>",
 "\u2022 Program Manager, AI Expert at Weekday (pay not listed) <https://apply.workable.com/j/4969C4FF29>",
-"\u2022 Critical Accounts Program Manager at Zscaler (up to $182k) <https://weworkremotely.com/remote-jobs/zscaler-critical-accounts-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>"
+"\u2022 Critical Accounts Program Manager at Zscaler (up to $182k) <https://weworkremotely.com/remote-jobs/zscaler-critical-accounts-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>",
+"\u2022 Product Manager, Growth at ClickHouse (up to $270k) <https://jobs.ashbyhq.com/clickhouse/93797c26-90bb-42c9-8674-c33529059fe5>",
+"\u2022 Senior Data Product Manager, Provider Interventions at Thyme Care (up to $190k) <https://jobs.ashbyhq.com/thyme-care/aac6c1f5-8c59-44ad-ac20-92ea4754182d>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -2620,6 +2627,10 @@
 "ashby:clickhouse:58e30f20-26a9-4940-bd56-f2021d3ae91d": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"ashby:clickhouse:93797c26-90bb-42c9-8674-c33529059fe5": {
+"t": "2026-12-11",
+"tier": "meh"
 },
 "ashby:clickhouse:9a84365b-a447-42f0-8aa0-2deb2170d9f8": {
 "t": "2026-11-26",
@@ -3787,6 +3798,10 @@
 "ashby:tessera-labs:cc07bf2d-089d-4a8d-a6e9-516ef640ae99": {
 "t": "2026-11-26",
 "tier": "stepping"
+},
+"ashby:thyme-care:aac6c1f5-8c59-44ad-ac20-92ea4754182d": {
+"t": "2026-12-11",
+"tier": "meh"
 },
 "ashby:thyme-care:c8ac7ec2-7f56-4a2e-a441-e72dff1444ae": {
 "t": "2026-12-08",
@@ -13244,6 +13259,10 @@
 "t": "2026-11-26",
 "tier": "ringer"
 },
+"greenhouse:mongodb:8447090": {
+"t": "2026-12-11",
+"tier": "ringer"
+},
 "greenhouse:niraenergy:5166004008": {
 "t": "2026-12-07",
 "tier": "stepping"
@@ -14232,6 +14251,9 @@
 "t": "2026-12-11",
 "tier": "ringer"
 },
+"indeed:in-85e80291b9c4fb91": {
+"t": "2026-12-11"
+},
 "indeed:in-8d587421a6965820": {
 "t": "2026-12-11",
 "tier": "ringer"
@@ -14399,6 +14421,10 @@
 "indeed:in-da8abdb693352742": {
 "t": "2026-12-11"
 },
+"indeed:in-dbf7c9c89db44552": {
+"t": "2026-12-11",
+"tier": "stretch"
+},
 "indeed:in-dd8ec97596e9c338": {
 "t": "2026-12-11"
 },
@@ -14445,6 +14471,10 @@
 },
 "indeed:in-f4f6d7f8e8bf92bf": {
 "t": "2026-12-11"
+},
+"indeed:in-f6072f9cace18e0b": {
+"t": "2026-12-11",
+"tier": "stretch"
 },
 "indeed:in-fbd4b55b1b200030": {
 "t": "2026-12-11"
@@ -15539,14 +15569,5 @@
 "tier": "meh"
 }
 },
-"summary_buffer": [
-"\u2022 Solutions Architect, Life Sciences at Aevius Labs (up to $210k) <https://jobs.ashbyhq.com/aevius/2c265a32-7259-446e-8664-0ecd6eba9fc6?utm_source=xZAMKQQJy8>",
-"\u2022 Sales Engineer at Alta Vista Technology (pay not listed) <https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8a7ffdc8-3239-4d3c-b2f9-2d623cd8d217&ccId=19000101_000001&jobId=705839&source=IN&lang=en_US>",
-"\u2022 Senior Solution Engineer at AvePoint (up to $275k) <https://grnh.se/47wrscj11us>",
-"\u2022 Solutions Architect at C5MI Insight (up to $170k) <https://grnh.se/z9vejpib9us>",
-"\u2022 Senior Outside Sales Engineer at Eaton (up to $157k) <https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79133&lang=en_US&jobPipeline=Indeed>",
-"\u2022 Senior Technical Sales Engineer at Stem Inc (up to $159k) <https://ats.rippling.com/stem-inc/jobs/dc61f36d-d4b1-48b1-8bea-399ad6f6304e?jobSite=Indeed>",
-"\u2022 Sr. Forward Deployed Engineer at RE Build (up to $180k) <https://grnh.se/fpxhg7el5us>",
-"\u2022 Solutions Specialist II at AbbVie (up to $162k) <https://jobs.smartrecruiters.com/AbbVie/3743990017238215-solutions-specialist-ii>"
-]
+"summary_buffer": []
 }
