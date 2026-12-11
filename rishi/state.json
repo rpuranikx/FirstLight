@@ -859,6 +859,7 @@
 "higharc|senior product manager studio data platform": "2026-11-26",
 "highmark health|product manager clinical member data": "2026-12-10",
 "highmark health|product manager government insurance special needs plans": "2026-12-09",
+"highmark health|product manager healthcare commercial buy ups": "2026-12-11",
 "highstreet it solutions|oracle cloud hcm solutions architect 1658": "2026-11-26",
 "hightouch|software engineer applied ai research": "2026-11-26",
 "hightouch|solutions engineer delivery": "2026-12-01",
@@ -1975,7 +1976,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-11T04:06:45+00:00",
+"last_run": "2026-12-11T04:21:52+00:00",
 "meh_buffer": [
 "\u2022 Application Support Engineer - AI-First Development at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/application-support-engineer-ai-first-development/13044553>"
 ],
@@ -7757,6 +7758,10 @@
 "builtin:13171016": {
 "t": "2026-12-11",
 "tier": "stretch"
+},
+"builtin:13175405": {
+"t": "2026-12-11",
+"tier": "stepping"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14680,6 +14685,7 @@
 "\u2022 Applied AI Engineer at ActiveProspect (pay not listed) <https://www.builtinchicago.org/job/applied-ai-engineer/13171016>",
 "\u2022 AI Engineer - Go To Market at Verizon (up to $231k) <https://www.builtinchicago.org/job/ai-engineer-go-market/11849223>",
 "\u2022 Solutions Architect at Workera (pay not listed) <https://www.builtinchicago.org/job/value-architect/12821842>",
-"\u2022 Solutions Engineer \u2013 State, Local, Educational (SLED) Campus Security at Skydio (up to $200k) <https://jobs.ashbyhq.com/skydio/2c431bf5-16ad-4ae2-84e6-6e8e3f73c2b2>"
+"\u2022 Solutions Engineer \u2013 State, Local, Educational (SLED) Campus Security at Skydio (up to $200k) <https://jobs.ashbyhq.com/skydio/2c431bf5-16ad-4ae2-84e6-6e8e3f73c2b2>",
+"\u2022 Product Manager - Healthcare Commercial Buy-ups at Highmark Health (up to $141k) <https://www.builtinchicago.org/job/product-manager-healthcare-commercial-buy-ups/13175405>"
 ]
 }
