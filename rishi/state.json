@@ -1,7 +1,7 @@
 {
 "getro_since": {
 "jobs.8vc.com": 1797012274,
-"jobs.accel.com": 1797014684,
+"jobs.accel.com": 1797015736,
 "jobs.craftventures.com": 1796906665,
 "jobs.foundrygroup.com": 1797013573,
 "jobs.generalcatalyst.com": 1797013603,
@@ -302,6 +302,7 @@
 "broadcom|senior mainframe technical consultant": "2026-11-26",
 "bryant park consulting|growth solutions architect remote": "2026-12-11",
 "bryant park consulting|solutions architect remote": "2026-12-11",
+"bst global|solutions engineer i": "2026-12-11",
 "burq|senior solutions engineer": "2026-11-27",
 "busright|implementation specialist": "2026-12-08",
 "buynomics|sales engineer m f d": "2026-12-11",
@@ -639,6 +640,7 @@
 "dscout|senior forward deployed engineer full stack": "2026-11-26",
 "dscout|senior product manager": "2026-11-26",
 "dynatrace|solutions engineer remote midwest": "2026-11-26",
+"earnin|senior product manager payroll": "2026-12-11",
 "eastern communications|strategic solutions engineer": "2026-12-11",
 "eaton|senior outside sales engineer": "2026-12-11",
 "eaton|senior sales engineer energy transition": "2026-12-11",
@@ -2125,7 +2127,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-11T23:34:53+00:00",
+"last_run": "2026-12-11T23:49:59+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -2158,7 +2160,8 @@
 "\u2022 Product Manager at US Bank (up to $151k) <https://www.builtinchicago.org/job/product-manager/13199671>",
 "\u2022 Growth Studio Product Manager - Deposits Acquisition at US Bank (up to $162k) <https://www.builtinchicago.org/job/growth-studio-product-manager-deposits-acquisition/13199668>",
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
-"\u2022 Product Manager - Hexa AI at Tenable (up to $200k) <https://job-boards.greenhouse.io/tenableinc/jobs/5509175008>"
+"\u2022 Product Manager - Hexa AI at Tenable (up to $200k) <https://job-boards.greenhouse.io/tenableinc/jobs/5509175008>",
+"\u2022 Senior Product Manager (Payroll) at Earnin (up to $225k) <https://job-boards.greenhouse.io/earnin/jobs/8458857>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -12994,6 +12997,10 @@
 "dup": "wwr:https://weworkremotely.com/remote-jobs/dropbox-compliance-program-manager",
 "t": "2026-12-11"
 },
+"greenhouse:earnin:8458857": {
+"t": "2026-12-11",
+"tier": "meh"
+},
 "greenhouse:enova:8327756": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -14166,6 +14173,10 @@
 },
 "indeed:in-272836305caa345d": {
 "t": "2026-12-11"
+},
+"indeed:in-28ca01055db87757": {
+"t": "2026-12-11",
+"tier": "ringer"
 },
 "indeed:in-2974f6bba084100f": {
 "t": "2026-12-11",
@@ -15731,6 +15742,7 @@
 "\u2022 Microsoft AI Business Solutions Implementation Consultant at Crowe (up to $116k) <https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Microsoft-AI-Business-Solutions-Implementation-Consultant_R-52746>",
 "\u2022 GTM AI Engineer (Automation & AI) at New Relic (up to $119k) <https://job-boards.greenhouse.io/newrelic/jobs/5436245008>",
 "\u2022 Solutions Consultant at Sapio Sciences LLC (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/10437789>",
-"\u2022 Forward Deployed Engineer, Agentic Platform at Cohere AI (up to $385k) <https://www.builtinchicago.org/job/forward-deployed-engineer-agentic-platform/13202797>"
+"\u2022 Forward Deployed Engineer, Agentic Platform at Cohere AI (up to $385k) <https://www.builtinchicago.org/job/forward-deployed-engineer-agentic-platform/13202797>",
+"\u2022 Solutions Engineer I at BST Global (pay not listed) <https://bstglobal.com/career/solutions-engineer-1/>"
 ]
 }
