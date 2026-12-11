@@ -805,6 +805,7 @@
 "graymatter robotics|forward deployed engineer": "2026-11-26",
 "great question|product manager": "2026-11-26",
 "greatamerica financial services|product manager equipment financing": "2026-11-26",
+"greynoise intelligence|sales engineer us enterprise west": "2026-12-11",
 "gridsight|forward deployed power engineer": "2026-11-26",
 "gridunity|business solutions engineer": "2026-11-26",
 "groundswell|applied ai engineer": "2026-11-26",
@@ -1981,7 +1982,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-10",
-"last_run": "2026-12-11T11:26:02+00:00",
+"last_run": "2026-12-11T11:41:11+00:00",
 "meh_buffer": [
 "\u2022 Application Support Engineer - AI-First Development at Las Vegas Sands (pay not listed) <https://www.builtinchicago.org/job/application-support-engineer-ai-first-development/13044553>"
 ],
@@ -7780,6 +7781,10 @@
 "tier": "stretch"
 },
 "builtin:13186319": {
+"t": "2026-12-11",
+"tier": "ringer"
+},
+"builtin:13186692": {
 "t": "2026-12-11",
 "tier": "ringer"
 },
@@ -14711,6 +14716,7 @@
 },
 "summary_buffer": [
 "\u2022 Security AI Engineer at Crowe Global (up to $217k) <https://www.builtinchicago.org/job/security-ai-engineer/13182809>",
-"\u2022 Senior Security Solutions Engineer - US at Hypernative (pay not listed) <https://www.builtinchicago.org/job/senior-security-solutions-engineer-us/13186319>"
+"\u2022 Senior Security Solutions Engineer - US at Hypernative (pay not listed) <https://www.builtinchicago.org/job/senior-security-solutions-engineer-us/13186319>",
+"\u2022 Sales Engineer - US Enterprise, West at GreyNoise Intelligence (pay not listed) <https://www.builtinchicago.org/job/sales-engineer-us-enterprise-west/13186692>"
 ]
 }
