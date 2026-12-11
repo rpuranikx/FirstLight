@@ -1982,7 +1982,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-11T14:27:44+00:00",
+"last_run": "2026-12-11T14:43:12+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -2584,6 +2584,9 @@
 "ashby:cohere:1dfe3a84-7870-4f3c-a342-f921847288c8": {
 "t": "2026-12-09",
 "tier": "stepping"
+},
+"ashby:cohere:1fa01a03-9253-4f62-8f10-0fe368b38cb9": {
+"t": "2026-12-11"
 },
 "ashby:cohere:b0bcef37-1d20-414f-aade-c54942d63df9": {
 "t": "2026-11-26",
