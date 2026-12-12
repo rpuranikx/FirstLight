@@ -573,6 +573,7 @@
 "databricks|senior forward deployed engineer retail": "2026-12-08",
 "databricks|senior solutions architect": "2026-12-11",
 "databricks|senior solutions engineer": "2026-11-26",
+"databricks|senior technical program manager fde": "2026-12-12",
 "databricks|solutions architect": "2026-12-11",
 "databricks|solutions architect communications media entertainment and games": "2026-12-11",
 "databricks|solutions architect digital native business named accounts": "2026-11-26",
@@ -2129,7 +2130,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-12T00:20:08+00:00",
+"last_run": "2026-12-12T00:35:22+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -2164,7 +2165,8 @@
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Product Manager - Hexa AI at Tenable (up to $200k) <https://job-boards.greenhouse.io/tenableinc/jobs/5509175008>",
 "\u2022 Senior Product Manager (Payroll) at Earnin (up to $225k) <https://job-boards.greenhouse.io/earnin/jobs/8458857>",
-"\u2022 Sr. Product Manager - Operational Efficiency at Rula (up to $221k) <https://www.builtinchicago.org/job/sr-product-manager-operational-efficiency/13205694>"
+"\u2022 Sr. Product Manager - Operational Efficiency at Rula (up to $221k) <https://www.builtinchicago.org/job/sr-product-manager-operational-efficiency/13205694>",
+"\u2022 Sr. Technical Program Manager, FDE at Databricks (up to $214k) <https://grnh.se/jc6ukwjb2us>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -14491,6 +14493,10 @@
 "indeed:in-b63037902aaeae64": {
 "t": "2026-12-11",
 "tier": "ringer"
+},
+"indeed:in-b99d0b724afb63ab": {
+"t": "2026-12-12",
+"tier": "meh"
 },
 "indeed:in-ba8498078ec486cb": {
 "t": "2026-12-11"
