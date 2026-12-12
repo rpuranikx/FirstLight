@@ -1503,6 +1503,7 @@
 "quadric|field application customer engineer npu hardware": "2026-11-26",
 "quadric|forward deployed engineer": "2026-12-01",
 "qualtrics|senior solution consultant fsi": "2026-11-26",
+"quantum health|vendor integration engineer": "2026-12-12",
 "quantum rise|https www quantumrise com quantum rise is an ai forward consulting startup serving the mid market in the us and larger enterprises in latam we see companies in multiple industries struggling to understand how to leverage artificial intelligence in their day to day operations trying to understand what their existing workforce now needs to know or trying to understand whether they re about to be disrupted and need to change how their existing processes work many have business problems which traditional machine learning could help with even prior to the current genai hype cycle but for whatever reason hadn t prioritized doing until now many have employees looking to incorporate agentic ai safely and effectively across different business areas we try and help getting a handle around these issues and designing outcome driven solutions agentic ai engineer you ll work directly with clients to benchmark train and deploy agentic systems for industry specific problems we re looking for someone deeply embedded in agentic engineering practice across vendors and platforms companies are looking for ways to leverage agentic systems to upskill their practitioners and need help navigating a new powerful scary world ai solutions engineer you re someone who has experience in traditional machine learning and data science applications in addition to more recent agentic systems we think of these two roles as complementary agentic ai solutioners help clients understand the forefront whereas pure ai solutioners help them pick and build the right solution even if it isn t an llm both are front facing development roles for someone who loves both tech and tackling real business problems we love people with prior experience in multiple industries to apply send me an email at julian berman at quantumrise com mentioning hn and including your cv": "2026-11-26",
 "quantum sky engineering|sales engineer": "2026-11-26",
 "r1 rcm|applied ai engineer r37": "2026-11-26",
@@ -2143,7 +2144,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-12T09:56:14+00:00",
+"last_run": "2026-12-12T10:11:20+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -14444,6 +14445,10 @@
 "t": "2026-12-11",
 "tier": "stretch"
 },
+"indeed:in-72346bd5089f03e3": {
+"t": "2026-12-12",
+"tier": "stepping"
+},
 "indeed:in-7272444e081e4241": {
 "t": "2026-12-11",
 "tier": "stretch"
@@ -15882,6 +15887,7 @@
 "\u2022 Payer Integrations Engineer at Genuine Parts Company (up to $200k) <https://jobs.ashbyhq.com/Stedi/f65086ab-1d68-4f6e-ae7f-dd3bc4f21670?embed=js>",
 "\u2022 Senior Solutions Architect, AWS Well-Architected Solutions Innovation at Amazon Web Services (up to $207k) <https://www.amazon.jobs/jobs/10571950/senior-solutions-architect-aws-wellarchitected-solutions-innovation-?cmpid=DA_INAD200785B>",
 "\u2022 Senior AI Engineer at Fullsteam (pay not listed) <https://www.builtinchicago.org/job/senior-ai-engineer/12754428>",
-"\u2022 Senior AI Engineer at PURE Insurance (up to $155k) <https://www.builtinchicago.org/job/senior-ai-engineer/12354580>"
+"\u2022 Senior AI Engineer at PURE Insurance (up to $155k) <https://www.builtinchicago.org/job/senior-ai-engineer/12354580>",
+"\u2022 Vendor Integration Engineer at Quantum Health (pay not listed) <https://jobs.lever.co/quantum-health/37b640a3-6553-467c-a21d-03aa4d915063?lever-source=Indeed>"
 ]
 }
