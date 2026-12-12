@@ -1581,6 +1581,7 @@
 "rubrik|senior sales engineer italy": "2026-12-10",
 "rudderstack|solutions engineer post sales us remote west coast": "2026-12-02",
 "rula|senior forward deployed engineer applied ai": "2026-12-09",
+"rula|senior product manager operational efficiency": "2026-12-12",
 "runlayer|deployment strategist": "2026-11-26",
 "runlayer|forward deployed engineer": "2026-11-26",
 "runlayer|product manager learning enablement": "2026-11-26",
@@ -2127,7 +2128,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-11T23:49:59+00:00",
+"last_run": "2026-12-12T00:05:02+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -2161,7 +2162,8 @@
 "\u2022 Growth Studio Product Manager - Deposits Acquisition at US Bank (up to $162k) <https://www.builtinchicago.org/job/growth-studio-product-manager-deposits-acquisition/13199668>",
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Product Manager - Hexa AI at Tenable (up to $200k) <https://job-boards.greenhouse.io/tenableinc/jobs/5509175008>",
-"\u2022 Senior Product Manager (Payroll) at Earnin (up to $225k) <https://job-boards.greenhouse.io/earnin/jobs/8458857>"
+"\u2022 Senior Product Manager (Payroll) at Earnin (up to $225k) <https://job-boards.greenhouse.io/earnin/jobs/8458857>",
+"\u2022 Sr. Product Manager - Operational Efficiency at Rula (up to $221k) <https://www.builtinchicago.org/job/sr-product-manager-operational-efficiency/13205694>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -8078,6 +8080,10 @@
 },
 "builtin:13204443": {
 "t": "2026-12-11"
+},
+"builtin:13205694": {
+"t": "2026-12-12",
+"tier": "meh"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
