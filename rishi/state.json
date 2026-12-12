@@ -2004,6 +2004,7 @@
 "valence|sales engineer": "2026-11-26",
 "valiantys|senior technical consultant": "2026-11-26",
 "valon|technical program manager": "2026-11-26",
+"valsoft corporation|product manager": "2026-12-12",
 "vannevar labs|forward deployed engineer secret clearance required": "2026-11-26",
 "vannevar labs|forward deployed engineer ts sci clearance required": "2026-11-26",
 "vannevar|forward deployed engineer secret clearance required": "2026-11-26",
@@ -2130,7 +2131,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-12T01:20:51+00:00",
+"last_run": "2026-12-12T01:36:14+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -2166,7 +2167,8 @@
 "\u2022 Product Manager - Hexa AI at Tenable (up to $200k) <https://job-boards.greenhouse.io/tenableinc/jobs/5509175008>",
 "\u2022 Senior Product Manager (Payroll) at Earnin (up to $225k) <https://job-boards.greenhouse.io/earnin/jobs/8458857>",
 "\u2022 Sr. Product Manager - Operational Efficiency at Rula (up to $221k) <https://www.builtinchicago.org/job/sr-product-manager-operational-efficiency/13205694>",
-"\u2022 Sr. Technical Program Manager, FDE at Databricks (up to $214k) <https://grnh.se/jc6ukwjb2us>"
+"\u2022 Sr. Technical Program Manager, FDE at Databricks (up to $214k) <https://grnh.se/jc6ukwjb2us>",
+"\u2022 Product Manager at Valsoft Corporation (pay not listed) <https://weworkremotely.com/remote-jobs/valsoft-corporation-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -15722,6 +15724,10 @@
 "wwr:https://weworkremotely.com/remote-jobs/upstart-senior-technical-program-manager-auto-lending-operations": {
 "t": "2026-12-11",
 "tier": "stepping"
+},
+"wwr:https://weworkremotely.com/remote-jobs/valsoft-corporation-product-manager": {
+"t": "2026-12-12",
+"tier": "meh"
 },
 "wwr:https://weworkremotely.com/remote-jobs/vercel-customer-support-engineer": {
 "t": "2026-11-26",
