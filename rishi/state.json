@@ -290,6 +290,7 @@
 "boundless networks|applied ai ml engineer": "2026-12-09",
 "bounteous|technical ai product manager": "2026-11-26",
 "braintrust|solutions engineer central region": "2026-11-26",
+"braintrust|solutions engineer west region": "2026-12-12",
 "branch international|senior product manager payadmin": "2026-12-04",
 "branch international|senior product manager tax": "2026-12-04",
 "brand ai|forward deployed engineer": "2026-11-26",
@@ -2128,7 +2129,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-12T00:05:02+00:00",
+"last_run": "2026-12-12T00:20:08+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -2204,6 +2205,10 @@
 },
 "ashby:Braintrust:0a099dbd-0972-426c-ba10-fc280135de43": {
 "t": "2026-11-26",
+"tier": "ringer"
+},
+"ashby:Braintrust:8f7560d2-cfb1-4e3a-92d1-8e24b532d10c": {
+"t": "2026-12-12",
 "tier": "ringer"
 },
 "ashby:C1:7f5c0b07-2447-4291-b094-ec08edb3df91": {
@@ -15749,6 +15754,7 @@
 "\u2022 GTM AI Engineer (Automation & AI) at New Relic (up to $119k) <https://job-boards.greenhouse.io/newrelic/jobs/5436245008>",
 "\u2022 Solutions Consultant at Sapio Sciences LLC (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/10437789>",
 "\u2022 Forward Deployed Engineer, Agentic Platform at Cohere AI (up to $385k) <https://www.builtinchicago.org/job/forward-deployed-engineer-agentic-platform/13202797>",
-"\u2022 Solutions Engineer I at BST Global (pay not listed) <https://bstglobal.com/career/solutions-engineer-1/>"
+"\u2022 Solutions Engineer I at BST Global (pay not listed) <https://bstglobal.com/career/solutions-engineer-1/>",
+"\u2022 Solutions Engineer (West Region) at Braintrust (pay not listed) <https://jobs.ashbyhq.com/Braintrust/8f7560d2-cfb1-4e3a-92d1-8e24b532d10c>"
 ]
 }
