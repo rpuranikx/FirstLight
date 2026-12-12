@@ -936,6 +936,7 @@
 "hightouch|solutions engineer delivery": "2026-12-01",
 "hightouch|solutions engineer enterprise east pre sales": "2026-11-27",
 "hightouch|solutions engineer mid market west pre sales": "2026-11-27",
+"hightower|associate product manager": "2026-12-12",
 "hilbert|solutions architect sales nam": "2026-11-26",
 "hippocractic ai|deployment strategist": "2026-11-26",
 "hippocractic ai|deployment strategist payors": "2026-11-26",
@@ -1488,6 +1489,7 @@
 "pwc|fraud analytics ai engineer senior associate": "2026-12-01",
 "pwc|guidewire ai engineer consultant senior associate": "2026-11-26",
 "pwc|managed services generative ai solutions architect senior associate": "2026-11-26",
+"pwc|o9 supply chain planning solutions architect manager": "2026-12-12",
 "pwc|senior associate azure ai engineer": "2026-12-09",
 "pwc|servicenow solution consultant ai engineer senior associate": "2026-12-03",
 "quadric|field application customer engineer npu hardware": "2026-11-26",
@@ -1589,6 +1591,7 @@
 "runlayer|product manager learning enablement": "2026-11-26",
 "runway|technical deployment strategist": "2026-11-26",
 "rwazi|forward deployed engineer": "2026-12-09",
+"ryder system|senior ai agent engineer": "2026-12-12",
 "safetychain software|senior solutions consultant saas pre sales": "2026-11-26",
 "sage integration holdings|solutions architect": "2026-11-26",
 "sailpoint|it product manager": "2026-11-26",
@@ -2131,7 +2134,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-12T02:06:12+00:00",
+"last_run": "2026-12-12T02:21:22+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -2168,7 +2171,8 @@
 "\u2022 Senior Product Manager (Payroll) at Earnin (up to $225k) <https://job-boards.greenhouse.io/earnin/jobs/8458857>",
 "\u2022 Sr. Product Manager - Operational Efficiency at Rula (up to $221k) <https://www.builtinchicago.org/job/sr-product-manager-operational-efficiency/13205694>",
 "\u2022 Sr. Technical Program Manager, FDE at Databricks (up to $214k) <https://grnh.se/jc6ukwjb2us>",
-"\u2022 Product Manager at Valsoft Corporation (pay not listed) <https://weworkremotely.com/remote-jobs/valsoft-corporation-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>"
+"\u2022 Product Manager at Valsoft Corporation (pay not listed) <https://weworkremotely.com/remote-jobs/valsoft-corporation-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>",
+"\u2022 Associate, Product Manager at Hightower (up to $115k) <https://www.builtinchicago.org/job/associate-product-manager/13209999>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -4184,6 +4188,9 @@
 "builtin:10959573": {
 "t": "2026-11-26",
 "tier": "ringer"
+},
+"builtin:10982253": {
+"t": "2026-12-12"
 },
 "builtin:10985426": {
 "t": "2026-11-26",
@@ -8091,6 +8098,14 @@
 "t": "2026-12-11"
 },
 "builtin:13205694": {
+"t": "2026-12-12",
+"tier": "meh"
+},
+"builtin:13209800": {
+"t": "2026-12-12",
+"tier": "ringer"
+},
+"builtin:13209999": {
 "t": "2026-12-12",
 "tier": "meh"
 },
@@ -14208,6 +14223,10 @@
 "t": "2026-12-11",
 "tier": "ringer"
 },
+"indeed:in-304a3ca89adb916b": {
+"t": "2026-12-12",
+"tier": "stretch"
+},
 "indeed:in-3168827e79b59764": {
 "t": "2026-12-11",
 "tier": "ringer"
@@ -15764,15 +15783,5 @@
 "tier": "meh"
 }
 },
-"summary_buffer": [
-"\u2022 Solutions Engineer at peregrine technologies (up to $185k) <https://grnh.se/u92u7rul5us>",
-"\u2022 Solutions Architect at Atomic Financial (up to $120k) <https://www.builtinchicago.org/job/solutions-architect/13200410>",
-"\u2022 Senior Presales Value Consultant at UKG (up to $151k) <https://www.builtinchicago.org/job/senior-presales-value-consultant/13201532>",
-"\u2022 Microsoft AI Business Solutions Implementation Consultant at Crowe (up to $116k) <https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Microsoft-AI-Business-Solutions-Implementation-Consultant_R-52746>",
-"\u2022 GTM AI Engineer (Automation & AI) at New Relic (up to $119k) <https://job-boards.greenhouse.io/newrelic/jobs/5436245008>",
-"\u2022 Solutions Consultant at Sapio Sciences LLC (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant/10437789>",
-"\u2022 Forward Deployed Engineer, Agentic Platform at Cohere AI (up to $385k) <https://www.builtinchicago.org/job/forward-deployed-engineer-agentic-platform/13202797>",
-"\u2022 Solutions Engineer I at BST Global (pay not listed) <https://bstglobal.com/career/solutions-engineer-1/>",
-"\u2022 Solutions Engineer (West Region) at Braintrust (pay not listed) <https://jobs.ashbyhq.com/Braintrust/8f7560d2-cfb1-4e3a-92d1-8e24b532d10c>"
-]
+"summary_buffer": []
 }
