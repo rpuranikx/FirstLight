@@ -126,6 +126,7 @@
 "alteryx|senior partner sales engineer": "2026-11-26",
 "altinity|sales engineer": "2026-11-26",
 "altruist|senior solutions engineer enterprise": "2026-11-26",
+"amazon web services|senior solutions architect aws well architected solutions innovation": "2026-12-12",
 "ambient ai|senior sales engineer": "2026-11-26",
 "ambrook|product manager fintech": "2026-11-26",
 "american express global business travel|product manager": "2026-12-01",
@@ -2140,7 +2141,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-12T08:09:46+00:00",
+"last_run": "2026-12-12T08:25:07+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -14434,6 +14435,10 @@
 "indeed:in-78dbffba2037f2f8": {
 "t": "2026-12-11"
 },
+"indeed:in-7ac6f827e7b14f7c": {
+"t": "2026-12-12",
+"tier": "ringer"
+},
 "indeed:in-7b089e5e6761732f": {
 "t": "2026-12-11",
 "tier": "ringer"
@@ -15839,6 +15844,7 @@
 "\u2022 Senior Solutions Engineer at Snowflake (up to $204k) <https://careers.snowflake.com/us/en/job/SNCOUS8C5CD4D12CA44DD38ED8C02921457F76EXTERNALENUSB03D62279B7E41598AA3BAC14C8EAF73>",
 "\u2022 Pre-Sales Engineer at MARKEM IMAJE (pay not listed) <https://dover.wd103.myworkdayjobs.com/Dover/job/Anaheim-California-USA/Pre-Sales-Engineer_JR103182>",
 "\u2022 D365 CE Indirect Solution Engineer at Avanade (up to $246k) <https://www.avanade.com/en/career/job-details/R00372777>",
-"\u2022 Payer Integrations Engineer at Genuine Parts Company (up to $200k) <https://jobs.ashbyhq.com/Stedi/f65086ab-1d68-4f6e-ae7f-dd3bc4f21670?embed=js>"
+"\u2022 Payer Integrations Engineer at Genuine Parts Company (up to $200k) <https://jobs.ashbyhq.com/Stedi/f65086ab-1d68-4f6e-ae7f-dd3bc4f21670?embed=js>",
+"\u2022 Senior Solutions Architect, AWS Well-Architected Solutions Innovation at Amazon Web Services (up to $207k) <https://www.amazon.jobs/jobs/10571950/senior-solutions-architect-aws-wellarchitected-solutions-innovation-?cmpid=DA_INAD200785B>"
 ]
 }
