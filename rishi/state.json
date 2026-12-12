@@ -1,10 +1,10 @@
 {
 "getro_since": {
-"jobs.8vc.com": 1797077535,
+"jobs.8vc.com": 1797079758,
 "jobs.accel.com": 1797078211,
 "jobs.craftventures.com": 1797077535,
 "jobs.foundrygroup.com": 1797013573,
-"jobs.generalcatalyst.com": 1797073245,
+"jobs.generalcatalyst.com": 1797079758,
 "jobs.ggvc.com": 1797009849,
 "jobs.headline.com": 1796753147,
 "jobs.hydeparkvp.com": 1797009091,
@@ -2147,7 +2147,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-12T12:42:45+00:00",
+"last_run": "2026-12-12T12:57:53+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -4467,6 +4467,11 @@
 "builtin:11605662": {
 "dup": "builtin:11737572",
 "t": "2026-11-26"
+},
+"builtin:11606139": {
+"drop": "asks 10+ years",
+"t": "2026-12-12",
+"tier": null
 },
 "builtin:11606171": {
 "drop": "asks 8+ years",
