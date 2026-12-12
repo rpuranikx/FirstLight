@@ -787,6 +787,7 @@
 "freshpaint|product manager data ai": "2026-11-26",
 "freshpaint|sales engineer": "2026-12-08",
 "fti consulting|senior consultant data analytics applied ai": "2026-12-11",
+"fullsteam|senior ai engineer": "2026-12-12",
 "fundamental|ai deployment strategist": "2026-11-26",
 "fundamental|forward deployed data scientist": "2026-11-26",
 "fundamental|forward deployed full stack engineer": "2026-11-26",
@@ -1485,6 +1486,7 @@
 "protege|forward deployed engineer healthcare": "2026-11-26",
 "protiviti|microsoft fabric solution architect manager": "2026-12-11",
 "providence management and development company incorporated|solutions architect": "2026-11-26",
+"pure insurance|senior ai engineer": "2026-12-12",
 "pwc|ai engineer data scientist ai senior associate": "2026-12-09",
 "pwc|ctio ai engineer senior associate": "2026-11-26",
 "pwc|cybersecurity privacy and forensics agentic ai engineer": "2026-12-09",
@@ -2141,7 +2143,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-12T09:10:41+00:00",
+"last_run": "2026-12-12T09:25:46+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -5718,6 +5720,10 @@
 "t": "2026-11-26",
 "tier": "stepping"
 },
+"builtin:12354580": {
+"t": "2026-12-12",
+"tier": "stretch"
+},
 "builtin:12354997": {
 "t": "2026-11-26",
 "tier": "stepping"
@@ -7057,6 +7063,10 @@
 "t": "2026-12-02",
 "tier": "stepping"
 },
+"builtin:12754428": {
+"t": "2026-12-12",
+"tier": "stretch"
+},
 "builtin:12755133": {
 "t": "2026-12-03",
 "tier": "ringer"
@@ -8022,6 +8032,23 @@
 "t": "2026-12-11",
 "tier": "stepping"
 },
+"builtin:13178556": {
+"dup": "builtin:13178569",
+"t": "2026-12-12"
+},
+"builtin:13178560": {
+"dup": "builtin:13178569",
+"t": "2026-12-12"
+},
+"builtin:13178562": {
+"dup": "builtin:13178569",
+"t": "2026-12-12"
+},
+"builtin:13178569": {
+"drop": "asks 7+ years",
+"t": "2026-12-12",
+"tier": null
+},
 "builtin:13181448": {
 "t": "2026-12-11",
 "tier": "ringer"
@@ -8037,6 +8064,11 @@
 "builtin:13186692": {
 "t": "2026-12-11",
 "tier": "ringer"
+},
+"builtin:13189594": {
+"drop": "asks 10+ years",
+"t": "2026-12-12",
+"tier": null
 },
 "builtin:13194530": {
 "t": "2026-12-11",
@@ -14239,6 +14271,9 @@
 "t": "2026-12-11",
 "tier": "stretch"
 },
+"indeed:in-29a4bedd520e1cb7": {
+"t": "2026-12-12"
+},
 "indeed:in-2a5df8e80c8ddd51": {
 "t": "2026-12-11"
 },
@@ -15845,6 +15880,8 @@
 "\u2022 Pre-Sales Engineer at MARKEM IMAJE (pay not listed) <https://dover.wd103.myworkdayjobs.com/Dover/job/Anaheim-California-USA/Pre-Sales-Engineer_JR103182>",
 "\u2022 D365 CE Indirect Solution Engineer at Avanade (up to $246k) <https://www.avanade.com/en/career/job-details/R00372777>",
 "\u2022 Payer Integrations Engineer at Genuine Parts Company (up to $200k) <https://jobs.ashbyhq.com/Stedi/f65086ab-1d68-4f6e-ae7f-dd3bc4f21670?embed=js>",
-"\u2022 Senior Solutions Architect, AWS Well-Architected Solutions Innovation at Amazon Web Services (up to $207k) <https://www.amazon.jobs/jobs/10571950/senior-solutions-architect-aws-wellarchitected-solutions-innovation-?cmpid=DA_INAD200785B>"
+"\u2022 Senior Solutions Architect, AWS Well-Architected Solutions Innovation at Amazon Web Services (up to $207k) <https://www.amazon.jobs/jobs/10571950/senior-solutions-architect-aws-wellarchitected-solutions-innovation-?cmpid=DA_INAD200785B>",
+"\u2022 Senior AI Engineer at Fullsteam (pay not listed) <https://www.builtinchicago.org/job/senior-ai-engineer/12754428>",
+"\u2022 Senior AI Engineer at PURE Insurance (up to $155k) <https://www.builtinchicago.org/job/senior-ai-engineer/12354580>"
 ]
 }
