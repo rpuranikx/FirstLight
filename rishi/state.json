@@ -375,6 +375,7 @@
 "chiri|applied ai engineer document intelligence": "2026-11-26",
 "chiri|forward deployed operator": "2026-12-08",
 "choco|solutions engineer": "2026-12-03",
+"chownow|senior product manager platform": "2026-12-12",
 "ciena|deployment engineer": "2026-12-09",
 "circleci|senior support engineer": "2026-11-26",
 "cisco|iiot u s public sector solutions engineer": "2026-12-11",
@@ -2139,7 +2140,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-12T07:54:44+00:00",
+"last_run": "2026-12-12T08:09:46+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -2177,7 +2178,8 @@
 "\u2022 Sr. Product Manager - Operational Efficiency at Rula (up to $221k) <https://www.builtinchicago.org/job/sr-product-manager-operational-efficiency/13205694>",
 "\u2022 Sr. Technical Program Manager, FDE at Databricks (up to $214k) <https://grnh.se/jc6ukwjb2us>",
 "\u2022 Product Manager at Valsoft Corporation (pay not listed) <https://weworkremotely.com/remote-jobs/valsoft-corporation-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>",
-"\u2022 Associate, Product Manager at Hightower (up to $115k) <https://www.builtinchicago.org/job/associate-product-manager/13209999>"
+"\u2022 Associate, Product Manager at Hightower (up to $115k) <https://www.builtinchicago.org/job/associate-product-manager/13209999>",
+"\u2022 Senior Product Manager, Platform at ChowNow (up to $200k) <https://www.builtinchicago.org/job/senior-product-manager-platform/13217400>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -8122,6 +8124,10 @@
 "drop": "asks 7+ years",
 "t": "2026-12-12",
 "tier": null
+},
+"builtin:13217400": {
+"t": "2026-12-12",
+"tier": "meh"
 },
 "builtin:3415359": {
 "t": "2026-11-27",
@@ -14431,6 +14437,9 @@
 "indeed:in-7b089e5e6761732f": {
 "t": "2026-12-11",
 "tier": "ringer"
+},
+"indeed:in-7c2c4e5dbfbd722a": {
+"t": "2026-12-12"
 },
 "indeed:in-7de382fb2e01a9ec": {
 "t": "2026-12-12"
