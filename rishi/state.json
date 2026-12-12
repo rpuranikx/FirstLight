@@ -2137,7 +2137,7 @@
 "zuora|customer solutions engineer quote to cash": "2026-12-09"
 },
 "last_daily": "2026-12-11",
-"last_run": "2026-12-12T06:08:45+00:00",
+"last_run": "2026-12-12T06:23:48+00:00",
 "meh_buffer": [
 "\u2022 ERM Program Manager at Alpaca (pay not listed) <https://job-boards.greenhouse.io/alpaca/jobs/6219278004>",
 "\u2022 Executive Services Program Manager at Anthropic (up to $245k OTE) <https://job-boards.greenhouse.io/anthropic/jobs/5385626008>",
@@ -14459,6 +14459,9 @@
 },
 "indeed:in-9604ba4db3e99ca4": {
 "t": "2026-12-11"
+},
+"indeed:in-972faee80becaf93": {
+"t": "2026-12-12"
 },
 "indeed:in-97611dde8eeede27": {
 "t": "2026-12-11",
