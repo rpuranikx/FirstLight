@@ -4,7 +4,7 @@
 "jobs.accel.com": 1797630198,
 "jobs.craftventures.com": 1797597787,
 "jobs.foundrygroup.com": 1797518844,
-"jobs.generalcatalyst.com": 1797630198,
+"jobs.generalcatalyst.com": 1797631249,
 "jobs.ggvc.com": 1797599550,
 "jobs.headline.com": 1797621119,
 "jobs.hydeparkvp.com": 1797518350,
@@ -1130,6 +1130,7 @@
 "veeva systems|solution consultant site solutions": "2026-12-18",
 "vega ventures|regional sales engineer north central": "2026-12-18",
 "vercel|customer support engineer": "2026-12-18",
+"verizon|ai engineer go to market": "2026-12-18",
 "verkada|channel solutions engineer": "2026-12-18",
 "verkada|enterprise solutions engineer state local": "2026-12-18",
 "vertex|forward deployed engineer": "2026-12-18",
@@ -1201,7 +1202,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-18T21:58:35+00:00",
+"last_run": "2026-12-18T22:13:49+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -2581,6 +2582,9 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"builtin:10045612": {
+"t": "2026-12-18"
+},
 "builtin:10184833": {
 "t": "2026-12-18",
 "tier": "stepping"
@@ -2861,6 +2865,10 @@
 "builtin:11848921": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"builtin:11849223": {
+"t": "2026-12-18",
+"tier": "stretch"
 },
 "builtin:11851079": {
 "t": "2026-12-18",
@@ -7569,6 +7577,7 @@
 "\u2022 OEM Sales Engineer at Markem-Imaje(China) CO. LTD (pay not listed) <https://dover.wd103.myworkdayjobs.com/Dover/job/Shanghai-Shanghai-China/OEM-Sales-Engineer_JR102848>",
 "\u2022 Senior Solutions Architect, AWS Well-Architected Solutions Innovation at Amazon Web Services (up to $207k) <https://www.amazon.jobs/jobs/10571950/senior-solutions-architect-aws-wellarchitected-solutions-innovation-?cmpid=DA_INAD200785B>",
 "\u2022 Solutions Engineer at Localstack (up to $231k) <https://jobs.ashbyhq.com/localstack/cdacf25f-bffe-4e61-914b-a2353b620fb4?utm_source=0xP1YgO1P1>",
-"\u2022 Microsoft AI Business Solutions Implementation Consultant at Crowe Global (up to $116k) <https://www.builtinchicago.org/job/microsoft-ai-business-solutions-implementation-consultant/12437507>"
+"\u2022 Microsoft AI Business Solutions Implementation Consultant at Crowe Global (up to $116k) <https://www.builtinchicago.org/job/microsoft-ai-business-solutions-implementation-consultant/12437507>",
+"\u2022 AI Engineer - Go To Market at Verizon (up to $231k) <https://www.builtinchicago.org/job/ai-engineer-go-market/11849223>"
 ]
 }
