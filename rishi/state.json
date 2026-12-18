@@ -1,15 +1,15 @@
 {
 "getro_since": {
-"jobs.8vc.com": 1797609775,
-"jobs.accel.com": 1797620228,
+"jobs.8vc.com": 1797630198,
+"jobs.accel.com": 1797630198,
 "jobs.craftventures.com": 1797597787,
 "jobs.foundrygroup.com": 1797518844,
-"jobs.generalcatalyst.com": 1797629238,
+"jobs.generalcatalyst.com": 1797630198,
 "jobs.ggvc.com": 1797599550,
 "jobs.headline.com": 1797621119,
 "jobs.hydeparkvp.com": 1797518350,
 "jobs.insightpartners.com": 1797626501,
-"jobs.khoslaventures.com": 1797609775,
+"jobs.khoslaventures.com": 1797630285,
 "jobs.lererhippeau.com": 1797603916,
 "jobs.menlovc.com": 1797610335,
 "jobs.primary.vc": 1797601590,
@@ -63,6 +63,7 @@
 "alpaca|product manager detection and surveillance": "2026-12-18",
 "alpaca|senior sales engineer": "2026-12-18",
 "alphasense|solutions engineer": "2026-12-18",
+"amazon web services|senior solutions architect aws well architected solutions innovation": "2026-12-18",
 "amazon web services|solutions architect commercial midmarket": "2026-12-18",
 "ambient ai|senior sales engineer": "2026-12-18",
 "amplemarket|solutions engineer": "2026-12-18",
@@ -1196,7 +1197,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-18T21:27:52+00:00",
+"last_run": "2026-12-18T21:43:05+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>"
@@ -6614,6 +6615,10 @@
 "indeed:in-789b18b377af8938": {
 "t": "2026-12-18"
 },
+"indeed:in-7ac6f827e7b14f7c": {
+"t": "2026-12-18",
+"tier": "ringer"
+},
 "indeed:in-7b089e5e6761732f": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -7539,6 +7544,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 OEM Sales Engineer at Markem-Imaje(China) CO. LTD (pay not listed) <https://dover.wd103.myworkdayjobs.com/Dover/job/Shanghai-Shanghai-China/OEM-Sales-Engineer_JR102848>"
+"\u2022 OEM Sales Engineer at Markem-Imaje(China) CO. LTD (pay not listed) <https://dover.wd103.myworkdayjobs.com/Dover/job/Shanghai-Shanghai-China/OEM-Sales-Engineer_JR102848>",
+"\u2022 Senior Solutions Architect, AWS Well-Architected Solutions Innovation at Amazon Web Services (up to $207k) <https://www.amazon.jobs/jobs/10571950/senior-solutions-architect-aws-wellarchitected-solutions-innovation-?cmpid=DA_INAD200785B>"
 ]
 }
