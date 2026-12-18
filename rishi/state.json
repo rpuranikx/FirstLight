@@ -62,6 +62,7 @@
 "alpaca|product manager detection and surveillance": "2026-12-18",
 "alpaca|senior sales engineer": "2026-12-18",
 "alphasense|solutions engineer": "2026-12-18",
+"amazon web services|solutions architect commercial midmarket": "2026-12-18",
 "ambient ai|senior sales engineer": "2026-12-18",
 "amplemarket|solutions engineer": "2026-12-18",
 "amplitude|senior sales engineer enterprise": "2026-12-18",
@@ -153,6 +154,7 @@
 "blue mantis|microsoft presales architect ma nh ri ct me area": "2026-12-18",
 "blue ripples technologies|presales and solutions engineer power systems and energy software": "2026-12-18",
 "bolster|solutions engineer": "2026-12-18",
+"bon secours mercy health|genesys solutions engineer work at home": "2026-12-18",
 "bonterra|ea forward deployed engineer": "2026-12-18",
 "boomi|presales solutions engineer": "2026-12-18",
 "boomi|presales solutions engineer data management": "2026-12-18",
@@ -196,6 +198,7 @@
 "chainguard|senior partner solutions architect central east professional services": "2026-12-18",
 "chamber cardio|program manager care operations": "2026-12-18",
 "chamber cardio|senior product manager platform integrations": "2026-12-18",
+"chartbeat|sales solutions consultant tubular labs": "2026-12-18",
 "check technologies|partner engineer": "2026-12-18",
 "checkly|senior sales engineer devtools ai reliability remote us east coast": "2026-12-18",
 "checkr|senior sales engineer": "2026-12-18",
@@ -216,6 +219,7 @@
 "cisco|solutions architect": "2026-12-18",
 "cisco|solutions engineer": "2026-12-18",
 "cisco|solutions engineer federal splunk remote": "2026-12-18",
+"cisco|solutions engineer splunk": "2026-12-18",
 "cisco|solutions engineer splunk remote": "2026-12-18",
 "civicplus|technical support engineer iii": "2026-12-18",
 "clarium|data integration engineer": "2026-12-18",
@@ -384,6 +388,7 @@
 "engflow|implementation engineer": "2026-12-18",
 "engflow|sales engineer": "2026-12-18",
 "engine|senior product manager applied ai": "2026-12-18",
+"entelligence|solutions architect remote": "2026-12-18",
 "eon io|solutions architect partners alliances": "2026-12-18",
 "epicor|technical presales engineer manufacturing": "2026-12-18",
 "erm|managing technical consultant project management": "2026-12-18",
@@ -489,6 +494,7 @@
 "guidepoint security|devsecops presales solutions engineer mid atlantic region remote in va md pa nc de nj or dc": "2026-12-18",
 "guidepoint security|sase implementation engineer zscaler netskope cato mid atlantic region remote est preferred": "2026-12-18",
 "guru|senior sales engineer": "2026-12-18",
+"gxo logistics|senior solutions engineer remote": "2026-12-18",
 "hammerspace|forward deployed engineer": "2026-12-18",
 "hanover insurance group|senior cgl claims technical consultant litigation": "2026-12-18",
 "happyrobot|forward deployed engineer": "2026-12-18",
@@ -874,6 +880,7 @@
 "samsara|enterprise sales engineer public sector west": "2026-12-18",
 "samsara|sales engineer mid market midwest": "2026-12-18",
 "samsara|sales engineer mid market northeast": "2026-12-18",
+"samsara|sales engineer mid market public sector": "2026-12-18",
 "samsara|sales engineer mid market tola": "2026-12-18",
 "samsara|sales engineer mid market west": "2026-12-18",
 "samsara|senior enterprise implementation consultant": "2026-12-18",
@@ -1102,6 +1109,7 @@
 "vanta|solutions engineer mid market": "2026-12-18",
 "vector|software solutions engineer": "2026-12-18",
 "veeva systems|product manager veeva qms ai": "2026-12-18",
+"veeva systems|solution consultant site solutions": "2026-12-18",
 "vega ventures|regional sales engineer north central": "2026-12-18",
 "vercel|customer support engineer": "2026-12-18",
 "verkada|channel solutions engineer": "2026-12-18",
@@ -1143,6 +1151,7 @@
 "workday|applied ai architect solution consulting": "2026-12-18",
 "workday|senior financials solutions consultant professional services": "2026-12-18",
 "workday|senior technical consultant integrations higher education nonprofit": "2026-12-18",
+"workera ai|solutions architect": "2026-12-18",
 "workera|solutions architect": "2026-12-18",
 "world wide technology|consulting solutions architect ai datacenter neocloud": "2026-12-18",
 "world wide technology|solutions architect": "2026-12-18",
@@ -1173,7 +1182,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-18T20:47:15+00:00",
+"last_run": "2026-12-18T20:57:26+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -4450,6 +4459,9 @@
 "dup": "indeed:in-4b622fdd7a147be4",
 "t": "2026-12-18"
 },
+"builtin:13777325": {
+"t": "2026-12-18"
+},
 "builtin:8485423": {
 "t": "2026-12-18",
 "tier": "stepping"
@@ -5948,6 +5960,10 @@
 "dup": "wwr:https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success",
 "t": "2026-12-18"
 },
+"greenhouse:samsara:8036863": {
+"t": "2026-12-18",
+"tier": "ringer"
+},
 "greenhouse:samsara:8148303": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -6312,6 +6328,9 @@
 "dup": "hn:50718784",
 "t": "2026-12-18"
 },
+"indeed:in-000c52edb59a43b5": {
+"t": "2026-12-18"
+},
 "indeed:in-05fd1f76d811d9ee": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -6321,6 +6340,10 @@
 "tier": "ringer"
 },
 "indeed:in-0be75f4dcdf7697d": {
+"t": "2026-12-18",
+"tier": "ringer"
+},
+"indeed:in-0cc60d47fa09d663": {
 "t": "2026-12-18",
 "tier": "ringer"
 },
@@ -6372,9 +6395,16 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-25b3b4be07d9c122": {
+"t": "2026-12-18",
+"tier": "ringer"
+},
 "indeed:in-28cf208d02506876": {
 "t": "2026-12-18",
 "tier": "stretch"
+},
+"indeed:in-2964ea614987a066": {
+"t": "2026-12-18"
 },
 "indeed:in-2974f6bba084100f": {
 "t": "2026-12-18",
@@ -6452,6 +6482,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-4df200370be5a817": {
+"t": "2026-12-18",
+"tier": "ringer"
+},
 "indeed:in-4e3f879bdb285371": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -6459,6 +6493,12 @@
 "indeed:in-4e9b0699781e64a9": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"indeed:in-4f01173bb7bb5294": {
+"t": "2026-12-18"
+},
+"indeed:in-50051bf407b86304": {
+"t": "2026-12-18"
 },
 "indeed:in-54523a3181e96e80": {
 "t": "2026-12-18",
@@ -6515,6 +6555,14 @@
 "indeed:in-774b39f5e32328ad": {
 "dup": "greenhouse:transcendinc:4556429009",
 "t": "2026-12-18"
+},
+"indeed:in-780d27ad09029a63": {
+"t": "2026-12-18",
+"tier": "ringer"
+},
+"indeed:in-7b089e5e6761732f": {
+"t": "2026-12-18",
+"tier": "ringer"
 },
 "indeed:in-7cc4146d6d88f4ff": {
 "t": "2026-12-18",
@@ -6604,6 +6652,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-ac3dde4ae12035a6": {
+"t": "2026-12-18",
+"tier": "ringer"
+},
 "indeed:in-ada81b481318b5bd": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -6653,6 +6705,14 @@
 "tier": "stretch"
 },
 "indeed:in-d3e85ba11a0a7517": {
+"t": "2026-12-18",
+"tier": "ringer"
+},
+"indeed:in-d463bb774367133e": {
+"t": "2026-12-18",
+"tier": "ringer"
+},
+"indeed:in-d598435b7b944505": {
 "t": "2026-12-18",
 "tier": "ringer"
 },
@@ -7392,5 +7452,16 @@
 "t": "2026-12-18",
 "tier": "meh"
 }
-}
+},
+"summary_buffer": [
+"\u2022 Solutions Architect, Commercial MidMarket at Amazon Web Services (up to $177k) <https://www.amazon.jobs/jobs/10631479/solutions-architect-commercial-midmarket?cmpid=DA_INAD200785B>",
+"\u2022 Genesys Solutions Engineer - Work at Home at Bon Secours Mercy Health (pay not listed) <https://careers.bsmhealth.org/us/en/job/BSMBSMUSR294020EXTERNALENUS/Genesys-Solutions-Engineer-Work-at-Home?utm_source=indeed&utm_medium=phenom-feeds>",
+"\u2022 Sales Solutions Consultant (Tubular Labs) at Chartbeat (up to $115k) <https://grnh.se/j5dpr85q7us>",
+"\u2022 Solutions Engineer - Splunk at Cisco (up to $252k) <https://careers.cisco.com/global/en/job/2031582>",
+"\u2022 Solutions Architect (Remote) at Entelligence (pay not listed) <https://entelligence.com/careers?hsCtaAttrib=183862162339>",
+"\u2022 Senior Solutions Engineer - Remote at GXO Logistics (pay not listed) <https://career41.sapsf.com/career?company=xpologisti&career_ns=job_listing&career_job_req_id=394935&lang=en_US&jobPipeline=Indeed>",
+"\u2022 Sales Engineer, Mid Market - Public Sector at Samsara (up to $144k OTE) <https://www.samsara.com/company/careers/roles/8036863?gh_jid=8036863>",
+"\u2022 Solution Consultant - Site Solutions at Veeva Systems (up to $160k) <https://veevasystems.contacthr.com/154319377>",
+"\u2022 Solutions Architect at Workera AI (pay not listed) <https://job-boards.greenhouse.io/workera/jobs/4760249005>"
+]
 }
