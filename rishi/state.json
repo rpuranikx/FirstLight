@@ -1121,6 +1121,7 @@
 "twilio|partner program manager": "2026-12-18",
 "twilio|technical support engineer 3": "2026-12-18",
 "tyler technologies|solutions consultant": "2026-12-18",
+"uforce|forward deployed engineer us": "2026-12-19",
 "ukg|senior presales value consultant": "2026-12-18",
 "ultima genomics|senior software integration engineer": "2026-12-18",
 "unframe ai|forward deployed product strategist": "2026-12-18",
@@ -1223,7 +1224,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T04:49:49+00:00",
+"last_run": "2026-12-19T05:05:07+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -4578,6 +4579,10 @@
 "t": "2026-12-19",
 "tier": "ringer"
 },
+"builtin:13794754": {
+"t": "2026-12-19",
+"tier": "stretch"
+},
 "builtin:8485423": {
 "t": "2026-12-18",
 "tier": "stepping"
@@ -7702,5 +7707,7 @@
 "tier": "meh"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Forward Deployed Engineer, US at UFORCE (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer-us/13794754>"
+]
 }
