@@ -1234,7 +1234,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T07:37:20+00:00",
+"last_run": "2026-12-19T07:52:31+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -6623,6 +6623,9 @@
 "indeed:in-351b65028a8de29d": {
 "t": "2026-12-18",
 "tier": "stepping"
+},
+"indeed:in-37121756c78370a4": {
+"t": "2026-12-19"
 },
 "indeed:in-37e1fa68da3b9f9f": {
 "t": "2026-12-19",
