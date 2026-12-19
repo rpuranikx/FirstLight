@@ -113,6 +113,7 @@
 "axon|deployment engineer ii fusus": "2026-12-18",
 "axon|sales engineer dedrone": "2026-12-18",
 "b well connected health|senior solutions sales engineer pre sales": "2026-12-18",
+"babylist|senior product manager shopping": "2026-12-19",
 "backblaze external website|solutions engineer": "2026-12-18",
 "backblaze|solutions engineer": "2026-12-18",
 "baker tilly canada|ai solutions engineer": "2026-12-18",
@@ -464,6 +465,7 @@
 "futuri media|implementation engineer topline": "2026-12-18",
 "gainsystems|solutions engineer presales": "2026-12-18",
 "gci communication|sales engineer i future opening": "2026-12-18",
+"ge aerospace|benefits product manager": "2026-12-19",
 "genea|sales engineer": "2026-12-18",
 "general legal llp|forward deployed attorney": "2026-12-18",
 "genesys|ai forward deployed engineer": "2026-12-18",
@@ -600,6 +602,7 @@
 "island|technical account manager remote us": "2026-12-18",
 "it1|senior presales engineer google": "2026-12-18",
 "jeeves|senior product manager credit": "2026-12-18",
+"jerry|senior product manager new products 0 1": "2026-12-19",
 "jfrog|solution architect new logo presales": "2026-12-18",
 "jfrog|strategic solution architect presales central": "2026-12-18",
 "jfrog|strategic solution architect presales west": "2026-12-18",
@@ -680,6 +683,7 @@
 "medme health|pharmacy program manager": "2026-12-18",
 "megazone cloud|google ai solutions architect pre sales": "2026-12-18",
 "merative|senior curam technical consultant data": "2026-12-18",
+"mercer advisors|senior product manager custodian platforms": "2026-12-19",
 "mercury|revenue strategy associate ai solutions consulting": "2026-12-18",
 "metamask|senior product manager universal kyc metamask passport": "2026-12-18",
 "metrosys|ot scada deployment engineer": "2026-12-18",
@@ -693,6 +697,7 @@
 "mimica automation|forward deployed engineer intelligent automation": "2026-12-18",
 "mimica automation|value engineer post sales": "2026-12-18",
 "mind robotics|forward deployed engineer": "2026-12-18",
+"mirantis|senior product manager ai inference infrastructure": "2026-12-19",
 "mistral ai|compute solution architect": "2026-12-18",
 "miter|pre sales solutions engineer": "2026-12-18",
 "mitratech|compliance solutions consultant": "2026-12-18",
@@ -873,6 +878,7 @@
 "reddit|senior forward deployed engineer ai enablement": "2026-12-18",
 "reddit|senior product manager ads ranking": "2026-12-18",
 "reddit|senior product manager finance technology procure to pay record to report": "2026-12-18",
+"regscale|senior product manager": "2026-12-19",
 "remarcable|solutions engineer sales": "2026-12-18",
 "rescale|customer success engineer public sector": "2026-12-18",
 "rescale|customer success engineer remote in the us": "2026-12-18",
@@ -899,6 +905,7 @@
 "rubrik|senior sales engineer italy": "2026-12-18",
 "rudderstack|solutions engineer post sales us remote west coast": "2026-12-18",
 "rula|senior forward deployed engineer applied ai": "2026-12-18",
+"rula|senior product manager provider experience": "2026-12-19",
 "runlayer|forward deployed engineer": "2026-12-18",
 "runlayer|integrations engineer": "2026-12-18",
 "runlayer|product manager learning enablement": "2026-12-18",
@@ -1097,6 +1104,7 @@
 "talon one linkedin jobs|enterprise sales engineer amer": "2026-12-18",
 "team8|charm security forward deployed ai engineer": "2026-12-18",
 "techstars|product manager engineering": "2026-12-18",
+"tekmetric|senior product manager payments": "2026-12-19",
 "teladoc health|associate technical product implementation specialist": "2026-12-18",
 "teleport|site reliability engineer forward deployed": "2026-12-18",
 "teleport|solutions engineer west coast": "2026-12-18",
@@ -1105,6 +1113,7 @@
 "temporal|senior solutions architect scale": "2026-12-18",
 "tenable|product manager hexa ai": "2026-12-18",
 "tendo|senior program manager insights program management": "2026-12-18",
+"tenna|product manager integrations": "2026-12-19",
 "tessera labs|sap technical project manager": "2026-12-18",
 "tessera labs|senior solutions architect infrastructure security compliance": "2026-12-18",
 "tessera labs|senior technical project manager enterprise modernization ai delivery": "2026-12-18",
@@ -1230,6 +1239,7 @@
 "zafran security|sales engineer majors": "2026-12-18",
 "zafran security|technical account manager": "2026-12-18",
 "zededa|sales solutions architect us": "2026-12-18",
+"zero hash|senior product manager": "2026-12-19",
 "zinier|presales solution consultant us": "2026-12-18",
 "zipdev|senior full stack product engineer forward deployed": "2026-12-18",
 "zip|enterprise solution engineer pre sales": "2026-12-18",
@@ -1239,10 +1249,20 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-19",
-"last_run": "2026-12-19T23:06:52+00:00",
+"last_run": "2026-12-19T23:22:02+00:00",
 "meh_buffer": [
 "\u2022 Vice President - GenAI & Agentic Product Manager at JPMorganChase (pay not listed) <https://www.builtinchicago.org/job/vice-president-genai-agentic-product-manager/13802733>",
-"\u2022 Receivables- Payments Product Manager - Vice President at JPMorganChase (pay not listed) <https://www.builtinchicago.org/job/receivables-payments-product-manager-vice-president/13363911>"
+"\u2022 Receivables- Payments Product Manager - Vice President at JPMorganChase (pay not listed) <https://www.builtinchicago.org/job/receivables-payments-product-manager-vice-president/13363911>",
+"\u2022 Senior Product Manager, Shopping at Babylist (up to $223k) <https://www.builtinchicago.org/job/senior-product-manager-shopping/12452804>",
+"\u2022 Benefits Product Manager at GE Aerospace (up to $155k) <https://www.builtinchicago.org/job/benefits-product-manager/13730076>",
+"\u2022 Senior Product Manager, New Products (0-1) at Jerry (up to $210k) <https://www.builtinchicago.org/job/senior-product-manager-new-products-0-1/13792155>",
+"\u2022 Senior Product Manager, Custodian Platforms at Mercer Advisors (up to $165k) <https://www.builtinchicago.org/job/senior-product-manager-custodian-platforms/13796446>",
+"\u2022 Senior Product Manager, AI Inference Infrastructure at Mirantis (pay not listed) <https://www.builtinchicago.org/job/senior-product-manager-ai-inference-infrastructure/13782332>",
+"\u2022 Senior Product Manager at RegScale (pay not listed) <https://www.builtinchicago.org/job/senior-product-manager/13775958>",
+"\u2022 Sr. Product Manager - Provider Experience at Rula (up to $221k) <https://www.builtinchicago.org/job/sr-product-manager-provider-experience/13632809>",
+"\u2022 Senior Product Manager, Payments at Tekmetric (pay not listed) <https://www.builtinchicago.org/job/senior-product-manager-payments/13783786>",
+"\u2022 Product Manager, Integrations at Tenna (pay not listed) <https://www.builtinchicago.org/job/product-manager-integrations/13714510>",
+"\u2022 Senior Product Manager at Zero Hash (pay not listed) <https://www.builtinchicago.org/job/senior-product-manager/13791605>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -3325,6 +3345,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"builtin:12452804": {
+"t": "2026-12-19",
+"tier": "meh"
+},
 "builtin:12454115": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -4354,6 +4378,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"builtin:13632809": {
+"t": "2026-12-19",
+"tier": "meh"
+},
 "builtin:13653008": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -4475,6 +4503,10 @@
 "t": "2026-12-18",
 "tier": "meh"
 },
+"builtin:13714510": {
+"t": "2026-12-19",
+"tier": "meh"
+},
 "builtin:13715967": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -4513,6 +4545,10 @@
 },
 "builtin:13727836": {
 "t": "2026-12-18",
+"tier": "meh"
+},
+"builtin:13730076": {
+"t": "2026-12-19",
 "tier": "meh"
 },
 "builtin:13733292": {
@@ -4591,6 +4627,10 @@
 "t": "2026-12-18",
 "tier": "stepping"
 },
+"builtin:13775958": {
+"t": "2026-12-19",
+"tier": "meh"
+},
 "builtin:13776843": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -4601,6 +4641,19 @@
 },
 "builtin:13777325": {
 "t": "2026-12-18"
+},
+"builtin:13782332": {
+"t": "2026-12-19",
+"tier": "meh"
+},
+"builtin:13783785": {
+"drop": "asks 7+ years",
+"t": "2026-12-19",
+"tier": null
+},
+"builtin:13783786": {
+"t": "2026-12-19",
+"tier": "meh"
 },
 "builtin:13784419": {
 "t": "2026-12-18",
@@ -4614,6 +4667,11 @@
 "t": "2026-12-19",
 "tier": "ringer"
 },
+"builtin:13786562": {
+"drop": "asks 6+ years",
+"t": "2026-12-19",
+"tier": null
+},
 "builtin:13788766": {
 "t": "2026-12-19",
 "tier": "meh"
@@ -4622,9 +4680,17 @@
 "t": "2026-12-19",
 "tier": "stretch"
 },
+"builtin:13791605": {
+"t": "2026-12-19",
+"tier": "meh"
+},
 "builtin:13792118": {
 "t": "2026-12-19",
 "tier": "ringer"
+},
+"builtin:13792155": {
+"t": "2026-12-19",
+"tier": "meh"
 },
 "builtin:13792412": {
 "drop": "asks 6+ years",
@@ -4638,6 +4704,11 @@
 "t": "2026-12-19",
 "tier": "meh"
 },
+"builtin:13793249": {
+"drop": "asks 10+ years",
+"t": "2026-12-19",
+"tier": null
+},
 "builtin:13793387": {
 "t": "2026-12-19"
 },
@@ -4645,12 +4716,21 @@
 "t": "2026-12-19",
 "tier": "ringer"
 },
+"builtin:13794682": {
+"drop": "asks 8+ years",
+"t": "2026-12-19",
+"tier": null
+},
 "builtin:13794754": {
 "t": "2026-12-19",
 "tier": "stretch"
 },
 "builtin:13795449": {
 "t": "2026-12-19"
+},
+"builtin:13796446": {
+"t": "2026-12-19",
+"tier": "meh"
 },
 "builtin:13797225": {
 "t": "2026-12-19"
