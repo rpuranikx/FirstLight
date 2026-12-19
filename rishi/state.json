@@ -42,6 +42,7 @@
 "adyen|implementation engineer": "2026-12-18",
 "aevius labs|solutions architect life sciences": "2026-12-18",
 "afresh technologies|product manager": "2026-12-18",
+"agileengine|cloud security product manager id70119": "2026-12-19",
 "ahead|senior technical consultant cloud network": "2026-12-18",
 "ahead|senior technical consultant cloud security": "2026-12-18",
 "ahead|senior technical consultant data analytics": "2026-12-18",
@@ -1213,12 +1214,13 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T01:47:19+00:00",
+"last_run": "2026-12-19T02:02:34+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
 "\u2022 Sr. Program Manager, AI and Support Experience Operations at Chime (up to $180k) <https://boards.greenhouse.io/chime/jobs/8993859002?gh_jid=8993859002>",
-"\u2022 Executive Assistant/Program Manager at Socure (up to $130k) <https://jobs.ashbyhq.com/socure/a58029a4-786f-4ae8-a3c5-632631f68e35>"
+"\u2022 Executive Assistant/Program Manager at Socure (up to $130k) <https://jobs.ashbyhq.com/socure/a58029a4-786f-4ae8-a3c5-632631f68e35>",
+"\u2022 Cloud Security Product Manager ID70119 at AgileEngine (pay not listed) <https://www.builtinchicago.org/job/cloud-security-product-manager-id70119/13788766>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -4528,6 +4530,10 @@
 "builtin:13785182": {
 "t": "2026-12-19",
 "tier": "ringer"
+},
+"builtin:13788766": {
+"t": "2026-12-19",
+"tier": "meh"
 },
 "builtin:8485423": {
 "t": "2026-12-18",
