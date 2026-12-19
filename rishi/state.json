@@ -392,6 +392,7 @@
 "elmington|ft sales engineer": "2026-12-18",
 "emi labs|implementation engineer": "2026-12-18",
 "empirical security|forward deployed data scientist": "2026-12-18",
+"endor labs|solutions architect central": "2026-12-19",
 "endor labs|solutions architect west": "2026-12-18",
 "energy vault|senior software engineer applied ai": "2026-12-18",
 "enersys|bess solutions engineer": "2026-12-18",
@@ -710,6 +711,7 @@
 "myriad360|senior client solution architect presales illinois remote": "2026-12-18",
 "myriad360|senior security solution architect presales remote": "2026-12-18",
 "n8n|forward deployed engineer us east coast": "2026-12-18",
+"n8n|senior solutions engineer east coast central remote": "2026-12-19",
 "n8n|senior solutions engineer west coast remote": "2026-12-18",
 "narmi|senior sales engineer commercial banking": "2026-12-18",
 "nash|forward deployed engineer": "2026-12-18",
@@ -1227,7 +1229,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T06:06:03+00:00",
+"last_run": "2026-12-19T06:21:08+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -6831,6 +6833,10 @@
 "t": "2026-12-18",
 "tier": "stretch"
 },
+"indeed:in-907311d8104a55ca": {
+"t": "2026-12-19",
+"tier": "ringer"
+},
 "indeed:in-93191d36d05fd743": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -6956,6 +6962,10 @@
 },
 "indeed:in-cd904c31a5f8d638": {
 "t": "2026-12-18",
+"tier": "ringer"
+},
+"indeed:in-cea587f9507597b2": {
+"t": "2026-12-19",
 "tier": "ringer"
 },
 "indeed:in-cf997ca4955bcfc8": {
@@ -7741,6 +7751,8 @@
 "\u2022 Forward Deployed Engineer, US at UFORCE (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer-us/13794754>",
 "\u2022 Forward Deployed Creative Designer at Hightouch (up to $180k) <https://www.builtinchicago.org/job/forward-deployed-creative-designer-ads/11550712>",
 "\u2022 Solution Engineer at Lumen (up to $148k) <https://careers.lumen.com/careers/job/1133916866746>",
-"\u2022 Solutions Consultant, Post Sales at VisibleThread (up to $130k) <https://apply.workable.com/j/1B8168154E>"
+"\u2022 Solutions Consultant, Post Sales at VisibleThread (up to $130k) <https://apply.workable.com/j/1B8168154E>",
+"\u2022 Solutions Architect - Central at Endor Labs (up to $250k) <https://grnh.se/xrkaa5c75us>",
+"\u2022 Senior Solutions Engineer | East Coast/Central - Remote at n8n (up to $295k) <https://jobs.ashbyhq.com/n8n/53da0231-00c9-4aae-80e3-16d3a93c3381?utm_source=3ZqYBLJ41R>"
 ]
 }
