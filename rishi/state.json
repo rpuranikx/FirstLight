@@ -334,6 +334,7 @@
 "databricks|delivery solutions architect oil gas": "2026-12-18",
 "databricks|forward deployed engineer": "2026-12-18",
 "databricks|forward deployed engineer fde": "2026-12-18",
+"databricks|forward deployed product manager": "2026-12-19",
 "databricks|senior forward deployed engineer industries": "2026-12-18",
 "databricks|senior forward deployed engineer public sector": "2026-12-18",
 "databricks|senior solutions architect": "2026-12-18",
@@ -1218,7 +1219,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T03:33:59+00:00",
+"last_run": "2026-12-19T03:49:06+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -3224,6 +3225,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"builtin:12433009": {
+"t": "2026-12-19",
+"tier": "stretch"
+},
 "builtin:12435604": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -4547,6 +4552,14 @@
 "builtin:13792118": {
 "t": "2026-12-19",
 "tier": "ringer"
+},
+"builtin:13792412": {
+"drop": "asks 6+ years",
+"t": "2026-12-19",
+"tier": null
+},
+"builtin:13792613": {
+"t": "2026-12-19"
 },
 "builtin:8485423": {
 "t": "2026-12-18",
@@ -7672,6 +7685,7 @@
 "\u2022 Sage HCM Implementation & Support Senior Consultant at Baker Tilly Canada (up to $158k) <https://bakertilly.wd5.myworkdayjobs.com/BTCareers/job/USA-IL-Remote/Sage-HCM-Implementation---Support-Senior-Consultant_JR109498>",
 "\u2022 Sales Engineer-KB at Uniti (pay not listed) <https://jobs.dayforcehcm.com/en-US/uniti/CANDIDATEPORTAL/jobs/36094>",
 "\u2022 Senior Agentic AI Engineer at Verizon (up to $194k) <https://www.builtinchicago.org/job/senior-agentic-ai-engineer/13790614>",
-"\u2022 Presales Consultant at SAI360 (up to $135k) <https://www.builtinchicago.org/job/presales-consultant/13792118>"
+"\u2022 Presales Consultant at SAI360 (up to $135k) <https://www.builtinchicago.org/job/presales-consultant/13792118>",
+"\u2022 Forward Deployed Product Manager at Databricks (up to $224k) <https://www.builtinchicago.org/job/strategy-execution-manager-product-lead/12433009>"
 ]
 }
