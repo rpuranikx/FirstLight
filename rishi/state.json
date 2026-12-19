@@ -1236,7 +1236,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T11:56:38+00:00",
+"last_run": "2026-12-19T12:11:47+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -2623,6 +2623,11 @@
 "builtin:10045612": {
 "t": "2026-12-18"
 },
+"builtin:10088794": {
+"drop": "listing expired 2026-08-12",
+"t": "2026-12-19",
+"tier": null
+},
 "builtin:10184833": {
 "t": "2026-12-18",
 "tier": "stepping"
@@ -2630,6 +2635,9 @@
 "builtin:10297686": {
 "t": "2026-12-18",
 "tier": "stepping"
+},
+"builtin:10317893": {
+"t": "2026-12-19"
 },
 "builtin:10386679": {
 "dup": "builtin:13520656",
@@ -3004,6 +3012,11 @@
 "t": "2026-12-18",
 "tier": "stepping"
 },
+"builtin:12069629": {
+"drop": "listing expired 2026-12-04",
+"t": "2026-12-19",
+"tier": null
+},
 "builtin:12072086": {
 "t": "2026-12-18",
 "tier": "stepping"
@@ -3056,6 +3069,11 @@
 "builtin:12155001": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"builtin:12155015": {
+"drop": "listing expired 2026-12-10",
+"t": "2026-12-19",
+"tier": null
 },
 "builtin:12171094": {
 "t": "2026-12-18",
@@ -4632,6 +4650,11 @@
 },
 "builtin:13797225": {
 "t": "2026-12-19"
+},
+"builtin:13800662": {
+"drop": "asks 10+ years",
+"t": "2026-12-19",
+"tier": null
 },
 "builtin:8485423": {
 "t": "2026-12-18",
