@@ -711,6 +711,7 @@
 "n8n|senior solutions engineer west coast remote": "2026-12-18",
 "narmi|senior sales engineer commercial banking": "2026-12-18",
 "nash|forward deployed engineer": "2026-12-18",
+"natera|forward deployed ai solutions engineer": "2026-12-19",
 "navistar|aem solutions architect": "2026-12-18",
 "navitus health solutions|financial erp oracle functional solutions architect": "2026-12-18",
 "nearmap|forward deployed engineer": "2026-12-18",
@@ -1050,6 +1051,7 @@
 "stripe|solutions architect enterprise pre sales": "2026-12-18",
 "stripe|specialist solutions architect billing": "2026-12-18",
 "stripe|specialist solutions architect money management": "2026-12-18",
+"stripe|specialist solutions architect payments ocs": "2026-12-19",
 "stripe|specialist solutions architect tax": "2026-12-18",
 "stripe|technical solutions engineer": "2026-12-18",
 "stryker|senior implementation engineer remote": "2026-12-18",
@@ -1221,7 +1223,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T04:34:46+00:00",
+"last_run": "2026-12-19T04:49:49+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -4572,6 +4574,10 @@
 "builtin:13793387": {
 "t": "2026-12-19"
 },
+"builtin:13793994": {
+"t": "2026-12-19",
+"tier": "ringer"
+},
 "builtin:8485423": {
 "t": "2026-12-18",
 "tier": "stepping"
@@ -6881,6 +6887,10 @@
 "dup": "greenhouse:gitlab:8943104002",
 "t": "2026-12-18"
 },
+"indeed:in-bb398e962d0abdc4": {
+"t": "2026-12-19",
+"tier": "ringer"
+},
 "indeed:in-bbc5104587c37871": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -7692,15 +7702,5 @@
 "tier": "meh"
 }
 },
-"summary_buffer": [
-"\u2022 AI Solutions Engineer at Amentum (up to $192k) <https://www.builtinchicago.org/job/ai-solutions-engineer/13785182>",
-"\u2022 Solutions Engineer at LogicGate (up to $170k) <https://www.builtinchicago.org/job/solutions-engineer/13784885>",
-"\u2022 Forward-Deployed Engineer, AI & Automation at Solventum (up to $224k) <https://healthcare.wd1.myworkdayjobs.com/Search/job/Remote-United-States/Forward-Deployed-Engineer--AI---Automation_R01135992>",
-"\u2022 Technical Sales Engineer- Hyperscaler at Molex (up to $180k) <https://ars2.equest.com/?response_id=b5f1cb8c23cb582546f4e1aea9ae77a6>",
-"\u2022 Sage HCM Implementation & Support Senior Consultant at Baker Tilly Canada (up to $158k) <https://bakertilly.wd5.myworkdayjobs.com/BTCareers/job/USA-IL-Remote/Sage-HCM-Implementation---Support-Senior-Consultant_JR109498>",
-"\u2022 Sales Engineer-KB at Uniti (pay not listed) <https://jobs.dayforcehcm.com/en-US/uniti/CANDIDATEPORTAL/jobs/36094>",
-"\u2022 Senior Agentic AI Engineer at Verizon (up to $194k) <https://www.builtinchicago.org/job/senior-agentic-ai-engineer/13790614>",
-"\u2022 Presales Consultant at SAI360 (up to $135k) <https://www.builtinchicago.org/job/presales-consultant/13792118>",
-"\u2022 Forward Deployed Product Manager at Databricks (up to $224k) <https://www.builtinchicago.org/job/strategy-execution-manager-product-lead/12433009>"
-]
+"summary_buffer": []
 }
