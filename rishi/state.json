@@ -535,6 +535,7 @@
 "highmark health|product manager": "2026-12-18",
 "highmark health|product manager medicare shopping and enrollment": "2026-12-18",
 "highmark health|product manager provider administration": "2026-12-18",
+"hightouch|forward deployed creative designer": "2026-12-19",
 "hilbert|solutions architect sales nam": "2026-12-18",
 "hippocractic ai|deployment strategist": "2026-12-18",
 "hippocractic ai|deployment strategist payors": "2026-12-18",
@@ -1224,7 +1225,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T05:35:34+00:00",
+"last_run": "2026-12-19T05:50:42+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -2774,6 +2775,10 @@
 "builtin:11550392": {
 "dup": "ashby:freshpaint:7560ce21-df4d-41e3-b2cf-81e8dfa8c6ae",
 "t": "2026-12-18"
+},
+"builtin:11550712": {
+"t": "2026-12-19",
+"tier": "stretch"
 },
 "builtin:11562331": {
 "t": "2026-12-18",
@@ -7711,6 +7716,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Forward Deployed Engineer, US at UFORCE (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer-us/13794754>"
+"\u2022 Forward Deployed Engineer, US at UFORCE (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer-us/13794754>",
+"\u2022 Forward Deployed Creative Designer at Hightouch (up to $180k) <https://www.builtinchicago.org/job/forward-deployed-creative-designer-ads/11550712>"
 ]
 }
