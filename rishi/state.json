@@ -649,6 +649,7 @@
 "logicgate|solutions engineer": "2026-12-19",
 "loop|enterprise solution consultant": "2026-12-18",
 "loyalty juggernaut|senior presales consultant": "2026-12-18",
+"lumen|solution engineer": "2026-12-19",
 "lumin digital|senior software implementation engineer": "2026-12-18",
 "lumin digital|senior software implementation engineer phase 1": "2026-12-18",
 "luminary|senior product manager wealth planning": "2026-12-18",
@@ -1157,6 +1158,7 @@
 "vertex|forward deployed engineer": "2026-12-18",
 "vetcove|senior product manager": "2026-12-18",
 "vikingcloud|sales engineer": "2026-12-18",
+"visiblethread|solutions consultant post sales": "2026-12-19",
 "visionary integration professionals|forward deployment engineer ai agentic solutions": "2026-12-18",
 "vista consulting group|consultant technical program manager": "2026-12-18",
 "vitaledge technologies|ai services deployment engineer": "2026-12-18",
@@ -1225,7 +1227,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T05:50:42+00:00",
+"last_run": "2026-12-19T06:06:03+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -6492,6 +6494,9 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-0e7c7a2b53f2dd9d": {
+"t": "2026-12-19"
+},
 "indeed:in-0fa54cd81cff7eab": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -6503,6 +6508,9 @@
 "indeed:in-1695ae1ec3bdbe3c": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"indeed:in-1792e12843ccb4a2": {
+"t": "2026-12-19"
 },
 "indeed:in-17f7cf90f6a6007b": {
 "t": "2026-12-18",
@@ -6633,6 +6641,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-47dee3684b8d7241": {
+"t": "2026-12-19",
+"tier": "ringer"
+},
 "indeed:in-498c7364183f77d9": {
 "t": "2026-12-18",
 "tier": "stretch"
@@ -6674,6 +6686,9 @@
 },
 "indeed:in-50051bf407b86304": {
 "t": "2026-12-18"
+},
+"indeed:in-524d2564f4a71391": {
+"t": "2026-12-19"
 },
 "indeed:in-54523a3181e96e80": {
 "t": "2026-12-18",
@@ -6788,6 +6803,10 @@
 "t": "2026-12-18",
 "tier": "stretch"
 },
+"indeed:in-85cac8910d68e339": {
+"t": "2026-12-19",
+"tier": "ringer"
+},
 "indeed:in-880093677a4dad7c": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -6827,6 +6846,9 @@
 "indeed:in-97611dde8eeede27": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"indeed:in-979ff32a7f4b173e": {
+"t": "2026-12-19"
 },
 "indeed:in-99b988cd571cad84": {
 "t": "2026-12-18",
@@ -7717,6 +7739,8 @@
 },
 "summary_buffer": [
 "\u2022 Forward Deployed Engineer, US at UFORCE (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer-us/13794754>",
-"\u2022 Forward Deployed Creative Designer at Hightouch (up to $180k) <https://www.builtinchicago.org/job/forward-deployed-creative-designer-ads/11550712>"
+"\u2022 Forward Deployed Creative Designer at Hightouch (up to $180k) <https://www.builtinchicago.org/job/forward-deployed-creative-designer-ads/11550712>",
+"\u2022 Solution Engineer at Lumen (up to $148k) <https://careers.lumen.com/careers/job/1133916866746>",
+"\u2022 Solutions Consultant, Post Sales at VisibleThread (up to $130k) <https://apply.workable.com/j/1B8168154E>"
 ]
 }
