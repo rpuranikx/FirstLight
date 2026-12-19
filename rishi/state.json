@@ -888,6 +888,7 @@
 "runlayer|integrations engineer": "2026-12-18",
 "runlayer|product manager learning enablement": "2026-12-18",
 "rwazi|forward deployed engineer": "2026-12-18",
+"sai360|presales consultant": "2026-12-19",
 "saia|strategic product manager canada": "2026-12-18",
 "sailpoint|product manager platform": "2026-12-18",
 "sailpoint|senior solutions consultant": "2026-12-18",
@@ -1217,7 +1218,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T03:18:47+00:00",
+"last_run": "2026-12-19T03:33:59+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -4543,6 +4544,10 @@
 "t": "2026-12-19",
 "tier": "stretch"
 },
+"builtin:13792118": {
+"t": "2026-12-19",
+"tier": "ringer"
+},
 "builtin:8485423": {
 "t": "2026-12-18",
 "tier": "stepping"
@@ -7666,6 +7671,7 @@
 "\u2022 Technical Sales Engineer- Hyperscaler at Molex (up to $180k) <https://ars2.equest.com/?response_id=b5f1cb8c23cb582546f4e1aea9ae77a6>",
 "\u2022 Sage HCM Implementation & Support Senior Consultant at Baker Tilly Canada (up to $158k) <https://bakertilly.wd5.myworkdayjobs.com/BTCareers/job/USA-IL-Remote/Sage-HCM-Implementation---Support-Senior-Consultant_JR109498>",
 "\u2022 Sales Engineer-KB at Uniti (pay not listed) <https://jobs.dayforcehcm.com/en-US/uniti/CANDIDATEPORTAL/jobs/36094>",
-"\u2022 Senior Agentic AI Engineer at Verizon (up to $194k) <https://www.builtinchicago.org/job/senior-agentic-ai-engineer/13790614>"
+"\u2022 Senior Agentic AI Engineer at Verizon (up to $194k) <https://www.builtinchicago.org/job/senior-agentic-ai-engineer/13790614>",
+"\u2022 Presales Consultant at SAI360 (up to $135k) <https://www.builtinchicago.org/job/presales-consultant/13792118>"
 ]
 }
