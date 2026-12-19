@@ -4,12 +4,12 @@
 "jobs.accel.com": 1797678330,
 "jobs.craftventures.com": 1797597787,
 "jobs.foundrygroup.com": 1797518844,
-"jobs.generalcatalyst.com": 1797678927,
+"jobs.generalcatalyst.com": 1797680909,
 "jobs.ggvc.com": 1797677646,
 "jobs.headline.com": 1797678372,
-"jobs.hydeparkvp.com": 1797518350,
-"jobs.insightpartners.com": 1797630062,
-"jobs.khoslaventures.com": 1797678806,
+"jobs.hydeparkvp.com": 1797680103,
+"jobs.insightpartners.com": 1797680909,
+"jobs.khoslaventures.com": 1797680608,
 "jobs.lererhippeau.com": 1797674352,
 "jobs.menlovc.com": 1797679442,
 "jobs.primary.vc": 1797601590,
@@ -1236,7 +1236,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T11:41:28+00:00",
+"last_run": "2026-12-19T11:56:38+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -3007,6 +3007,11 @@
 "builtin:12072086": {
 "t": "2026-12-18",
 "tier": "stepping"
+},
+"builtin:12077972": {
+"drop": "listing expired 2026-12-04",
+"t": "2026-12-19",
+"tier": null
 },
 "builtin:12083764": {
 "t": "2026-12-18",
