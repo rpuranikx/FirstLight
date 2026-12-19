@@ -66,6 +66,7 @@
 "amazon web services|senior solutions architect aws well architected solutions innovation": "2026-12-18",
 "amazon web services|solutions architect commercial midmarket": "2026-12-18",
 "ambient ai|senior sales engineer": "2026-12-18",
+"amentum|ai solutions engineer": "2026-12-19",
 "amplemarket|solutions engineer": "2026-12-18",
 "amplitude|senior sales engineer enterprise": "2026-12-18",
 "andromeda andromeda ai|deployment engineer": "2026-12-18",
@@ -640,6 +641,7 @@
 "liquibase|sales engineer remote us based": "2026-12-18",
 "littlebird ai|applied ai engineer agent intelligence retrieval": "2026-12-18",
 "localstack|solutions engineer": "2026-12-18",
+"logicgate|solutions engineer": "2026-12-19",
 "loop|enterprise solution consultant": "2026-12-18",
 "loyalty juggernaut|senior presales consultant": "2026-12-18",
 "lumin digital|senior software implementation engineer": "2026-12-18",
@@ -1208,7 +1210,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T00:00:35+00:00",
+"last_run": "2026-12-19T00:16:09+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -4516,6 +4518,14 @@
 "t": "2026-12-18",
 "tier": "stepping"
 },
+"builtin:13784885": {
+"t": "2026-12-19",
+"tier": "ringer"
+},
+"builtin:13785182": {
+"t": "2026-12-19",
+"tier": "ringer"
+},
 "builtin:8485423": {
 "t": "2026-12-18",
 "tier": "stepping"
@@ -7609,5 +7619,8 @@
 "tier": "meh"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 AI Solutions Engineer at Amentum (up to $192k) <https://www.builtinchicago.org/job/ai-solutions-engineer/13785182>",
+"\u2022 Solutions Engineer at LogicGate (up to $170k) <https://www.builtinchicago.org/job/solutions-engineer/13784885>"
+]
 }
