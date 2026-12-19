@@ -181,6 +181,7 @@
 "bretton ai|solutions engineer": "2026-12-18",
 "broadcom|senior mainframe technical consultant": "2026-12-18",
 "bryant park consulting|solutions architect remote": "2026-12-18",
+"buynomics|sales engineer m f d": "2026-12-19",
 "cambium learning group|senior implementation security engineer": "2026-12-18",
 "camunda|ai process forward deployed engineer": "2026-12-18",
 "camunda|forward deployed engineer": "2026-12-18",
@@ -410,6 +411,7 @@
 "eve|forward deployed engineer": "2026-12-18",
 "eve|integrations engineer": "2026-12-18",
 "eve|solutions engineer": "2026-12-18",
+"extreme networks|pre sales engineer enterprise remote ne": "2026-12-19",
 "fabric|technical solutions engineer": "2026-12-18",
 "factory|solutions engineer enterprise central": "2026-12-18",
 "fansapi|technical support engineer laravel php": "2026-12-18",
@@ -932,6 +934,7 @@
 "seatgeek|senior product manager": "2026-12-18",
 "second front systems|customer support engineer": "2026-12-18",
 "second front systems|solutions engineer": "2026-12-18",
+"sectigo|sales engineer": "2026-12-19",
 "seeq|senior solutions consultant mining metals": "2026-12-18",
 "seeq|senior solutions consultant oil gas": "2026-12-18",
 "seezo|sales engineer": "2026-12-18",
@@ -1026,6 +1029,7 @@
 "sonrai security|sales engineer": "2026-12-18",
 "sora union|forward deployed engineer for sora union": "2026-12-18",
 "sovos|associate sales engineer": "2026-12-18",
+"sparetech gmbh|product manager forward deployed ai": "2026-12-19",
 "sparetech|product manager forward deployed ai": "2026-12-18",
 "specterops|sales engineer bloodhound enterprise north central u s": "2026-12-18",
 "specterops|sales engineer federal": "2026-12-18",
@@ -1230,7 +1234,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-18",
-"last_run": "2026-12-19T06:36:18+00:00",
+"last_run": "2026-12-19T06:51:34+00:00",
 "meh_buffer": [
 "\u2022 Solutions Engineer at Heartflow (up to $120k) <https://grnh.se/cxlkwj0p4us>",
 "\u2022 Technical Support Engineer 3 at Twilio (pay not listed) <https://job-boards.greenhouse.io/twilio/jobs/8484656>",
@@ -6703,6 +6707,10 @@
 "indeed:in-50051bf407b86304": {
 "t": "2026-12-18"
 },
+"indeed:in-5079f6f9fcd9074f": {
+"t": "2026-12-19",
+"tier": "ringer"
+},
 "indeed:in-524d2564f4a71391": {
 "t": "2026-12-19"
 },
@@ -6894,9 +6902,17 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-a2c26b77ba6229e4": {
+"t": "2026-12-19",
+"tier": "ringer"
+},
 "indeed:in-a5e8b510f7ef2576": {
 "t": "2026-12-18",
 "tier": "stretch"
+},
+"indeed:in-a98d10e5dedc9fa1": {
+"t": "2026-12-19",
+"tier": "ringer"
 },
 "indeed:in-a99dde701bd67721": {
 "t": "2026-12-18",
@@ -7024,6 +7040,10 @@
 "indeed:in-db4ac19ecdad96c0": {
 "t": "2026-12-19",
 "tier": "ringer"
+},
+"indeed:in-dbf7c9c89db44552": {
+"t": "2026-12-19",
+"tier": "stretch"
 },
 "indeed:in-dd4e388d4497e3d6": {
 "t": "2026-12-18",
@@ -7765,13 +7785,5 @@
 "tier": "meh"
 }
 },
-"summary_buffer": [
-"\u2022 Forward Deployed Engineer, US at UFORCE (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer-us/13794754>",
-"\u2022 Forward Deployed Creative Designer at Hightouch (up to $180k) <https://www.builtinchicago.org/job/forward-deployed-creative-designer-ads/11550712>",
-"\u2022 Solution Engineer at Lumen (up to $148k) <https://careers.lumen.com/careers/job/1133916866746>",
-"\u2022 Solutions Consultant, Post Sales at VisibleThread (up to $130k) <https://apply.workable.com/j/1B8168154E>",
-"\u2022 Solutions Architect - Central at Endor Labs (up to $250k) <https://grnh.se/xrkaa5c75us>",
-"\u2022 Senior Solutions Engineer | East Coast/Central - Remote at n8n (up to $295k) <https://jobs.ashbyhq.com/n8n/53da0231-00c9-4aae-80e3-16d3a93c3381?utm_source=3ZqYBLJ41R>",
-"\u2022 Data Engineer \u2014 Forward Deployed at Modus Create (pay not listed) <https://grnh.se/resmhx1n3us>"
-]
+"summary_buffer": []
 }
