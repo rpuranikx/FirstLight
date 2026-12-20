@@ -746,6 +746,7 @@
 "nerdio|enterprise sales engineer west": "2026-12-18",
 "netbox labs|senior product manager netbox core": "2026-12-18",
 "netbox labs|solutions engineer": "2026-12-18",
+"netcom|sales engineer enterprise connectivity networking": "2026-12-20",
 "netwrix corporation|senior solutions engineer est or cst time zone": "2026-12-18",
 "nexcess|cloud implementation engineer ii": "2026-12-18",
 "nice|solution engineer": "2026-12-18",
@@ -1258,7 +1259,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-20",
-"last_run": "2026-12-20T21:08:31+00:00",
+"last_run": "2026-12-20T21:23:58+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -6681,6 +6682,10 @@
 "indeed:in-000c52edb59a43b5": {
 "t": "2026-12-18"
 },
+"indeed:in-02568a659565676a": {
+"t": "2026-12-20",
+"tier": "ringer"
+},
 "indeed:in-05fd1f76d811d9ee": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -7099,6 +7104,9 @@
 "indeed:in-94621dba30b6852a": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"indeed:in-972faee80becaf93": {
+"t": "2026-12-20"
 },
 "indeed:in-97611dde8eeede27": {
 "t": "2026-12-18",
@@ -8028,5 +8036,7 @@
 "tier": "meh"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Sales Engineer - Enterprise Connectivity & Networking at NETCOM (up to $150k) <https://www.indeed.com/viewjob?jk=02568a659565676a>"
+]
 }
