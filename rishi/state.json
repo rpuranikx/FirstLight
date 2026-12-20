@@ -473,6 +473,7 @@
 "gci communication|sales engineer i future opening": "2026-12-18",
 "ge aerospace|benefits product manager": "2026-12-19",
 "genea|sales engineer": "2026-12-18",
+"general dynamics information technology|ai engineer mid": "2026-12-20",
 "general legal llp|forward deployed attorney": "2026-12-18",
 "genesys|ai forward deployed engineer": "2026-12-18",
 "gigawatt|sales engineer": "2026-12-18",
@@ -693,6 +694,7 @@
 "mercury|revenue strategy associate ai solutions consulting": "2026-12-18",
 "metamask|senior product manager universal kyc metamask passport": "2026-12-18",
 "metrosys|ot scada deployment engineer": "2026-12-18",
+"microsoft|solution engineer cloud ai applications": "2026-12-20",
 "midstream health|applied ai researcher": "2026-12-18",
 "midstream health|applied ai solutions architect": "2026-12-18",
 "midstream health|forward deployed new vertical product manager": "2026-12-18",
@@ -1173,6 +1175,7 @@
 "vanta|senior ai engineer": "2026-12-18",
 "vanta|senior solutions engineer enterprise": "2026-12-18",
 "vanta|solutions engineer mid market": "2026-12-18",
+"vcluster|people engineer ai engineer for hr": "2026-12-20",
 "vector|software solutions engineer": "2026-12-18",
 "veeva systems|product manager veeva qms ai": "2026-12-18",
 "veeva systems|solution consultant site solutions": "2026-12-18",
@@ -1255,7 +1258,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-20",
-"last_run": "2026-12-20T14:22:15+00:00",
+"last_run": "2026-12-20T14:37:33+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -4598,6 +4601,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"builtin:13748640": {
+"t": "2026-12-20",
+"tier": "stretch"
+},
 "builtin:13748645": {
 "dup": "indeed:in-ab9e6f29e32e77c6",
 "t": "2026-12-18"
@@ -4632,6 +4639,10 @@
 },
 "builtin:13765791": {
 "t": "2026-12-18",
+"tier": "ringer"
+},
+"builtin:13766818": {
+"t": "2026-12-20",
 "tier": "ringer"
 },
 "builtin:13766894": {
@@ -4738,6 +4749,10 @@
 "builtin:13793994": {
 "t": "2026-12-19",
 "tier": "ringer"
+},
+"builtin:13794629": {
+"t": "2026-12-20",
+"tier": "stretch"
 },
 "builtin:13794682": {
 "drop": "asks 8+ years",
@@ -8013,15 +8028,5 @@
 "tier": "meh"
 }
 },
-"summary_buffer": [
-"\u2022 Solution Architect, Security at Coates Group (up to $184k) <https://jobs.lever.co/coatesgroup/91cbbd9e-6cff-4dde-915c-30c87ba99f1c?lever-source=Indeed>",
-"\u2022 Solutions Architect - Financial Services & Insurance at Databricks (up to $241k) <https://grnh.se/ejxq5kq22us>",
-"\u2022 Applied AI/ML Senior Associate at JPMorganChase (pay not listed) <https://www.builtinchicago.org/job/applied-ai-ml-senior-associate/13802555>",
-"\u2022 Solutions Architect - Communications, Media, Entertainment and Games at Databricks (up to $209k) <https://grnh.se/b5lhlirl2us>",
-"\u2022 Forward Deployed Engineer - Inventory Control Tower at Chooch AI (up to $150k) <https://www.builtinchicago.org/job/forward-deployed-engineer-inventory-control-tower/13805007>",
-"\u2022 Growth Solutions Architect (Remote) at Bryant Park Consulting (up to $180k) <https://grnh.se/x6x1mxp34us>",
-"\u2022 Solution Engineer (Third Shift) at Appian (up to $125k) <https://grnh.se/5wppupsg1us>",
-"\u2022 Solutions Engineer (North East) at Cyberhaven (up to $140k) <https://jobs.ashbyhq.com/Cyberhaven/a29457f1-12dc-40a0-b720-c609eab687aa?utm_source=akYqWrwYjP>",
-"\u2022 Senior Sales Engineer at ECI Software Solutions (pay not listed) <https://apply.clearcompany.com/ecisolutions?jobId=ffa66b6e-7f8a-4abf-46ea-c123bffd86be&source=JB-1014>"
-]
+"summary_buffer": []
 }
