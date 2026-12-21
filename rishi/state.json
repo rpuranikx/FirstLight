@@ -9,7 +9,7 @@
 "jobs.headline.com": 1797684447,
 "jobs.hydeparkvp.com": 1797680103,
 "jobs.insightpartners.com": 1797763883,
-"jobs.khoslaventures.com": 1797680608,
+"jobs.khoslaventures.com": 1797831661,
 "jobs.lererhippeau.com": 1797674352,
 "jobs.menlovc.com": 1797683611,
 "jobs.primary.vc": 1797601590,
@@ -389,6 +389,7 @@
 "eci software solutions|senior sales engineer": "2026-12-20",
 "edci|solutions consultant i": "2026-12-18",
 "efficio|forward deployed engineer ai for retail supply chain": "2026-12-18",
+"eftsure|solutions consultant sap": "2026-12-21",
 "elastic|senior solutions architect enterprise east presales": "2026-12-18",
 "elastic|senior solutions architect enterprise west presales": "2026-12-18",
 "elastic|senior solutions architect strategic central east presales": "2026-12-18",
@@ -1261,7 +1262,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-20",
-"last_run": "2026-12-21T05:48:48+00:00",
+"last_run": "2026-12-21T06:04:04+00:00",
 "meh_buffer": [
 "\u2022 Product Manager, Utilities - Sustainability at Entrata (up to $177k) <https://www.builtinchicago.org/job/product-manager-utilities-sustainability/13777930>",
 "\u2022 Product Manager - AI Inference & Model Serving at Mirantis (pay not listed) <https://www.builtinchicago.org/job/product-manager-ai-inference-model-serving/13782334>"
@@ -4817,6 +4818,10 @@
 "t": "2026-12-20",
 "tier": "stretch"
 },
+"builtin:13808966": {
+"t": "2026-12-21",
+"tier": "ringer"
+},
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
 "t": "2026-12-19",
@@ -8060,6 +8065,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Sales Engineer - Enterprise Connectivity & Networking at NETCOM (up to $150k) <https://www.indeed.com/viewjob?jk=02568a659565676a>"
+"\u2022 Sales Engineer - Enterprise Connectivity & Networking at NETCOM (up to $150k) <https://www.indeed.com/viewjob?jk=02568a659565676a>",
+"\u2022 Solutions Consultant - SAP at Eftsure (pay not listed) <https://www.builtinchicago.org/job/solutions-consultant-sap/13808966>"
 ]
 }
