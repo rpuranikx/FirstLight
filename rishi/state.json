@@ -600,6 +600,7 @@
 "indsoft|sap crm tpm technical consultant": "2026-12-18",
 "infisical|founding product manager": "2026-12-18",
 "infisical|solutions engineer": "2026-12-18",
+"information technology strategies|cloud solutions engineer": "2026-12-21",
 "inngest|solutions architect": "2026-12-18",
 "innovative solutions|pre sales solutions architect": "2026-12-18",
 "inspira financial|health benefit product manager remote": "2026-12-18",
@@ -806,6 +807,8 @@
 "outcome labs|customer solutions engineer": "2026-12-18",
 "outreach|senior forward deployed engineer managed services": "2026-12-18",
 "overview|vision sales engineer great lakes region": "2026-12-18",
+"overview|vision sales engineer indianapolis": "2026-12-21",
+"overview|vision sales engineer minnesota": "2026-12-21",
 "overview|vision sales engineer northeast us": "2026-12-18",
 "overview|vision sales engineer u s expansion": "2026-12-18",
 "ozmo|senior applied ai engineer": "2026-12-18",
@@ -1276,10 +1279,12 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-21T18:15:54+00:00",
+"last_run": "2026-12-21T18:31:11+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
-"\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>"
+"\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
+"\u2022 Vision Sales Engineer, Indianapolis at Overview (up to $115k) <https://jobs.ashbyhq.com/overview/14affa72-1122-4b77-9c73-81cac1ef85c5>",
+"\u2022 Vision Sales Engineer, Minnesota at Overview (up to $115k) <https://jobs.ashbyhq.com/overview/6c63f418-8981-447e-bd78-e18ef9080900>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -2114,8 +2119,16 @@
 "t": "2026-12-18",
 "tier": "stretch"
 },
+"ashby:overview:14affa72-1122-4b77-9c73-81cac1ef85c5": {
+"t": "2026-12-21",
+"tier": "meh"
+},
 "ashby:overview:19e87333-599a-4cef-96ec-0294402cc253": {
 "t": "2026-12-18",
+"tier": "meh"
+},
+"ashby:overview:6c63f418-8981-447e-bd78-e18ef9080900": {
+"t": "2026-12-21",
 "tier": "meh"
 },
 "ashby:overview:c597579f-4ad1-41d2-9c30-a981d295fcbd": {
@@ -4867,6 +4880,10 @@
 },
 "builtin:13813856": {
 "t": "2026-12-21"
+},
+"builtin:13817753": {
+"t": "2026-12-21",
+"tier": "ringer"
 },
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
@@ -8169,6 +8186,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Senior Partner Solutions Engineer at LaunchDarkly (up to $302k) <https://job-boards.greenhouse.io/launchdarkly/jobs/8239249003>"
+"\u2022 Senior Partner Solutions Engineer at LaunchDarkly (up to $302k) <https://job-boards.greenhouse.io/launchdarkly/jobs/8239249003>",
+"\u2022 Cloud Solutions Engineer at Information Technology Strategies, Inc (pay not listed) <https://www.builtinchicago.org/job/cloud-solutions-engineer/13817753>"
 ]
 }
