@@ -194,6 +194,7 @@
 "candex|account executive programs solution consultant tech bkgd desired": "2026-12-18",
 "candex|product manager": "2026-12-18",
 "capital one|senior associate product manager creditwise": "2026-12-18",
+"cardinal health|senior consultant enterprise solution specialist": "2026-12-21",
 "careersoft links private limited|rhapsody integration engineer": "2026-12-18",
 "caresource|digital product manager ii": "2026-12-21",
 "catena labs|forward deployed engineer": "2026-12-18",
@@ -550,6 +551,7 @@
 "hewlett packard enterprise|na a ps presales solution architect": "2026-12-18",
 "hewlett packard enterprise|presales solutions architect channel il": "2026-12-18",
 "hex|customer engineer": "2026-12-18",
+"hex|sales engineer commercial mid market": "2026-12-21",
 "hex|sales engineer enterprise": "2026-12-18",
 "hi rasmus|senior product manager integrations": "2026-12-18",
 "higharc|senior product manager studio data platform": "2026-12-18",
@@ -790,6 +792,7 @@
 "onebrief|solutions architect": "2026-12-18",
 "oneleet|fullstack engineer ai implementation": "2026-12-18",
 "oneleet|product manager": "2026-12-18",
+"onespan|technical consultant cybersecurity": "2026-12-21",
 "ontic technologies|solutions consultant": "2026-12-18",
 "ontic|solutions consultant": "2026-12-18",
 "openai|applied ai architect": "2026-12-18",
@@ -1271,6 +1274,10 @@
 "zafran security|technical account manager": "2026-12-18",
 "zededa|sales solutions architect us": "2026-12-18",
 "zero hash|senior product manager": "2026-12-19",
+"zillow|senior product manager": "2026-12-21",
+"zillow|senior product manager agent performance": "2026-12-21",
+"zillow|senior product manager onboarding activation": "2026-12-21",
+"zillow|seo product manager": "2026-12-21",
 "zinier|presales solution consultant us": "2026-12-18",
 "zipdev|senior full stack product engineer forward deployed": "2026-12-18",
 "zip|enterprise solution engineer pre sales": "2026-12-18",
@@ -1280,12 +1287,16 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-21T19:01:59+00:00",
+"last_run": "2026-12-21T19:17:13+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
 "\u2022 Vision Sales Engineer, Indianapolis at Overview (up to $115k) <https://jobs.ashbyhq.com/overview/14affa72-1122-4b77-9c73-81cac1ef85c5>",
-"\u2022 Vision Sales Engineer, Minnesota at Overview (up to $115k) <https://jobs.ashbyhq.com/overview/6c63f418-8981-447e-bd78-e18ef9080900>"
+"\u2022 Vision Sales Engineer, Minnesota at Overview (up to $115k) <https://jobs.ashbyhq.com/overview/6c63f418-8981-447e-bd78-e18ef9080900>",
+"\u2022 SEO Product Manager at Zillow (up to $205k) <https://www.builtinchicago.org/job/seo-product-manager/13818708>",
+"\u2022 Senior Product Manager, Agent Performance at Zillow (up to $242k) <https://www.builtinchicago.org/job/senior-product-manager-agent-performance/13818737>",
+"\u2022 Senior Product Manager at Zillow (up to $242k) <https://www.builtinchicago.org/job/senior-product-manager/13818697>",
+"\u2022 Senior Product Manager, Onboarding & Activation at Zillow (up to $242k) <https://www.builtinchicago.org/job/senior-product-manager-onboarding-activation/13818620>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -1894,6 +1905,10 @@
 },
 "ashby:hex:0117460e-c11e-4435-889f-461714655db7": {
 "t": "2026-12-18",
+"tier": "ringer"
+},
+"ashby:hex:7aad1dab-bcc7-4b35-8cbe-7d9d6f19189e": {
+"t": "2026-12-21",
 "tier": "ringer"
 },
 "ashby:hex:977eca81-fdff-40f5-93df-8a0a1ffd56a8": {
@@ -4890,6 +4905,50 @@
 "t": "2026-12-21",
 "tier": "ringer"
 },
+"builtin:13818620": {
+"t": "2026-12-21",
+"tier": "meh"
+},
+"builtin:13818621": {
+"dup": "builtin:13818697",
+"t": "2026-12-21"
+},
+"builtin:13818697": {
+"t": "2026-12-21",
+"tier": "meh"
+},
+"builtin:13818708": {
+"t": "2026-12-21",
+"tier": "meh"
+},
+"builtin:13818722": {
+"drop": "asks 8+ years",
+"t": "2026-12-21",
+"tier": null
+},
+"builtin:13818737": {
+"t": "2026-12-21",
+"tier": "meh"
+},
+"builtin:13818757": {
+"drop": "asks 8+ years",
+"t": "2026-12-21",
+"tier": null
+},
+"builtin:13818758": {
+"drop": "asks 8+ years",
+"t": "2026-12-21",
+"tier": null
+},
+"builtin:13818766": {
+"drop": "asks 8+ years",
+"t": "2026-12-21",
+"tier": null
+},
+"builtin:13818771": {
+"t": "2026-12-21",
+"tier": "stepping"
+},
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
 "t": "2026-12-19",
@@ -7470,6 +7529,10 @@
 "t": "2026-12-18",
 "tier": "stepping"
 },
+"indeed:in-eda83fa2b8b5f202": {
+"t": "2026-12-21",
+"tier": "stepping"
+},
 "indeed:in-edea0ed36e792526": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -8196,6 +8259,9 @@
 "summary_buffer": [
 "\u2022 Senior Partner Solutions Engineer at LaunchDarkly (up to $302k) <https://job-boards.greenhouse.io/launchdarkly/jobs/8239249003>",
 "\u2022 Cloud Solutions Engineer at Information Technology Strategies, Inc (pay not listed) <https://www.builtinchicago.org/job/cloud-solutions-engineer/13817753>",
-"\u2022 Senior Sales Engineer (Ohio Valley) at Horizon3.ai (up to $270k OTE) <https://jobs.ashbyhq.com/horizon3ai/092a898f-3bb9-499b-bb91-b5eabb543e59>"
+"\u2022 Senior Sales Engineer (Ohio Valley) at Horizon3.ai (up to $270k OTE) <https://jobs.ashbyhq.com/horizon3ai/092a898f-3bb9-499b-bb91-b5eabb543e59>",
+"\u2022 Sales Engineer, Commercial Mid-Market at Hex (up to $235k) <https://jobs.ashbyhq.com/hex/7aad1dab-bcc7-4b35-8cbe-7d9d6f19189e>",
+"\u2022 Sr Consultant, Enterprise Solution Specialist at Cardinal Health (up to $220k) <https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/US-Nationwide-FIELD/Sr-Consultant--Enterprise-Solution-Specialist_20192688>",
+"\u2022 Technical Consultant CyberSecurity at OneSpan (up to $145k) <https://www.builtinchicago.org/job/technical-consultant-cybersecurity/13818771>"
 ]
 }
