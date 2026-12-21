@@ -510,6 +510,7 @@
 "google|ads solutions engineer gtech agency and partner engineering": "2026-12-18",
 "google|forward deployed engineer iii applied ai google cloud": "2026-12-18",
 "google|forward deployed engineer iii data cloud google cloud": "2026-12-18",
+"google|procurement solutions consultant": "2026-12-21",
 "grafana labs|senior product manager app o11y us remote": "2026-12-18",
 "grafana labs|senior solutions engineer acquisition central remote": "2026-12-18",
 "grafana labs|senior solutions engineer acquisition east coast remote": "2026-12-18",
@@ -1270,7 +1271,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-21T14:12:24+00:00",
+"last_run": "2026-12-21T14:27:35+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -7409,6 +7410,10 @@
 "t": "2026-12-18",
 "tier": "stretch"
 },
+"indeed:in-f083f05ca5886cf2": {
+"t": "2026-12-21",
+"tier": "ringer"
+},
 "indeed:in-f11958d70b3272a6": {
 "dup": "wwr:https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail-travel-hospitality",
 "t": "2026-12-18"
@@ -8116,6 +8121,7 @@
 "\u2022 Sr. Forward Deployed Engineer at RE Build (up to $180k) <https://grnh.se/fpxhg7el5us>",
 "\u2022 Solution Architect at Sweet Security (up to $185k) <https://grnh.se/pqj00ya2teu>",
 "\u2022 Senior AI Solutions Architect - Noetica at Thomson Reuters (up to $185k) <https://weworkremotely.com/remote-jobs/thomson-reuters-senior-ai-solutions-architect-noetica?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>",
-"\u2022 AI/ML Engineer at CSL (pay not listed) <https://www.builtinchicago.org/job/ai-ml-engineer/12436695>"
+"\u2022 AI/ML Engineer at CSL (pay not listed) <https://www.builtinchicago.org/job/ai-ml-engineer/12436695>",
+"\u2022 Procurement Solutions Consultant at Google (up to $163k) <https://careers.google.com/jobs/results/96128417522426566-procurement-solutions-consultant/>"
 ]
 }
