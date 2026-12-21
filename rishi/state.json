@@ -577,6 +577,7 @@
 "horizon3 ai|sales engineer tri state": "2026-12-18",
 "horizon3 ai|senior federal technical support engineer": "2026-12-18",
 "horizon3 ai|senior sales engineer meta": "2026-12-18",
+"horizon3 ai|senior sales engineer ohio valley": "2026-12-21",
 "horizon3 ai|senior sales engineer sled": "2026-12-18",
 "housecall pro|product manager applied ai": "2026-12-18",
 "hp|presales technical consultant": "2026-12-18",
@@ -1279,7 +1280,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-21T18:46:46+00:00",
+"last_run": "2026-12-21T19:01:59+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
@@ -1897,6 +1898,10 @@
 },
 "ashby:hex:977eca81-fdff-40f5-93df-8a0a1ffd56a8": {
 "t": "2026-12-18",
+"tier": "ringer"
+},
+"ashby:horizon3ai:092a898f-3bb9-499b-bb91-b5eabb543e59": {
+"t": "2026-12-21",
 "tier": "ringer"
 },
 "ashby:horizon3ai:116fa4cd-1b46-457b-9b36-b55ea9bced15": {
@@ -7485,6 +7490,9 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-f4792daf5c451521": {
+"t": "2026-12-21"
+},
 "indeed:in-f4f6d7f8e8bf92bf": {
 "dup": "greenhouse:datadog:8385561",
 "t": "2026-12-18"
@@ -8187,6 +8195,7 @@
 },
 "summary_buffer": [
 "\u2022 Senior Partner Solutions Engineer at LaunchDarkly (up to $302k) <https://job-boards.greenhouse.io/launchdarkly/jobs/8239249003>",
-"\u2022 Cloud Solutions Engineer at Information Technology Strategies, Inc (pay not listed) <https://www.builtinchicago.org/job/cloud-solutions-engineer/13817753>"
+"\u2022 Cloud Solutions Engineer at Information Technology Strategies, Inc (pay not listed) <https://www.builtinchicago.org/job/cloud-solutions-engineer/13817753>",
+"\u2022 Senior Sales Engineer (Ohio Valley) at Horizon3.ai (up to $270k OTE) <https://jobs.ashbyhq.com/horizon3ai/092a898f-3bb9-499b-bb91-b5eabb543e59>"
 ]
 }
