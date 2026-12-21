@@ -1164,6 +1164,7 @@
 "thatch|product manager brokers": "2026-12-18",
 "thatch|product manager finfra": "2026-12-18",
 "think ahead|senior technical consultant enterprise networking": "2026-12-18",
+"thomson reuters|ai solutions architect": "2026-12-21",
 "thomson reuters|senior ai solutions architect noetica": "2026-12-21",
 "thomson reuters|senior implementation consultant": "2026-12-18",
 "thyme care|senior data product manager provider interventions": "2026-12-18",
@@ -1300,7 +1301,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-21T22:35:48+00:00",
+"last_run": "2026-12-21T22:50:58+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
@@ -7381,6 +7382,10 @@
 "dup": "wwr:https://weworkremotely.com/remote-jobs/databricks-solutions-architect-manufacturing",
 "t": "2026-12-18"
 },
+"indeed:in-a170729fbd131aff": {
+"t": "2026-12-21",
+"tier": "ringer"
+},
 "indeed:in-a2c1c8d1bdfd3ad1": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -8335,15 +8340,5 @@
 "tier": "meh"
 }
 },
-"summary_buffer": [
-"\u2022 Applied AI Engineer at Runlayer (pay not listed) <https://jobs.ashbyhq.com/runlayer/5286d9d0-792d-4465-954b-ea2cbab6bb7c>",
-"\u2022 Field Engineer at AIM Intelligent Machines (up to $142k) <https://jobs.ashbyhq.com/aim/b7d69082-c7da-4d1c-813d-e5b5c7816a30>",
-"\u2022 Care Solutions Consultant at Honor (pay not listed) <https://boards.greenhouse.io/honor/jobs/8909956002?gh_jid=8909956002>",
-"\u2022 Pre-Sales Engineer at Ngenium AI (pay not listed) <https://www.indeed.com/viewjob?jk=9f4d9f22d9e09c2a>",
-"\u2022 Risk Solutions Consultant (Georgia) at The Hanover Insurance Group (up to $115k) <https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49381>",
-"\u2022 Partner Solutions Architect, Insurance Vertical at Box (up to $248k) <https://grnh.se/ylo0xesx1us>",
-"\u2022 Sales Engineer, Defense at Aegis Power Systems (pay not listed) <https://www.applicantpro.com/openings/aegispower/jobs/4307639-1079853>",
-"\u2022 Senior AI Engineer - Talent at TRM Labs (pay not listed) <https://jobs.ashbyhq.com/trm-labs/23198e82-f48b-4157-a55c-1eb2c6a91dce>",
-"\u2022 Senior AI Engineer - Legal at TRM Labs (pay not listed) <https://jobs.ashbyhq.com/trm-labs/4bc7db79-7e58-4ece-86d8-062d2a790521>"
-]
+"summary_buffer": []
 }
