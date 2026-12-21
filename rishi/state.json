@@ -364,6 +364,7 @@
 "datadog|enterprise sales engineer italy": "2026-12-18",
 "datadog|enterprise sales engineer rockies": "2026-12-18",
 "datadog|enterprise sales engineer sled": "2026-12-18",
+"datadog|enterprise sales engineer tola": "2026-12-21",
 "datadog|mid market sales engineer": "2026-12-18",
 "datadog|product solutions architect finops": "2026-12-18",
 "datadog|senior product solutions architect apm": "2026-12-18",
@@ -855,7 +856,9 @@
 "postman|frontier ai engineer": "2026-12-18",
 "postscript|sales engineer": "2026-12-18",
 "postscript|solutions engineer": "2026-12-18",
+"pragmatike|forward deployed engineer networking": "2026-12-21",
 "pragmatike|forward deployed engineer remote us only": "2026-12-18",
+"pragmatike|forward deployed engineer unmanned systems": "2026-12-21",
 "precisely|sales engineer": "2026-12-18",
 "predoc|forward deployed operator": "2026-12-18",
 "prelim|implementation architect": "2026-12-18",
@@ -1116,6 +1119,7 @@
 "supabase|product manager spark": "2026-12-18",
 "supabase|support engineer amer": "2026-12-18",
 "supabase|support engineer amer weekends": "2026-12-18",
+"surgery partners|rhapsody integration engineer ii": "2026-12-21",
 "swarm aero|technical product manager": "2026-12-18",
 "sweet security|solution architect": "2026-12-21",
 "sword health|senior ai engineer greek speaking": "2026-12-18",
@@ -1287,7 +1291,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-21T19:17:13+00:00",
+"last_run": "2026-12-21T19:32:21+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
@@ -4949,6 +4953,14 @@
 "t": "2026-12-21",
 "tier": "stepping"
 },
+"builtin:13819717": {
+"t": "2026-12-21",
+"tier": "stretch"
+},
+"builtin:13819752": {
+"t": "2026-12-21",
+"tier": "stretch"
+},
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
 "t": "2026-12-19",
@@ -6005,6 +6017,10 @@
 },
 "greenhouse:datadog:8485455": {
 "t": "2026-12-18",
+"tier": "ringer"
+},
+"greenhouse:datadog:8498418": {
+"t": "2026-12-21",
 "tier": "ringer"
 },
 "greenhouse:dataiku:6275319004": {
@@ -7329,6 +7345,10 @@
 "t": "2026-12-18",
 "tier": "stretch"
 },
+"indeed:in-a65dd59740c67c69": {
+"t": "2026-12-21",
+"tier": "stepping"
+},
 "indeed:in-a98d10e5dedc9fa1": {
 "t": "2026-12-19",
 "tier": "ringer"
@@ -8256,12 +8276,5 @@
 "tier": "meh"
 }
 },
-"summary_buffer": [
-"\u2022 Senior Partner Solutions Engineer at LaunchDarkly (up to $302k) <https://job-boards.greenhouse.io/launchdarkly/jobs/8239249003>",
-"\u2022 Cloud Solutions Engineer at Information Technology Strategies, Inc (pay not listed) <https://www.builtinchicago.org/job/cloud-solutions-engineer/13817753>",
-"\u2022 Senior Sales Engineer (Ohio Valley) at Horizon3.ai (up to $270k OTE) <https://jobs.ashbyhq.com/horizon3ai/092a898f-3bb9-499b-bb91-b5eabb543e59>",
-"\u2022 Sales Engineer, Commercial Mid-Market at Hex (up to $235k) <https://jobs.ashbyhq.com/hex/7aad1dab-bcc7-4b35-8cbe-7d9d6f19189e>",
-"\u2022 Sr Consultant, Enterprise Solution Specialist at Cardinal Health (up to $220k) <https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/US-Nationwide-FIELD/Sr-Consultant--Enterprise-Solution-Specialist_20192688>",
-"\u2022 Technical Consultant CyberSecurity at OneSpan (up to $145k) <https://www.builtinchicago.org/job/technical-consultant-cybersecurity/13818771>"
-]
+"summary_buffer": []
 }
