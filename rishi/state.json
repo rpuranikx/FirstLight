@@ -40,6 +40,7 @@
 "advance local|ai solutions engineer": "2026-12-18",
 "advyzon|product manager institutional": "2026-12-18",
 "adyen|implementation engineer": "2026-12-18",
+"aegis power systems|sales engineer defense": "2026-12-21",
 "aevius labs|solutions architect life sciences": "2026-12-18",
 "afresh technologies|product manager": "2026-12-18",
 "agileengine|cloud security product manager id70119": "2026-12-19",
@@ -1297,7 +1298,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-21T21:19:07+00:00",
+"last_run": "2026-12-21T21:34:40+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
@@ -6226,6 +6227,9 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"greenhouse:grafanalabs:6239646004": {
+"t": "2026-12-21"
+},
 "greenhouse:grafanalabs:6253290004": {
 "t": "2026-12-18",
 "tier": "meh"
@@ -7356,6 +7360,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-a02b2d57f23d7b73": {
+"t": "2026-12-21",
+"tier": "ringer"
+},
 "indeed:in-a040fd3438171248": {
 "dup": "wwr:https://weworkremotely.com/remote-jobs/databricks-solutions-architect-manufacturing",
 "t": "2026-12-18"
@@ -8320,6 +8328,7 @@
 "\u2022 Care Solutions Consultant at Honor (pay not listed) <https://boards.greenhouse.io/honor/jobs/8909956002?gh_jid=8909956002>",
 "\u2022 Pre-Sales Engineer at Ngenium AI (pay not listed) <https://www.indeed.com/viewjob?jk=9f4d9f22d9e09c2a>",
 "\u2022 Risk Solutions Consultant (Georgia) at The Hanover Insurance Group (up to $115k) <https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49381>",
-"\u2022 Partner Solutions Architect, Insurance Vertical at Box (up to $248k) <https://grnh.se/ylo0xesx1us>"
+"\u2022 Partner Solutions Architect, Insurance Vertical at Box (up to $248k) <https://grnh.se/ylo0xesx1us>",
+"\u2022 Sales Engineer, Defense at Aegis Power Systems (pay not listed) <https://www.applicantpro.com/openings/aegispower/jobs/4307639-1079853>"
 ]
 }
