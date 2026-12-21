@@ -52,6 +52,7 @@
 "ahead|servicenow senior technical consultant itom": "2026-12-18",
 "ai for equity|ai solutions specialist": "2026-12-18",
 "aikido security|solutions engineer pentesting": "2026-12-18",
+"aim intelligent machines|field engineer": "2026-12-21",
 "aios|product manager engagement remote 150k 300k yr inc equity": "2026-12-18",
 "akamai technologies|solutions architect ii": "2026-12-18",
 "albert invent|scientific solutions architect": "2026-12-18",
@@ -939,6 +940,7 @@
 "rudderstack|solutions engineer post sales us remote west coast": "2026-12-18",
 "rula|senior forward deployed engineer applied ai": "2026-12-18",
 "rula|senior product manager provider experience": "2026-12-19",
+"runlayer|applied ai engineer": "2026-12-21",
 "runlayer|forward deployed engineer": "2026-12-18",
 "runlayer|integrations engineer": "2026-12-18",
 "runlayer|product manager learning enablement": "2026-12-18",
@@ -1291,7 +1293,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-21T19:47:54+00:00",
+"last_run": "2026-12-21T20:03:02+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
@@ -1514,6 +1516,10 @@
 "ashby:WRITER:dae023a4-e1cf-4153-bc09-626d84f622a7": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"ashby:aim:b7d69082-c7da-4d1c-813d-e5b5c7816a30": {
+"t": "2026-12-21",
+"tier": "stepping"
 },
 "ashby:aios:299eba4f-69aa-484c-a9e9-37bd818d8aee": {
 "t": "2026-12-18",
@@ -2334,6 +2340,10 @@
 "ashby:runlayer:410855d9-1cca-4098-983c-32cd469f0631": {
 "t": "2026-12-18",
 "tier": "meh"
+},
+"ashby:runlayer:5286d9d0-792d-4465-954b-ea2cbab6bb7c": {
+"t": "2026-12-21",
+"tier": "stretch"
 },
 "ashby:semgrep:b75ac9b5-1c27-4f5c-94d7-0eceba74de83": {
 "t": "2026-12-18",
@@ -8276,5 +8286,8 @@
 "tier": "meh"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Applied AI Engineer at Runlayer (pay not listed) <https://jobs.ashbyhq.com/runlayer/5286d9d0-792d-4465-954b-ea2cbab6bb7c>",
+"\u2022 Field Engineer at AIM Intelligent Machines (up to $142k) <https://jobs.ashbyhq.com/aim/b7d69082-c7da-4d1c-813d-e5b5c7816a30>"
+]
 }
