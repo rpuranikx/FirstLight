@@ -174,6 +174,7 @@
 "boston consulting group|senior forward deployed ai engineer ai safety united states bcg x": "2026-12-18",
 "boston scientific|field sales engineer nmd remote": "2026-12-18",
 "boundless networks|applied ai ml engineer": "2026-12-18",
+"box|partner solutions architect insurance vertical": "2026-12-21",
 "box|scaled solutions engineer": "2026-12-18",
 "box|senior product manager insurance solutions": "2026-12-18",
 "braintrust|solutions engineer central region": "2026-12-18",
@@ -1296,7 +1297,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-21T20:33:33+00:00",
+"last_run": "2026-12-21T20:48:37+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
@@ -7575,6 +7576,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-e9a64c4161498158": {
+"t": "2026-12-21",
+"tier": "ringer"
+},
 "indeed:in-ec71ac6b6cbcd307": {
 "t": "2026-12-18",
 "tier": "stepping"
@@ -8311,6 +8316,7 @@
 "\u2022 Field Engineer at AIM Intelligent Machines (up to $142k) <https://jobs.ashbyhq.com/aim/b7d69082-c7da-4d1c-813d-e5b5c7816a30>",
 "\u2022 Care Solutions Consultant at Honor (pay not listed) <https://boards.greenhouse.io/honor/jobs/8909956002?gh_jid=8909956002>",
 "\u2022 Pre-Sales Engineer at Ngenium AI (pay not listed) <https://www.indeed.com/viewjob?jk=9f4d9f22d9e09c2a>",
-"\u2022 Risk Solutions Consultant (Georgia) at The Hanover Insurance Group (up to $115k) <https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49381>"
+"\u2022 Risk Solutions Consultant (Georgia) at The Hanover Insurance Group (up to $115k) <https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49381>",
+"\u2022 Partner Solutions Architect, Insurance Vertical at Box (up to $248k) <https://grnh.se/ylo0xesx1us>"
 ]
 }
