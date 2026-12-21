@@ -534,6 +534,7 @@
 "guru|senior sales engineer": "2026-12-18",
 "gxo logistics|senior solutions engineer remote": "2026-12-18",
 "hammerspace|forward deployed engineer": "2026-12-18",
+"hanover insurance group|risk solutions consultant georgia": "2026-12-21",
 "hanover insurance group|senior cgl claims technical consultant litigation": "2026-12-18",
 "happyrobot|forward deployed engineer": "2026-12-18",
 "harbor harborglobal|consultant implementation engineer": "2026-12-18",
@@ -574,6 +575,7 @@
 "honeywell|senior application sales engineer": "2026-12-18",
 "honeywell|senior healthcare solutions consultant": "2026-12-18",
 "honeywell|senior technical sales consultant cross sell life sciences": "2026-12-18",
+"honor|care solutions consultant": "2026-12-21",
 "honor|senior care solutions specialist": "2026-12-18",
 "horizon3 ai|applied ai engineer autonomous defense": "2026-12-18",
 "horizon3 ai|commercial sales engineer": "2026-12-18",
@@ -767,6 +769,7 @@
 "netwrix corporation|senior solutions engineer est or cst time zone": "2026-12-18",
 "new relic|product manager data platform": "2026-12-21",
 "nexcess|cloud implementation engineer ii": "2026-12-18",
+"ngenium ai|pre sales engineer": "2026-12-21",
 "nice|solution engineer": "2026-12-18",
 "nira energy|product manager": "2026-12-18",
 "nmi|product manager payments crm reporting": "2026-12-18",
@@ -1293,7 +1296,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-21T20:03:02+00:00",
+"last_run": "2026-12-21T20:18:15+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
@@ -4971,6 +4974,11 @@
 "t": "2026-12-21",
 "tier": "stretch"
 },
+"builtin:13820482": {
+"drop": "asks 7+ years",
+"t": "2026-12-21",
+"tier": null
+},
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
 "t": "2026-12-19",
@@ -6245,6 +6253,10 @@
 "dup": "indeed:in-7fc9018dae6c59a9",
 "t": "2026-12-18"
 },
+"greenhouse:honor:8909956002": {
+"t": "2026-12-21",
+"tier": "ringer"
+},
 "greenhouse:honor:8912552002": {
 "t": "2026-12-18",
 "tier": "stepping"
@@ -7331,6 +7343,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-9f4d9f22d9e09c2a": {
+"t": "2026-12-21",
+"tier": "ringer"
+},
 "indeed:in-9fc0244f48eb1de0": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -7354,6 +7370,10 @@
 "indeed:in-a5e8b510f7ef2576": {
 "t": "2026-12-18",
 "tier": "stretch"
+},
+"indeed:in-a604044ae297667c": {
+"t": "2026-12-21",
+"tier": "ringer"
 },
 "indeed:in-a65dd59740c67c69": {
 "t": "2026-12-21",
@@ -8288,6 +8308,9 @@
 },
 "summary_buffer": [
 "\u2022 Applied AI Engineer at Runlayer (pay not listed) <https://jobs.ashbyhq.com/runlayer/5286d9d0-792d-4465-954b-ea2cbab6bb7c>",
-"\u2022 Field Engineer at AIM Intelligent Machines (up to $142k) <https://jobs.ashbyhq.com/aim/b7d69082-c7da-4d1c-813d-e5b5c7816a30>"
+"\u2022 Field Engineer at AIM Intelligent Machines (up to $142k) <https://jobs.ashbyhq.com/aim/b7d69082-c7da-4d1c-813d-e5b5c7816a30>",
+"\u2022 Care Solutions Consultant at Honor (pay not listed) <https://boards.greenhouse.io/honor/jobs/8909956002?gh_jid=8909956002>",
+"\u2022 Pre-Sales Engineer at Ngenium AI (pay not listed) <https://www.indeed.com/viewjob?jk=9f4d9f22d9e09c2a>",
+"\u2022 Risk Solutions Consultant (Georgia) at The Hanover Insurance Group (up to $115k) <https://jobs.dayforcehcm.com/en-US/thg/ALLCAREERS/jobs/49381>"
 ]
 }
