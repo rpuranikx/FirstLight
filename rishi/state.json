@@ -1,14 +1,14 @@
 {
 "getro_since": {
 "jobs.8vc.com": 1797674352,
-"jobs.accel.com": 1797687728,
+"jobs.accel.com": 1797865615,
 "jobs.craftventures.com": 1797686883,
 "jobs.foundrygroup.com": 1797518844,
-"jobs.generalcatalyst.com": 1797864889,
+"jobs.generalcatalyst.com": 1797866444,
 "jobs.ggvc.com": 1797865615,
 "jobs.headline.com": 1797864889,
 "jobs.hydeparkvp.com": 1797680103,
-"jobs.insightpartners.com": 1797861609,
+"jobs.insightpartners.com": 1797866774,
 "jobs.khoslaventures.com": 1797834381,
 "jobs.lererhippeau.com": 1797674352,
 "jobs.menlovc.com": 1797683611,
@@ -184,6 +184,7 @@
 "broadcom|senior mainframe technical consultant": "2026-12-18",
 "bryant park consulting|growth solutions architect remote": "2026-12-20",
 "bryant park consulting|solutions architect remote": "2026-12-18",
+"buildertrend|senior product manager financials": "2026-12-21",
 "buynomics|sales engineer m f d": "2026-12-19",
 "cambium learning group|senior implementation security engineer": "2026-12-18",
 "camunda|ai process forward deployed engineer": "2026-12-18",
@@ -1272,9 +1273,10 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-21T15:28:25+00:00",
+"last_run": "2026-12-21T15:43:51+00:00",
 "meh_buffer": [
-"\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>"
+"\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
+"\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5625,6 +5627,12 @@
 "dup": "ashby:checkly:f44267d7-ffd4-43c6-9603-dc052a19ab66",
 "t": "2026-12-18"
 },
+"getro-8672:103641752": {
+"t": "2026-12-21"
+},
+"getro-8672:103641761": {
+"t": "2026-12-21"
+},
 "greenhouse:6sense:8257108": {
 "t": "2026-12-18",
 "tier": "stretch"
@@ -7591,6 +7599,10 @@
 "remoteok:1139005": {
 "t": "2026-12-18",
 "tier": "stepping"
+},
+"remoteok:1139341": {
+"t": "2026-12-21",
+"tier": "meh"
 },
 "rippling:copado:ff6eebf0-8eba-4441-9ef4-0c578bb0cfe7": {
 "t": "2026-12-18",
