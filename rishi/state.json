@@ -1,15 +1,15 @@
 {
 "getro_since": {
 "jobs.8vc.com": 1797934292,
-"jobs.accel.com": 1797871903,
+"jobs.accel.com": 1797939531,
 "jobs.craftventures.com": 1797937023,
 "jobs.foundrygroup.com": 1797518844,
-"jobs.generalcatalyst.com": 1797934292,
+"jobs.generalcatalyst.com": 1797939531,
 "jobs.ggvc.com": 1797865615,
 "jobs.headline.com": 1797864889,
-"jobs.hydeparkvp.com": 1797680103,
-"jobs.insightpartners.com": 1797938361,
-"jobs.khoslaventures.com": 1797938361,
+"jobs.hydeparkvp.com": 1797938171,
+"jobs.insightpartners.com": 1797939531,
+"jobs.khoslaventures.com": 1797939531,
 "jobs.lererhippeau.com": 1797674352,
 "jobs.menlovc.com": 1797683611,
 "jobs.primary.vc": 1797601590,
@@ -766,6 +766,7 @@
 "n8n|forward deployed engineer us east coast": "2026-12-18",
 "n8n|senior solutions engineer east coast central remote": "2026-12-19",
 "n8n|senior solutions engineer west coast remote": "2026-12-18",
+"nana|enterprise solutions architect": "2026-12-22",
 "narmi|senior sales engineer commercial banking": "2026-12-18",
 "nash|forward deployed engineer": "2026-12-18",
 "natera|forward deployed ai solutions engineer": "2026-12-19",
@@ -1323,7 +1324,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-22T11:33:17+00:00",
+"last_run": "2026-12-22T11:48:26+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
@@ -7270,6 +7271,10 @@
 "t": "2026-12-18",
 "tier": "meh"
 },
+"indeed:in-4cce804ba6357c2f": {
+"t": "2026-12-22",
+"tier": "ringer"
+},
 "indeed:in-4cfff3b73c3f2e47": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -8501,6 +8506,7 @@
 "\u2022 Forward Deployed Product Manager at Glean Technologies (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4651950005>",
 "\u2022 Clinical Solutions Consultant at Medicom Technologies Inc. (up to $125k) <https://www.builtinchicago.org/job/clinical-solutions-consultant/13842928>",
 "\u2022 Channel Solutions Engineer at Recursive Grep (up to $210k) <https://aihackerjobs.com/company/verkada/job/47594>",
-"\u2022 Forward Deployed Engineer at Recursive Grep (up to $225k) <https://aihackerjobs.com/company/silkline/job/39033>"
+"\u2022 Forward Deployed Engineer at Recursive Grep (up to $225k) <https://aihackerjobs.com/company/silkline/job/39033>",
+"\u2022 Enterprise Solutions Architect at NANA (up to $170k) <https://nana.dejobs.org/A45D56AC556846EA8842418D92F40434/job/>"
 ]
 }
