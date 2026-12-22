@@ -678,6 +678,7 @@
 "kong|senior partner solutions engineer": "2026-12-18",
 "kpler|senior product manager distribution channels": "2026-12-18",
 "kpler|solution engineer ii commodities": "2026-12-18",
+"kpm group|field application sales engineer electronics remote": "2026-12-22",
 "kpm group|senior software engineer applied ai": "2026-12-22",
 "laminar|forward deployed engineer": "2026-12-18",
 "languageline solutions|applied ai engineer": "2026-12-18",
@@ -1349,7 +1350,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-22",
-"last_run": "2026-12-22T21:28:22+00:00",
+"last_run": "2026-12-22T21:43:33+00:00",
 "meh_buffer": [
 "\u2022 Sr. Product Manager at Cohere Health (up to $130k) <https://www.builtinchicago.org/job/sr-product-manager/13849791>",
 "\u2022 Product Manager, Automation Solutions at Signode (up to $140k) <https://www.builtinchicago.org/job/product-manager-automation-solutions/13850365>",
@@ -5238,6 +5239,9 @@
 "t": "2026-12-22",
 "tier": "ringer"
 },
+"builtin:13858928": {
+"t": "2026-12-22"
+},
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
 "t": "2026-12-19",
@@ -7773,6 +7777,10 @@
 "t": "2026-12-21",
 "tier": "ringer"
 },
+"indeed:in-b6ac7ac7dae85013": {
+"t": "2026-12-22",
+"tier": "ringer"
+},
 "indeed:in-b97b412d69f51195": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -8691,6 +8699,7 @@
 "\u2022 Senior Software Engineer - Applied AI at The KPM Group (up to $180k) <https://thekpmgroup.com/other-openings/#!/fa0b1a19-bb94-41de-b67e-1d1b03715398/detail>",
 "\u2022 ServiceNow Technical Consultant at Servos (pay not listed) <https://www.builtinchicago.org/job/servicenow-technical-consultant/13855874>",
 "\u2022 PLM Solutions Architect at GE Vernova (up to $213k) <https://careers.gevernova.com/fr/plm-solutions-architect/job/R5059438>",
-"\u2022 Solutions Architect at Skai (up to $140k) <https://www.builtinchicago.org/job/solutions-architect/13858352>"
+"\u2022 Solutions Architect at Skai (up to $140k) <https://www.builtinchicago.org/job/solutions-architect/13858352>",
+"\u2022 Field Application/Sales Engineer (electronics)- REMOTE at The KPM Group (up to $165k) <https://thekpmgroup.com/other-openings/#!/8144db25-ecf7-4b28-904f-e2998293b9a6/detail>"
 ]
 }
