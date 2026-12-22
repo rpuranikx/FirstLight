@@ -856,6 +856,7 @@
 "pinterest|cao transformation program manager": "2026-12-18",
 "pinterest|senior product manager ads quality delivery": "2026-12-18",
 "pinterest|senior product manager deceptive content": "2026-12-18",
+"pinterest|senior technical program manager": "2026-12-22",
 "pinterest|senior technical program manager ads delivery infrastructure": "2026-12-18",
 "pinterest|senior technical program manager infrastructure": "2026-12-18",
 "planetscale|compliance program manager": "2026-12-18",
@@ -1310,7 +1311,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-22T03:09:52+00:00",
+"last_run": "2026-12-22T03:25:16+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
@@ -1322,7 +1323,8 @@
 "\u2022 Senior Product Manager, Onboarding & Activation at Zillow (up to $242k) <https://www.builtinchicago.org/job/senior-product-manager-onboarding-activation/13818620>",
 "\u2022 Product Manager of Remote Communications & Video at APPLIED INFORMATION INC. (pay not listed) <https://weworkremotely.com/remote-jobs/applied-information-inc-product-manager-of-remote-communications-video?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs>",
 "\u2022 Senior Hyperscale Solutions Engineer \u2013 Americas at NTT Ltd. (up to $213k) <https://www.builtinchicago.org/job/senior-hyperscale-solutions-engineer-americas/13826680>",
-"\u2022 Digital Product Manager - Site UX (Remote) at CrowdStrike (up to $140k) <https://www.builtinchicago.org/job/digital-product-manager-site-ux-remote/13832393>"
+"\u2022 Digital Product Manager - Site UX (Remote) at CrowdStrike (up to $140k) <https://www.builtinchicago.org/job/digital-product-manager-site-ux-remote/13832393>",
+"\u2022 Sr. Technical Program Manager at Pinterest (up to $254k) <https://www.pinterestcareers.com/jobs/?gh_jid=8474066>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -6479,6 +6481,10 @@
 },
 "greenhouse:pinterest:8444348": {
 "t": "2026-12-18",
+"tier": "meh"
+},
+"greenhouse:pinterest:8474066": {
+"t": "2026-12-22",
 "tier": "meh"
 },
 "greenhouse:planetscale:4473491009": {
