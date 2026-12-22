@@ -58,6 +58,7 @@
 "akamai technologies|solutions architect ii": "2026-12-18",
 "albert invent|scientific solutions architect": "2026-12-18",
 "aleph|sales engineer": "2026-12-18",
+"alignment health|remote business solutions engineer provider data management": "2026-12-22",
 "aliz|solutions consultant": "2026-12-18",
 "alkami|senior implementation engineer mantl": "2026-12-18",
 "alloy|senior solutions architect transaction monitoring": "2026-12-18",
@@ -1309,7 +1310,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-22T02:39:24+00:00",
+"last_run": "2026-12-22T02:54:35+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
@@ -7132,6 +7133,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-429f1434790ed766": {
+"t": "2026-12-22",
+"tier": "ringer"
+},
 "indeed:in-43187c5a4f77d33f": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -8393,6 +8398,7 @@
 "\u2022 Application Deployment Engineer at Intradiem (pay not listed) <https://www.builtinchicago.org/job/application-deployment-engineer/13829088>",
 "\u2022 Enterprise Sales Engineer - Central at Pentera (pay not listed) <https://www.builtinchicago.org/job/enterprise-sales-engineer-central/13830156>",
 "\u2022 Enterprise Sales Engineer - West at Pentera (pay not listed) <https://www.builtinchicago.org/job/enterprise-sales-engineer-west/13830153>",
-"\u2022 Sales Engineer / Solution Architect at Graphiant (pay not listed) <https://www.builtinchicago.org/job/sales-engineer-solution-architect/13832458>"
+"\u2022 Sales Engineer / Solution Architect at Graphiant (pay not listed) <https://www.builtinchicago.org/job/sales-engineer-solution-architect/13832458>",
+"\u2022 Remote Business Solutions Engineer \u2013 Provider Data Management at Alignment Health (up to $195k) <https://alignmenthealthcare.wd12.myworkdayjobs.com/ahc_external/job/Anywhere-in-the-US/Remote-Business-Solutions-Engineer---Provider-Data-Management_R2806-1>"
 ]
 }
