@@ -341,6 +341,8 @@
 "crowe global|microsoft ai business solutions implementation consultant": "2026-12-18",
 "crowe global|microsoft ai business solutions implementation senior consultant": "2026-12-18",
 "crowe global|security ai engineer": "2026-12-18",
+"crowe|microsoft ai business solutions operations implementation consultant": "2026-12-22",
+"crowe|microsoft ai business solutions operations implementation senior consultant": "2026-12-22",
 "csi|product manager applied ai": "2026-12-18",
 "csl|ai ml engineer": "2026-12-21",
 "curri|senior product manager marketplace supply": "2026-12-18",
@@ -440,6 +442,7 @@
 "eve|forward deployed engineer": "2026-12-18",
 "eve|integrations engineer": "2026-12-18",
 "eve|solutions engineer": "2026-12-18",
+"expedite talent solutions|forward deployed engineer": "2026-12-22",
 "extreme networks|pre sales engineer enterprise remote ne": "2026-12-19",
 "fabric|technical solutions engineer": "2026-12-18",
 "factory|solutions engineer enterprise central": "2026-12-18",
@@ -617,6 +620,7 @@
 "illumio|technical account manager": "2026-12-18",
 "imanage|applied ai engineer 2026 or 2027 grad": "2026-12-18",
 "immersive labs|senior solutions architect saudi arabia": "2026-12-18",
+"imprint|knowledge base content program manager": "2026-12-22",
 "inari medical|senior implementation engineer remote": "2026-12-18",
 "indsoft|sap crm tpm technical consultant": "2026-12-18",
 "infisical|founding product manager": "2026-12-18",
@@ -1334,11 +1338,12 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-22",
-"last_run": "2026-12-22T17:09:20+00:00",
+"last_run": "2026-12-22T17:24:34+00:00",
 "meh_buffer": [
 "\u2022 Sr. Product Manager at Cohere Health (up to $130k) <https://www.builtinchicago.org/job/sr-product-manager/13849791>",
 "\u2022 Product Manager, Automation Solutions at Signode (up to $140k) <https://www.builtinchicago.org/job/product-manager-automation-solutions/13850365>",
-"\u2022 Senior Product Manager at Loop Returns (up to $200k) <https://jobs.lever.co/loopreturns/dbd88604-f115-4e36-9d98-01b6ba42ba38>"
+"\u2022 Senior Product Manager at Loop Returns (up to $200k) <https://jobs.lever.co/loopreturns/dbd88604-f115-4e36-9d98-01b6ba42ba38>",
+"\u2022 Knowledge Base & Content Program Manager at Imprint (pay not listed) <https://jobs.ashbyhq.com/imprint/cc5cc0f8-8092-4d9d-a900-a879a2d693e7>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -2016,6 +2021,10 @@
 "ashby:immersivelabs:632c66c8-201f-4c9b-a3df-54a33764169d": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"ashby:imprint:cc5cc0f8-8092-4d9d-a900-a879a2d693e7": {
+"t": "2026-12-22",
+"tier": "meh"
 },
 "ashby:infisical:ea02168a-4f91-432e-a9da-8401909cf4f5": {
 "t": "2026-12-18",
@@ -7368,6 +7377,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-5f06bde1ca2ee634": {
+"t": "2026-12-22",
+"tier": "stepping"
+},
 "indeed:in-5feadcd92fb80c5d": {
 "t": "2026-12-18",
 "tier": "stretch"
@@ -7397,6 +7410,10 @@
 "indeed:in-62929ade6dfcce45": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"indeed:in-64e3c0580f787e93": {
+"t": "2026-12-22",
+"tier": "stretch"
 },
 "indeed:in-66c7a9ad5d4d9dd1": {
 "t": "2026-12-18",
@@ -7702,6 +7719,10 @@
 "indeed:in-cea587f9507597b2": {
 "t": "2026-12-19",
 "tier": "ringer"
+},
+"indeed:in-cf6a8e93d26b0f35": {
+"t": "2026-12-22",
+"tier": "stepping"
 },
 "indeed:in-cf997ca4955bcfc8": {
 "t": "2026-12-18"
@@ -8560,6 +8581,9 @@
 "\u2022 AI Engineer at Commvault Systems, Inc. (up to $175k) <https://www.builtinchicago.org/job/ai-engineer/13849802>",
 "\u2022 Microsoft Solution Consultant at Pax8 (pay not listed) <https://pax8inc.wd12.myworkdayjobs.com/en-US/Pax8Careers/job/Remote---US/Microsoft-Solution-Consultant_R-102656>",
 "\u2022 Cards Implementation Consultant at NYMBUS (up to $125k) <https://nymbus.com/careers?gh_jid=6304456004>",
-"\u2022 Enterprise Sales Engineer at Nebulock, Inc. (pay not listed) <https://www.builtinchicago.org/job/enterprise-sales-engineer/13850593>"
+"\u2022 Enterprise Sales Engineer at Nebulock, Inc. (pay not listed) <https://www.builtinchicago.org/job/enterprise-sales-engineer/13850593>",
+"\u2022 Forward Deployed Engineer at Expedite Talent Solutions (pay not listed) <https://www.indeed.com/viewjob?jk=64e3c0580f787e93>",
+"\u2022 Microsoft AI Business Solutions Operations Implementation Consultant at Crowe (up to $116k) <https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Microsoft-AI-Business-Solutions-Implementation-Consultant_R-52746>",
+"\u2022 Microsoft AI Business Solutions Operations Implementation Senior Consultant at Crowe (up to $156k) <https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Microsoft-AI-Business-Solutions-Implementation-Senior-Consultant_R-52749>"
 ]
 }
