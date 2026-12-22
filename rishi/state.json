@@ -74,6 +74,7 @@
 "amentum|ai solutions engineer": "2026-12-19",
 "amplemarket|solutions engineer": "2026-12-18",
 "amplitude|senior sales engineer enterprise": "2026-12-18",
+"amplitude|senior solutions consultant west": "2026-12-22",
 "andromeda andromeda ai|deployment engineer": "2026-12-18",
 "anomali|senior technical account manager siem security analytics us remote": "2026-12-18",
 "anthropic|applied ai architect public sector govtech": "2026-12-18",
@@ -1325,7 +1326,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-22",
-"last_run": "2026-12-22T14:36:59+00:00",
+"last_run": "2026-12-22T14:52:10+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -1562,6 +1563,10 @@
 },
 "ashby:amplitude:0db29d7f-ec01-437c-b06c-6ac20239f65e": {
 "t": "2026-12-18",
+"tier": "ringer"
+},
+"ashby:amplitude:9a1c7a02-43ec-4c50-b769-861e36333d80": {
+"t": "2026-12-22",
 "tier": "ringer"
 },
 "ashby:apollo-graphql:f3c918e6-ac7f-4d9f-bc62-73a58b73ff4a": {
@@ -8512,6 +8517,7 @@
 "\u2022 Channel Solutions Engineer at Recursive Grep (up to $210k) <https://aihackerjobs.com/company/verkada/job/47594>",
 "\u2022 Forward Deployed Engineer at Recursive Grep (up to $225k) <https://aihackerjobs.com/company/silkline/job/39033>",
 "\u2022 Enterprise Solutions Architect at NANA (up to $170k) <https://nana.dejobs.org/A45D56AC556846EA8842418D92F40434/job/>",
-"\u2022 Senior Sales Engineer at WitnessAI (up to $295k) <https://www.builtinchicago.org/job/senior-sales-engineer/13042802>"
+"\u2022 Senior Sales Engineer at WitnessAI (up to $295k) <https://www.builtinchicago.org/job/senior-sales-engineer/13042802>",
+"\u2022 Senior Solutions Consultant - West at Amplitude (up to $291k) <https://jobs.ashbyhq.com/amplitude/9a1c7a02-43ec-4c50-b769-861e36333d80>"
 ]
 }
