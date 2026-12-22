@@ -622,6 +622,7 @@
 "intercom|senior forward deployed engineer": "2026-12-18",
 "intermedia|forward deployed engineer": "2026-12-18",
 "interra health|solutions engineer": "2026-12-18",
+"intradiem|application deployment engineer": "2026-12-22",
 "invert|solutions engineer": "2026-12-18",
 "invoca|forward deployed engineer": "2026-12-18",
 "invoca|senior sales engineer": "2026-12-18",
@@ -1304,7 +1305,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-22T00:22:31+00:00",
+"last_run": "2026-12-22T00:37:41+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
@@ -5013,6 +5014,10 @@
 "t": "2026-12-22",
 "tier": null
 },
+"builtin:13829088": {
+"t": "2026-12-22",
+"tier": "stepping"
+},
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
 "t": "2026-12-19",
@@ -8363,6 +8368,7 @@
 }
 },
 "summary_buffer": [
-"\u2022 Pre-Sales Solution Architect (SAP) at novasoftware.ai (pay not listed) <https://jobs.ashbyhq.com/novaintelligence/bea5cc9d-aa1e-4c08-a92d-73b31f93fd1d>"
+"\u2022 Pre-Sales Solution Architect (SAP) at novasoftware.ai (pay not listed) <https://jobs.ashbyhq.com/novaintelligence/bea5cc9d-aa1e-4c08-a92d-73b31f93fd1d>",
+"\u2022 Application Deployment Engineer at Intradiem (pay not listed) <https://www.builtinchicago.org/job/application-deployment-engineer/13829088>"
 ]
 }
