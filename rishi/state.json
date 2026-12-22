@@ -1025,6 +1025,7 @@
 "semgrep|sales solutions engineer digital native": "2026-12-18",
 "sequencing|senior consumer product manager growth": "2026-12-18",
 "serval|solutions engineer federal": "2026-12-22",
+"serval|solutions engineer sled": "2026-12-22",
 "servbeyond solutions|integration engineer": "2026-12-18",
 "servicechannel|sales engineer": "2026-12-18",
 "servicechannel|senior sales engineer": "2026-12-18",
@@ -1339,7 +1340,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-22",
-"last_run": "2026-12-22T17:55:13+00:00",
+"last_run": "2026-12-22T18:10:29+00:00",
 "meh_buffer": [
 "\u2022 Sr. Product Manager at Cohere Health (up to $130k) <https://www.builtinchicago.org/job/sr-product-manager/13849791>",
 "\u2022 Product Manager, Automation Solutions at Signode (up to $140k) <https://www.builtinchicago.org/job/product-manager-automation-solutions/13850365>",
@@ -1470,6 +1471,10 @@
 "ashby:Second-Front-Systems:dbf47dcc-84ae-4809-b8e2-d2978a72afaf": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"ashby:Serval:89674c69-da44-4847-8f9a-b43bad312fee": {
+"dup": "ashby:Serval:89674c69-da44-4847-8f9a-b43bad312fee",
+"t": "2026-12-22"
 },
 "ashby:Serval:e023c4b2-2c19-4f53-a93f-b6d944723d66": {
 "dup": "ashby:Serval:e023c4b2-2c19-4f53-a93f-b6d944723d66",
@@ -5154,6 +5159,11 @@
 "t": "2026-12-22",
 "tier": "ringer"
 },
+"builtin:13852341": {
+"drop": "asks 10+ years",
+"t": "2026-12-22",
+"tier": null
+},
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
 "t": "2026-12-19",
@@ -8590,6 +8600,7 @@
 "\u2022 Forward Deployed Engineer at Expedite Talent Solutions (pay not listed) <https://www.indeed.com/viewjob?jk=64e3c0580f787e93>",
 "\u2022 Microsoft AI Business Solutions Operations Implementation Consultant at Crowe (up to $116k) <https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Microsoft-AI-Business-Solutions-Implementation-Consultant_R-52746>",
 "\u2022 Microsoft AI Business Solutions Operations Implementation Senior Consultant at Crowe (up to $156k) <https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Microsoft-AI-Business-Solutions-Implementation-Senior-Consultant_R-52749>",
-"\u2022 Solutions Engineer, Federal at Serval (up to $300k) <https://jobs.ashbyhq.com/Serval/e023c4b2-2c19-4f53-a93f-b6d944723d66>"
+"\u2022 Solutions Engineer, Federal at Serval (up to $300k) <https://jobs.ashbyhq.com/Serval/e023c4b2-2c19-4f53-a93f-b6d944723d66>",
+"\u2022 Solutions Engineer, SLED at Serval (pay not listed) <https://jobs.ashbyhq.com/Serval/89674c69-da44-4847-8f9a-b43bad312fee>"
 ]
 }
