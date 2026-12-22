@@ -506,6 +506,7 @@
 "gitlab|solutions architect sled east": "2026-12-18",
 "glacis|forward deployed engineer fde": "2026-12-18",
 "glean technologies|enterprise solutions engineer east": "2026-12-18",
+"glean technologies|forward deployed product manager": "2026-12-22",
 "glean|enterprise solutions engineer east": "2026-12-18",
 "glean|forward deployed product manager": "2026-12-18",
 "glean|forward deployed product manager consumer retail": "2026-12-18",
@@ -642,6 +643,7 @@
 "jfrog|strategic solution architect presales west": "2026-12-18",
 "jll|sales engineer": "2026-12-18",
 "jpmorganchase|applied ai ml senior associate": "2026-12-19",
+"jpmorganchase|client solutions architect payments vice president": "2026-12-22",
 "jpmorganchase|core cash fraud prevention product manager payments vice president": "2026-12-18",
 "jpmorganchase|product manager data strategy ai solutions payments vice president": "2026-12-18",
 "jpmorganchase|product manager global banking platform": "2026-12-18",
@@ -1317,7 +1319,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-21",
-"last_run": "2026-12-22T06:43:13+00:00",
+"last_run": "2026-12-22T06:58:26+00:00",
 "meh_buffer": [
 "\u2022 Product Manager - Data Platform at New Relic (up to $189k) <https://job-boards.greenhouse.io/newrelic/jobs/5437654008>",
 "\u2022 Senior Product Manager - Financials at Buildertrend (up to $180k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341>",
@@ -5068,6 +5070,10 @@
 "builtin:13839640": {
 "t": "2026-12-22"
 },
+"builtin:13840520": {
+"t": "2026-12-22",
+"tier": "ringer"
+},
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
 "t": "2026-12-19",
@@ -7515,6 +7521,10 @@
 "t": "2026-12-18",
 "tier": "stretch"
 },
+"indeed:in-aa735dc09e2fc091": {
+"t": "2026-12-22",
+"tier": "stretch"
+},
 "indeed:in-ab27ed5d7c6f8dc5": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -8441,6 +8451,8 @@
 }
 },
 "summary_buffer": [
-"\u2022 Forward Deployed Engineer at GenLogs (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/13839634>"
+"\u2022 Forward Deployed Engineer at GenLogs (pay not listed) <https://www.builtinchicago.org/job/forward-deployed-engineer/13839634>",
+"\u2022 Client Solutions Architect-Payments-Vice President at JPMorganChase (pay not listed) <https://www.builtinchicago.org/job/client-solutions-architect-payments-vice-president/13840520>",
+"\u2022 Forward Deployed Product Manager at Glean Technologies (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4651950005>"
 ]
 }
