@@ -514,6 +514,7 @@
 "glacis|forward deployed engineer fde": "2026-12-18",
 "glean technologies|enterprise solutions engineer east": "2026-12-18",
 "glean technologies|forward deployed product manager": "2026-12-22",
+"glean|designated technical support engineer west": "2026-12-22",
 "glean|enterprise solutions engineer east": "2026-12-18",
 "glean|forward deployed product manager": "2026-12-18",
 "glean|forward deployed product manager consumer retail": "2026-12-18",
@@ -1342,12 +1343,13 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-22",
-"last_run": "2026-12-22T18:56:01+00:00",
+"last_run": "2026-12-22T19:11:10+00:00",
 "meh_buffer": [
 "\u2022 Sr. Product Manager at Cohere Health (up to $130k) <https://www.builtinchicago.org/job/sr-product-manager/13849791>",
 "\u2022 Product Manager, Automation Solutions at Signode (up to $140k) <https://www.builtinchicago.org/job/product-manager-automation-solutions/13850365>",
 "\u2022 Senior Product Manager at Loop Returns (up to $200k) <https://jobs.lever.co/loopreturns/dbd88604-f115-4e36-9d98-01b6ba42ba38>",
-"\u2022 Knowledge Base & Content Program Manager at Imprint (pay not listed) <https://jobs.ashbyhq.com/imprint/cc5cc0f8-8092-4d9d-a900-a879a2d693e7>"
+"\u2022 Knowledge Base & Content Program Manager at Imprint (pay not listed) <https://jobs.ashbyhq.com/imprint/cc5cc0f8-8092-4d9d-a900-a879a2d693e7>",
+"\u2022 Designated Technical Support Engineer - West at Glean (up to $170k) <https://job-boards.greenhouse.io/gleanwork/jobs/4734007005>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -2505,6 +2507,9 @@
 "ashby:snowflake:7e7eb6a8-fc30-46dd-b9d7-c881447b04c9": {
 "t": "2026-12-18",
 "tier": "stepping"
+},
+"ashby:snowflake:985889d2-d7a7-4ca4-9e4c-946d08e14655": {
+"t": "2026-12-22"
 },
 "ashby:snowflake:afaaccae-b713-4432-9c04-cc8b1be52d59": {
 "t": "2026-12-18",
@@ -6381,6 +6386,10 @@
 "greenhouse:gleanwork:4659407005": {
 "t": "2026-12-18",
 "tier": "stretch"
+},
+"greenhouse:gleanwork:4734007005": {
+"t": "2026-12-22",
+"tier": "meh"
 },
 "greenhouse:gleanwork:4755859005": {
 "t": "2026-12-18",
