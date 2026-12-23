@@ -371,6 +371,7 @@
 "databricks|senior forward deployed engineer industries": "2026-12-18",
 "databricks|senior forward deployed engineer public sector": "2026-12-18",
 "databricks|senior solutions architect": "2026-12-18",
+"databricks|senior solutions architect customerlake": "2026-12-23",
 "databricks|senior solutions engineer": "2026-12-18",
 "databricks|solutions architect": "2026-12-18",
 "databricks|solutions architect communications media entertainment and games": "2026-12-20",
@@ -1156,6 +1157,7 @@
 "sonarsource|technical account manager technical advisory": "2026-12-18",
 "sonrai security|sales engineer": "2026-12-18",
 "sora union|forward deployed engineer for sora union": "2026-12-18",
+"southern new hampshire university|ai solutions partner": "2026-12-23",
 "sovos|associate sales engineer": "2026-12-18",
 "sparetech gmbh|product manager forward deployed ai": "2026-12-19",
 "sparetech|product manager forward deployed ai": "2026-12-18",
@@ -1392,7 +1394,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-23",
-"last_run": "2026-12-23T19:51:19+00:00",
+"last_run": "2026-12-23T20:06:31+00:00",
 "meh_buffer": [
 "\u2022 Marketing Operations, Events Program Manager at Stripe (pay not listed) <https://stripe.com/jobs/search?gh_jid=8501492>",
 "\u2022 Senior Program Manager, Snacks & Beverages at Thrive Market (up to $140k) <https://thrivemarketjobs.com/job_posting.html?id=4567484009&gh_jid=4567484009>",
@@ -7536,6 +7538,10 @@
 "t": "2026-12-21",
 "tier": "meh"
 },
+"indeed:in-2e39775945c6ba51": {
+"t": "2026-12-23",
+"tier": "stretch"
+},
 "indeed:in-2ee175ffb5da3eae": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -8052,6 +8058,10 @@
 },
 "indeed:in-bb398e962d0abdc4": {
 "t": "2026-12-19",
+"tier": "ringer"
+},
+"indeed:in-bbb060651eca329a": {
+"t": "2026-12-23",
 "tier": "ringer"
 },
 "indeed:in-bbc5104587c37871": {
@@ -8998,6 +9008,8 @@
 "\u2022 Technical Sales Engineer- East at Pivot + Edge (up to $150k) <https://pivotandedge.recruitee.com/l/en/o/technical-sales-engineer-east?source=Indeed>",
 "\u2022 Diagnostics Solutions Consultant at Zoetis (pay not listed) <https://zoetis.wd5.myworkdayjobs.com/en-US/zoetis/job/US-OH-Remote/Diagnostics-Solutions-Consultant_JR00022442-1>",
 "\u2022 AI/ML Engineer II at Neural Earth (up to $160k) <https://www.builtinchicago.org/job/ai-ml-engineer-ii/13803482>",
-"\u2022 Forward Deployed Engineer, TopLine at Futuri Media (pay not listed) <https://ats.rippling.com/futuri-careers/jobs/33fc977c-63f8-44a0-ae71-a683bc314204?jobSite=Indeed>"
+"\u2022 Forward Deployed Engineer, TopLine at Futuri Media (pay not listed) <https://ats.rippling.com/futuri-careers/jobs/33fc977c-63f8-44a0-ae71-a683bc314204?jobSite=Indeed>",
+"\u2022 Sr. Solutions Architect, CustomerLake at Databricks (up to $301k) <https://grnh.se/3s3qqem82us>",
+"\u2022 AI Solutions Partner at Southern New Hampshire University (up to $128k) <https://jobs.snhu.edu/en/jobs/r0014949/ai-solutions-partner/>"
 ]
 }
