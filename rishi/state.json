@@ -1,6 +1,6 @@
 {
 "getro_since": {
-"jobs.8vc.com": 1798022276,
+"jobs.8vc.com": 1798024617,
 "jobs.accel.com": 1798023747,
 "jobs.craftventures.com": 1797943464,
 "jobs.foundrygroup.com": 1797943769,
@@ -8,11 +8,11 @@
 "jobs.ggvc.com": 1798020655,
 "jobs.headline.com": 1797864889,
 "jobs.hydeparkvp.com": 1797938171,
-"jobs.insightpartners.com": 1798020490,
+"jobs.insightpartners.com": 1798024915,
 "jobs.khoslaventures.com": 1798020749,
 "jobs.lererhippeau.com": 1798022203,
 "jobs.menlovc.com": 1798023747,
-"jobs.primary.vc": 1798021936,
+"jobs.primary.vc": 1798024915,
 "jobs.thrivecap.com": 1798022276,
 "jobs.uncorkcapital.com": 1797687733
 },
@@ -562,6 +562,7 @@
 "hammerspace|forward deployed engineer": "2026-12-18",
 "hanover insurance group|risk solutions consultant georgia": "2026-12-21",
 "hanover insurance group|senior cgl claims technical consultant litigation": "2026-12-18",
+"hansen technologies|presales consultant": "2026-12-23",
 "happyrobot|forward deployed engineer": "2026-12-18",
 "harbor harborglobal|consultant implementation engineer": "2026-12-18",
 "harmonic security|deployment engineer": "2026-12-18",
@@ -808,6 +809,7 @@
 "new relic|product manager data platform": "2026-12-21",
 "nexcess|cloud implementation engineer ii": "2026-12-18",
 "ngenium ai|pre sales engineer": "2026-12-21",
+"nice|product solution consultant": "2026-12-23",
 "nice|solution engineer": "2026-12-18",
 "nira energy|product manager": "2026-12-18",
 "nmi|product manager payments crm reporting": "2026-12-18",
@@ -1310,6 +1312,7 @@
 "vori|product support engineer": "2026-12-18",
 "voyager technologies|forward deployed engineer space electronics": "2026-12-18",
 "vsp vision care|senior business technical consultant treasury sap systems": "2026-12-18",
+"vultr|forward deployed engineer": "2026-12-23",
 "waterfall security solutions|customer solutions engineer": "2026-12-18",
 "waymo|external safety operations audit remediation program manager autonomous vehicles avs": "2026-12-18",
 "wd 40 company|solutions architect d365 f o": "2026-12-18",
@@ -1371,7 +1374,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-22",
-"last_run": "2026-12-23T11:12:04+00:00",
+"last_run": "2026-12-23T11:27:20+00:00",
 "meh_buffer": [
 "\u2022 Sr. Product Manager at Cohere Health (up to $130k) <https://www.builtinchicago.org/job/sr-product-manager/13849791>",
 "\u2022 Product Manager, Automation Solutions at Signode (up to $140k) <https://www.builtinchicago.org/job/product-manager-automation-solutions/13850365>",
@@ -7590,6 +7593,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-5b40877b44e1541e": {
+"t": "2026-12-23",
+"tier": "ringer"
+},
 "indeed:in-5f06bde1ca2ee634": {
 "t": "2026-12-22",
 "tier": "stepping"
@@ -7723,6 +7730,10 @@
 },
 "indeed:in-85d90a0de54ecfff": {
 "t": "2026-12-19"
+},
+"indeed:in-874ba93b6c21b861": {
+"t": "2026-12-23",
+"tier": "ringer"
 },
 "indeed:in-877018b10457ce77": {
 "t": "2026-12-20",
@@ -8119,6 +8130,9 @@
 "indeed:in-ff6d34df76bd9240": {
 "t": "2026-12-19",
 "tier": "stretch"
+},
+"indeed:in-ffde8928e0f7ebd7": {
+"t": "2026-12-23"
 },
 "lever:CollectlyInc:3970db26-a1e3-4312-84cc-9b93f84b880b": {
 "t": "2026-12-18",
@@ -8812,6 +8826,10 @@
 "t": "2026-12-18",
 "tier": "meh"
 },
+"wwr:https://weworkremotely.com/remote-jobs/vultr-forward-deployed-engineer": {
+"t": "2026-12-23",
+"tier": "stretch"
+},
 "wwr:https://weworkremotely.com/remote-jobs/wrike-senior-business-value-consultant": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -8836,6 +8854,9 @@
 "summary_buffer": [
 "\u2022 Forward Deployed Product Manager, Healthcare at Glean Technologies (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4659407005>",
 "\u2022 AI Solutions Engineer at Ampcus Inc (pay not listed) <https://www2.jobdiva.com/portal/?a=f6jdnwfgzljyt8nrqe1m5h4azs51kh0512je8vr38o1mau4o0pj56y1nwo2ig9o1&compid=-1#/jobs/33777734>",
-"\u2022 Sales Engineer at Fuse Finance (pay not listed) <https://app.pipol.me/jobs/fuse/d3f5f39b-3a78-450e-bdfe-948f747320b6>"
+"\u2022 Sales Engineer at Fuse Finance (pay not listed) <https://app.pipol.me/jobs/fuse/d3f5f39b-3a78-450e-bdfe-948f747320b6>",
+"\u2022 PreSales Consultant at Hansen Technologies (pay not listed) <https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/5453>",
+"\u2022 Product Solution Consultant at NiCE (up to $141k) <https://grnh.se/f1c37jc2teu>",
+"\u2022 Forward Deployed Engineer at Vultr (up to $160k) <https://weworkremotely.com/remote-jobs/vultr-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>"
 ]
 }
