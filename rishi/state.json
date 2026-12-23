@@ -1,7 +1,7 @@
 {
 "getro_since": {
 "jobs.8vc.com": 1798034995,
-"jobs.accel.com": 1798025407,
+"jobs.accel.com": 1798028423,
 "jobs.craftventures.com": 1798034995,
 "jobs.foundrygroup.com": 1797943769,
 "jobs.generalcatalyst.com": 1798030047,
@@ -501,6 +501,7 @@
 "fuse finance|sales engineer": "2026-12-23",
 "future|applied ai engineer": "2026-12-18",
 "futuri media|implementation engineer topline": "2026-12-18",
+"g2|solutions consultant": "2026-12-23",
 "gainsystems|solutions engineer presales": "2026-12-18",
 "gci communication|sales engineer i future opening": "2026-12-18",
 "gci communication|senior cloud platform solutions architect vm ware": "2026-12-23",
@@ -1381,7 +1382,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-23",
-"last_run": "2026-12-23T14:15:30+00:00",
+"last_run": "2026-12-23T14:30:38+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -1451,6 +1452,10 @@
 "ashby:Deepgram:1645ceac-3ef9-45ba-8386-49c7c43b14f0": {
 "t": "2026-12-18",
 "tier": "stretch"
+},
+"ashby:G2:1141a82f-6714-4582-8d7e-ac25c54e83da": {
+"dup": "ashby:G2:1141a82f-6714-4582-8d7e-ac25c54e83da",
+"t": "2026-12-23"
 },
 "ashby:Higharc:1a0b4edc-9c38-41e0-8699-6c646682a760": {
 "t": "2026-12-18",
@@ -8888,15 +8893,5 @@
 "tier": "meh"
 }
 },
-"summary_buffer": [
-"\u2022 Forward Deployed Product Manager, Healthcare at Glean Technologies (up to $280k) <https://job-boards.greenhouse.io/gleanwork/jobs/4659407005>",
-"\u2022 AI Solutions Engineer at Ampcus Inc (pay not listed) <https://www2.jobdiva.com/portal/?a=f6jdnwfgzljyt8nrqe1m5h4azs51kh0512je8vr38o1mau4o0pj56y1nwo2ig9o1&compid=-1#/jobs/33777734>",
-"\u2022 Sales Engineer at Fuse Finance (pay not listed) <https://app.pipol.me/jobs/fuse/d3f5f39b-3a78-450e-bdfe-948f747320b6>",
-"\u2022 PreSales Consultant at Hansen Technologies (pay not listed) <https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/5453>",
-"\u2022 Product Solution Consultant at NiCE (up to $141k) <https://grnh.se/f1c37jc2teu>",
-"\u2022 Forward Deployed Engineer at Vultr (up to $160k) <https://weworkremotely.com/remote-jobs/vultr-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>",
-"\u2022 Senior Cloud Platform Solutions Architect (VM Ware) at GCI Communication Corp. (pay not listed) <https://www.builtinchicago.org/job/senior-cloud-platform-solutions-architect-vm-ware/13880150>",
-"\u2022 Sales Solution Architect at Everspring (up to $120k) <https://everspring-inc.breezy.hr/p/5c9244ed1a8d-sales-solution-architect?source=indeed>",
-"\u2022 Sales Engineer at Ivanti (pay not listed) <https://www.builtinchicago.org/job/sales-engineer/13885244>"
-]
+"summary_buffer": []
 }
