@@ -7,7 +7,7 @@
 "jobs.generalcatalyst.com": 1798030047,
 "jobs.ggvc.com": 1798034628,
 "jobs.headline.com": 1797864889,
-"jobs.hydeparkvp.com": 1797938171,
+"jobs.hydeparkvp.com": 1798030272,
 "jobs.insightpartners.com": 1798029274,
 "jobs.khoslaventures.com": 1798034522,
 "jobs.lererhippeau.com": 1798034816,
@@ -1384,7 +1384,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-23",
-"last_run": "2026-12-23T16:02:29+00:00",
+"last_run": "2026-12-23T16:17:42+00:00",
 "meh_buffer": [
 "\u2022 Marketing Operations, Events Program Manager at Stripe (pay not listed) <https://stripe.com/jobs/search?gh_jid=8501492>"
 ],
@@ -3293,6 +3293,11 @@
 "builtin:12130965": {
 "dup": "greenhouse:samsara:8353150",
 "t": "2026-12-18"
+},
+"builtin:12133915": {
+"drop": "asks 6+ years",
+"t": "2026-12-23",
+"tier": null
 },
 "builtin:12155001": {
 "t": "2026-12-18",
