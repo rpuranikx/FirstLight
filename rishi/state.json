@@ -37,6 +37,7 @@
 "aderant|senior technical consultant": "2026-12-18",
 "aderant|technical consultant": "2026-12-18",
 "adobe|sales solutions specialist": "2026-12-18",
+"adp|workforce management solutions consultant": "2026-12-23",
 "advance local|ai solutions engineer": "2026-12-18",
 "advyzon|product manager institutional": "2026-12-18",
 "adyen|implementation engineer": "2026-12-18",
@@ -762,6 +763,7 @@
 "moder|forward deployed ai engineer": "2026-12-18",
 "modmed|pre sales solutions consultant financial": "2026-12-18",
 "modus create|data engineer forward deployed": "2026-12-19",
+"modus create|database engineer forward deployed": "2026-12-23",
 "molex|technical sales engineer hyperscaler": "2026-12-19",
 "monarch|it support engineer": "2026-12-18",
 "mongodb|product manager tax and treasury systems": "2026-12-18",
@@ -1366,7 +1368,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-22",
-"last_run": "2026-12-23T06:53:29+00:00",
+"last_run": "2026-12-23T07:08:44+00:00",
 "meh_buffer": [
 "\u2022 Sr. Product Manager at Cohere Health (up to $130k) <https://www.builtinchicago.org/job/sr-product-manager/13849791>",
 "\u2022 Product Manager, Automation Solutions at Signode (up to $140k) <https://www.builtinchicago.org/job/product-manager-automation-solutions/13850365>",
@@ -7482,6 +7484,10 @@
 "indeed:in-492bedab721079b7": {
 "t": "2026-12-22"
 },
+"indeed:in-497318ee04090411": {
+"t": "2026-12-23",
+"tier": "stretch"
+},
 "indeed:in-498c7364183f77d9": {
 "t": "2026-12-18",
 "tier": "stretch"
@@ -7859,6 +7865,10 @@
 },
 "indeed:in-ae7ad0beb6deb9a5": {
 "t": "2026-12-21",
+"tier": "ringer"
+},
+"indeed:in-b42c9d163b5d1005": {
+"t": "2026-12-23",
 "tier": "ringer"
 },
 "indeed:in-b6ac7ac7dae85013": {
@@ -8796,15 +8806,5 @@
 "tier": "meh"
 }
 },
-"summary_buffer": [
-"\u2022 Tax Advisory AI Solutions Specialist at Thomson Reuters (up to $222k) <https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>",
-"\u2022 Senior Sales Engineer at Clear Capital (up to $150k) <https://jobs.lever.co/clearcapital/aea0470b-6f29-4ca5-be59-8bad76c11084?lever-source=Indeed>",
-"\u2022 Mid Market Solutions Architect at AssetWatch (up to $240k) <https://www.builtinchicago.org/job/mid-market-solutions-architect/13866407>",
-"\u2022 Solutions Architect at SKAI LABS LTD (up to $140k) <https://skai.io/company/careers/chicago-united-states/solutions-architect/?coref=1.11.p8A_4E1E>",
-"\u2022 Sales Engineer at Legion Security (pay not listed) <https://careers.legionsecurity.ai/sales-engineer#apply>",
-"\u2022 Solutions Sales Engineer I at Park Place Technologies (pay not listed) <https://www.builtinchicago.org/job/solutions-sales-engineer-i/13870219>",
-"\u2022 AI Engineer at The Segerdahl Corporation (pay not listed) <https://www.builtinchicago.org/job/ai-engineer/13871135>",
-"\u2022 Remote Solutions Consultant at The Wittern Group (pay not listed) <https://secure.entertimeonline.com/ta/6145341.careers?ShowJob=1074029271>",
-"\u2022 Forward Deployed Engineer - Automotive at P-1 AI (up to $220k) <https://www.builtinchicago.org/job/forward-deployed-engineer-automotive/13873718>"
-]
+"summary_buffer": []
 }
