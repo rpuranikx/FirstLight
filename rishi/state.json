@@ -1078,6 +1078,7 @@
 "singlestore|forward deployment engineer": "2026-12-18",
 "singular|senior solutions engineer": "2026-12-18",
 "skai labs|forward deployed engineer": "2026-12-18",
+"skai labs|solutions architect": "2026-12-23",
 "skai|forward deployed engineer": "2026-12-18",
 "skai|solutions architect": "2026-12-22",
 "sky climber|commercial construction sales engineer": "2026-12-18",
@@ -1359,7 +1360,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-22",
-"last_run": "2026-12-23T02:33:37+00:00",
+"last_run": "2026-12-23T02:48:48+00:00",
 "meh_buffer": [
 "\u2022 Sr. Product Manager at Cohere Health (up to $130k) <https://www.builtinchicago.org/job/sr-product-manager/13849791>",
 "\u2022 Product Manager, Automation Solutions at Signode (up to $140k) <https://www.builtinchicago.org/job/product-manager-automation-solutions/13850365>",
@@ -7236,6 +7237,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-0a1225c7a28ded20": {
+"t": "2026-12-23",
+"tier": "ringer"
+},
 "indeed:in-0be75f4dcdf7697d": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -8757,6 +8762,7 @@
 "summary_buffer": [
 "\u2022 Tax Advisory AI Solutions Specialist at Thomson Reuters (up to $222k) <https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>",
 "\u2022 Senior Sales Engineer at Clear Capital (up to $150k) <https://jobs.lever.co/clearcapital/aea0470b-6f29-4ca5-be59-8bad76c11084?lever-source=Indeed>",
-"\u2022 Mid Market Solutions Architect at AssetWatch (up to $240k) <https://www.builtinchicago.org/job/mid-market-solutions-architect/13866407>"
+"\u2022 Mid Market Solutions Architect at AssetWatch (up to $240k) <https://www.builtinchicago.org/job/mid-market-solutions-architect/13866407>",
+"\u2022 Solutions Architect at SKAI LABS LTD (up to $140k) <https://skai.io/company/careers/chicago-united-states/solutions-architect/?coref=1.11.p8A_4E1E>"
 ]
 }
