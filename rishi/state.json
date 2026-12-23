@@ -215,6 +215,7 @@
 "celerdata|presales solutions architect": "2026-12-18",
 "celonis|applied ai value consultant": "2026-12-18",
 "celonis|senior ai applied value architect": "2026-12-18",
+"celonis|senior deployment engineer public sector": "2026-12-23",
 "celonis|senior value engineer federal": "2026-12-18",
 "celonis|senior value engineer manufacturing": "2026-12-18",
 "censys|senior detection and deception engineer applied ai intelligence": "2026-12-18",
@@ -1383,7 +1384,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-23",
-"last_run": "2026-12-23T15:47:08+00:00",
+"last_run": "2026-12-23T16:02:29+00:00",
 "meh_buffer": [
 "\u2022 Marketing Operations, Events Program Manager at Stripe (pay not listed) <https://stripe.com/jobs/search?gh_jid=8501492>"
 ],
@@ -6276,6 +6277,10 @@
 "t": "2026-12-18",
 "tier": "meh"
 },
+"greenhouse:celonis:7686200003": {
+"t": "2026-12-23",
+"tier": "stepping"
+},
 "greenhouse:celonis:7817254003": {
 "t": "2026-12-18",
 "tier": "meh"
@@ -8905,5 +8910,7 @@
 "tier": "meh"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Senior Deployment Engineer - Public Sector at Celonis (up to $155k) <https://job-boards.greenhouse.io/celonis/jobs/7686200003?gh_jid=7686200003>"
+]
 }
