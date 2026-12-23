@@ -1380,24 +1380,9 @@
 "zscaler|critical accounts program manager": "2026-12-18",
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
-"last_daily": "2026-12-22",
-"last_run": "2026-12-23T13:44:55+00:00",
-"meh_buffer": [
-"\u2022 Sr. Product Manager at Cohere Health (up to $130k) <https://www.builtinchicago.org/job/sr-product-manager/13849791>",
-"\u2022 Product Manager, Automation Solutions at Signode (up to $140k) <https://www.builtinchicago.org/job/product-manager-automation-solutions/13850365>",
-"\u2022 Senior Product Manager at Loop Returns (up to $200k) <https://jobs.lever.co/loopreturns/dbd88604-f115-4e36-9d98-01b6ba42ba38>",
-"\u2022 Knowledge Base & Content Program Manager at Imprint (pay not listed) <https://jobs.ashbyhq.com/imprint/cc5cc0f8-8092-4d9d-a900-a879a2d693e7>",
-"\u2022 Designated Technical Support Engineer - West at Glean (up to $170k) <https://job-boards.greenhouse.io/gleanwork/jobs/4734007005>",
-"\u2022 Tech Product Manager at Optum (up to $130k) <https://www.builtinchicago.org/job/tech-product-manager/13855755>",
-"\u2022 Digital Product Manager, Core Experience at Zoro (up to $159k) <https://www.builtinchicago.org/job/digital-product-manager-core-experience/13859742>",
-"\u2022 Senior Product Manager, Clinical Quality at Reveleer (up to $160k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383>",
-"\u2022 Product Manager II at Priority Tax Relief (up to $125k) <https://weworkremotely.com/remote-jobs/priority-tax-relief-product-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>",
-"\u2022 Product Manager II, Core Product at Jerry (up to $180k) <https://www.builtinchicago.org/job/senior-product-manager-2x-yc-founder-mentorship/13792157>",
-"\u2022 Product Manager - Vendor Oversight/Payer background at CareSource (up to $198k) <https://www.builtinchicago.org/job/product-manager-vendor-oversight-payer-background/13885797>",
-"\u2022 Builder - Product Manager III at ECI Software Solutions (pay not listed) <https://www.builtinchicago.org/job/builder-product-manager-iii/13836334>",
-"\u2022 Product Manager at Habitat Health (up to $170k) <https://www.builtinchicago.org/job/product-manager/11691945>",
-"\u2022 Product Manager (Care Management) at Inovalon (up to $145k) <https://www.builtinchicago.org/job/product-manager-care-management/13832881>"
-],
+"last_daily": "2026-12-23",
+"last_run": "2026-12-23T14:00:13+00:00",
+"meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
 "t": "2026-12-18",
@@ -5353,6 +5338,11 @@
 "builtin:13885797": {
 "t": "2026-12-23",
 "tier": "meh"
+},
+"builtin:13886822": {
+"drop": "asks 8+ years",
+"t": "2026-12-23",
+"tier": null
 },
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
