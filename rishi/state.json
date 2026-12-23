@@ -1,6 +1,6 @@
 {
 "getro_since": {
-"jobs.8vc.com": 1798029934,
+"jobs.8vc.com": 1798032818,
 "jobs.accel.com": 1798025407,
 "jobs.craftventures.com": 1797943464,
 "jobs.foundrygroup.com": 1797943769,
@@ -209,6 +209,7 @@
 "cardinal health|senior consultant enterprise solution specialist": "2026-12-21",
 "careersoft links private limited|rhapsody integration engineer": "2026-12-18",
 "caresource|digital product manager ii": "2026-12-21",
+"caresource|product manager vendor oversight payer background": "2026-12-23",
 "catena labs|forward deployed engineer": "2026-12-18",
 "cdw|forward deployed engineer gcp public sector": "2026-12-18",
 "celerdata|presales solutions architect": "2026-12-18",
@@ -411,6 +412,7 @@
 "earnin|senior product manager payroll": "2026-12-18",
 "eastern communications|strategic solutions engineer": "2026-12-18",
 "eaton|senior outside sales engineer": "2026-12-18",
+"eci software solutions|builder product manager iii": "2026-12-23",
 "eci software solutions|senior sales engineer": "2026-12-20",
 "edci|solutions consultant i": "2026-12-18",
 "efficio|forward deployed engineer ai for retail supply chain": "2026-12-18",
@@ -561,6 +563,7 @@
 "guidepoint security|sase implementation engineer zscaler netskope cato mid atlantic region remote est preferred": "2026-12-18",
 "guru|senior sales engineer": "2026-12-18",
 "gxo logistics|senior solutions engineer remote": "2026-12-18",
+"habitat health|product manager": "2026-12-23",
 "hammerspace|forward deployed engineer": "2026-12-18",
 "hanover insurance group|risk solutions consultant georgia": "2026-12-21",
 "hanover insurance group|senior cgl claims technical consultant litigation": "2026-12-18",
@@ -640,6 +643,7 @@
 "information technology strategies|cloud solutions engineer": "2026-12-21",
 "inngest|solutions architect": "2026-12-18",
 "innovative solutions|pre sales solutions architect": "2026-12-18",
+"inovalon|product manager care management": "2026-12-23",
 "inspira financial|health benefit product manager remote": "2026-12-18",
 "instacart|sales engineer": "2026-12-18",
 "instrumentl|founding solutions consultant": "2026-12-18",
@@ -1377,7 +1381,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-22",
-"last_run": "2026-12-23T13:29:37+00:00",
+"last_run": "2026-12-23T13:44:55+00:00",
 "meh_buffer": [
 "\u2022 Sr. Product Manager at Cohere Health (up to $130k) <https://www.builtinchicago.org/job/sr-product-manager/13849791>",
 "\u2022 Product Manager, Automation Solutions at Signode (up to $140k) <https://www.builtinchicago.org/job/product-manager-automation-solutions/13850365>",
@@ -1388,7 +1392,11 @@
 "\u2022 Digital Product Manager, Core Experience at Zoro (up to $159k) <https://www.builtinchicago.org/job/digital-product-manager-core-experience/13859742>",
 "\u2022 Senior Product Manager, Clinical Quality at Reveleer (up to $160k) <https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383>",
 "\u2022 Product Manager II at Priority Tax Relief (up to $125k) <https://weworkremotely.com/remote-jobs/priority-tax-relief-product-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>",
-"\u2022 Product Manager II, Core Product at Jerry (up to $180k) <https://www.builtinchicago.org/job/senior-product-manager-2x-yc-founder-mentorship/13792157>"
+"\u2022 Product Manager II, Core Product at Jerry (up to $180k) <https://www.builtinchicago.org/job/senior-product-manager-2x-yc-founder-mentorship/13792157>",
+"\u2022 Product Manager - Vendor Oversight/Payer background at CareSource (up to $198k) <https://www.builtinchicago.org/job/product-manager-vendor-oversight-payer-background/13885797>",
+"\u2022 Builder - Product Manager III at ECI Software Solutions (pay not listed) <https://www.builtinchicago.org/job/builder-product-manager-iii/13836334>",
+"\u2022 Product Manager at Habitat Health (up to $170k) <https://www.builtinchicago.org/job/product-manager/11691945>",
+"\u2022 Product Manager (Care Management) at Inovalon (up to $145k) <https://www.builtinchicago.org/job/product-manager-care-management/13832881>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -3045,6 +3053,10 @@
 "builtin:11690355": {
 "t": "2026-12-18",
 "tier": "stepping"
+},
+"builtin:11691945": {
+"t": "2026-12-23",
+"tier": "meh"
 },
 "builtin:11698077": {
 "drop": "asks 7+ years",
@@ -5169,6 +5181,14 @@
 "t": "2026-12-22",
 "tier": "ringer"
 },
+"builtin:13832881": {
+"t": "2026-12-23",
+"tier": "meh"
+},
+"builtin:13836334": {
+"t": "2026-12-23",
+"tier": "meh"
+},
 "builtin:13836628": {
 "t": "2026-12-22",
 "tier": "stretch"
@@ -5329,6 +5349,10 @@
 "builtin:13885244": {
 "t": "2026-12-23",
 "tier": "ringer"
+},
+"builtin:13885797": {
+"t": "2026-12-23",
+"tier": "meh"
 },
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
