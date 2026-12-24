@@ -180,6 +180,7 @@
 "boomi|services solutions architect": "2026-12-18",
 "booz allen hamilton|enterprise solutions architect": "2026-12-18",
 "boredm|implementation engineer": "2026-12-18",
+"boredm|solutions engineer civil design": "2026-12-24",
 "boston consulting group|senior forward deployed ai engineer ai safety united states bcg x": "2026-12-18",
 "boston scientific|field sales engineer nmd remote": "2026-12-18",
 "boulevard|ai engineer customer experience": "2026-12-24",
@@ -1408,7 +1409,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-23",
-"last_run": "2026-12-24T09:20:20+00:00",
+"last_run": "2026-12-24T09:35:31+00:00",
 "meh_buffer": [
 "\u2022 Marketing Operations, Events Program Manager at Stripe (pay not listed) <https://stripe.com/jobs/search?gh_jid=8501492>",
 "\u2022 Senior Program Manager, Snacks & Beverages at Thrive Market (up to $140k) <https://thrivemarketjobs.com/job_posting.html?id=4567484009&gh_jid=4567484009>",
@@ -5468,6 +5469,10 @@
 "t": "2026-12-24",
 "tier": "stretch"
 },
+"builtin:13933194": {
+"t": "2026-12-24",
+"tier": "ringer"
+},
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
 "t": "2026-12-19",
@@ -7838,6 +7843,9 @@
 "t": "2026-12-18",
 "tier": "stretch"
 },
+"indeed:in-671354c2a52e6dd9": {
+"t": "2026-12-24"
+},
 "indeed:in-6d1a4df2e531b7c0": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -9089,15 +9097,5 @@
 "tier": "meh"
 }
 },
-"summary_buffer": [
-"\u2022 Audit/Accounting AI Solutions Specialist at Thomson Reuters (up to $169k) <https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431>",
-"\u2022 Origami Technical Consultant at G MASS Consulting (pay not listed) <https://www.builtinchicago.org/job/origami-technical-consultant/13910691>",
-"\u2022 Deployment Strategist at Harness (up to $169k) <https://www.harness.io/company/jobs/apply?gh_jid=5324666007&gh_jid=5324666007>",
-"\u2022 Applied AI Partner at Raydar (up to $350k) <https://www.builtinchicago.org/job/applied-ai-partner/13928226>",
-"\u2022 Implementation Engineer - Identity Threat Detection & Response (Remote, IND) at CrowdStrike (pay not listed) <https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453>",
-"\u2022 AI Engineer, Customer Experience at Boulevard (up to $175k) <https://www.builtinchicago.org/job/ai-engineer-customer-experience/13929570>",
-"\u2022 Sales Engineer, Bushings & Sleeve Bearings at HEF USA (pay not listed) <http://www.hefusa.net/careers.html?gnk=job&gni=8a7885aca1f5f45201a20d8976eb7c51&gns=Indeed+Free>",
-"\u2022 Sales Engineer at W.A Tompkins Co. Inc (pay not listed) <https://watco.applytojob.com/apply/SHVH0HrWUZ/Sales-Engineer?source=INDE&~>",
-"\u2022 Senior AI Forward Deployed Engineer (FDE) \u2013 Genesys Cloud & Agentic AI at Genesys (up to $149k) <https://www.builtinchicago.org/job/senior-ai-forward-deployed-engineer-fde-genesys-cloud-agentic-ai/13932514>"
-]
+"summary_buffer": []
 }
