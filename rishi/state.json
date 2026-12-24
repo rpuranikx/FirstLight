@@ -630,6 +630,8 @@
 "hudl|product manager ice hockey": "2026-12-18",
 "hudu|product manager": "2026-12-21",
 "hud|forward deployed research engineer": "2026-12-18",
+"hud|product manager marketplace": "2026-12-24",
+"hud|product manager platform": "2026-12-24",
 "human interest|product manager ai augmented": "2026-12-18",
 "human interest|senior technical program manager": "2026-12-18",
 "huntress|channel sales engineer ii": "2026-12-18",
@@ -976,6 +978,7 @@
 "rapidfort|solutions engineer u s enterprise": "2026-12-18",
 "raspberry ai|product manager core design experience": "2026-12-18",
 "ravenna|ai engineer": "2026-12-18",
+"raydar|applied ai partner": "2026-12-24",
 "raydar|senior forward deployed engineer": "2026-12-18",
 "re build|senior forward deployed engineer": "2026-12-21",
 "recidiviz|forward deployed software engineer": "2026-12-18",
@@ -1400,13 +1403,15 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-23",
-"last_run": "2026-12-24T04:00:03+00:00",
+"last_run": "2026-12-24T04:15:15+00:00",
 "meh_buffer": [
 "\u2022 Marketing Operations, Events Program Manager at Stripe (pay not listed) <https://stripe.com/jobs/search?gh_jid=8501492>",
 "\u2022 Senior Program Manager, Snacks & Beverages at Thrive Market (up to $140k) <https://thrivemarketjobs.com/job_posting.html?id=4567484009&gh_jid=4567484009>",
 "\u2022 Senior Product Manager, Mobile at Quo (up to $215k) <https://jobs.ashbyhq.com/quo/5089e2d1-e1a2-4a51-a95c-f7877cf60f7a>",
 "\u2022 Technical Product Manager (AI) - PromoMats - Commercial Content at Veeva Systems (up to $165k) <https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs>",
-"\u2022 Technical Account Manager at Box (up to $120k) <https://grnh.se/u5fsnxsu1us>"
+"\u2022 Technical Account Manager at Box (up to $120k) <https://grnh.se/u5fsnxsu1us>",
+"\u2022 Product Manager, Marketplace at HUD (up to $225k) <https://jobs.ashbyhq.com/hud/c7910863-f102-46df-9adb-f70afed28820>",
+"\u2022 Product Manager, Platform at HUD (up to $225k) <https://jobs.ashbyhq.com/hud/ed3cca5d-1662-4312-9756-8cb61d63d4cf>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -2088,6 +2093,14 @@
 "ashby:hud:4d61c93c-d17e-4ea1-9e17-85ca66a8db79": {
 "t": "2026-12-18",
 "tier": "stretch"
+},
+"ashby:hud:c7910863-f102-46df-9adb-f70afed28820": {
+"t": "2026-12-24",
+"tier": "meh"
+},
+"ashby:hud:ed3cca5d-1662-4312-9756-8cb61d63d4cf": {
+"t": "2026-12-24",
+"tier": "meh"
 },
 "ashby:illumio:47cb8a57-c44e-426c-828a-ccdf4f60424e": {
 "t": "2026-12-18",
@@ -5437,6 +5450,10 @@
 },
 "builtin:13926311": {
 "t": "2026-12-24"
+},
+"builtin:13928226": {
+"t": "2026-12-24",
+"tier": "stretch"
 },
 "builtin:8215017": {
 "drop": "listing expired 2026-09-23",
@@ -9047,6 +9064,7 @@
 "summary_buffer": [
 "\u2022 Audit/Accounting AI Solutions Specialist at Thomson Reuters (up to $169k) <https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431>",
 "\u2022 Origami Technical Consultant at G MASS Consulting (pay not listed) <https://www.builtinchicago.org/job/origami-technical-consultant/13910691>",
-"\u2022 Deployment Strategist at Harness (up to $169k) <https://www.harness.io/company/jobs/apply?gh_jid=5324666007&gh_jid=5324666007>"
+"\u2022 Deployment Strategist at Harness (up to $169k) <https://www.harness.io/company/jobs/apply?gh_jid=5324666007&gh_jid=5324666007>",
+"\u2022 Applied AI Partner at Raydar (up to $350k) <https://www.builtinchicago.org/job/applied-ai-partner/13928226>"
 ]
 }
