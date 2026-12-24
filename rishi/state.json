@@ -533,6 +533,7 @@
 "gitlab|senior solutions architect east enterprise team": "2026-12-18",
 "gitlab|solutions architect": "2026-12-18",
 "gitlab|solutions architect federal": "2026-12-18",
+"gitlab|solutions architect financial services": "2026-12-24",
 "gitlab|solutions architect pubsec": "2026-12-18",
 "gitlab|solutions architect sled east": "2026-12-18",
 "glacis|forward deployed engineer fde": "2026-12-18",
@@ -1419,7 +1420,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-24",
-"last_run": "2026-12-24T17:12:24+00:00",
+"last_run": "2026-12-24T17:27:37+00:00",
 "meh_buffer": [
 "\u2022 Product Manager, Payments at HighlightTA (up to $140k) <https://www.builtinchicago.org/job/product-manager-payments/13928319>",
 "\u2022 Product Manager at Ngainitr (pay not listed) <https://www.builtinchicago.org/job/product-manager/13920907>",
@@ -6780,6 +6781,10 @@
 "dup": "indeed:in-c5a617fcd6d10cbe",
 "t": "2026-12-18"
 },
+"greenhouse:gitlab:8995480002": {
+"t": "2026-12-24",
+"tier": "ringer"
+},
 "greenhouse:gleanwork:4508312005": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -9197,6 +9202,7 @@
 "\u2022 Sales Engineer at Eaton (pay not listed) <https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=80271&lang=en_US&jobPipeline=Indeed>",
 "\u2022 Solutions Consultant at G2 Crowd (up to $125k) <https://jobs.ashbyhq.com/G2/1141a82f-6714-4582-8d7e-ac25c54e83da>",
 "\u2022 Sr. Platform Implementation Engineer-1012 at Inspira Financial (up to $150k) <https://www.builtinchicago.org/job/sr-platform-implementation-engineer-1012/13939397>",
-"\u2022 Senior Solutions Engineer, Metal Fabrication & Welding at Xometry (up to $150k) <https://www.builtinchicago.org/job/senior-solutions-engineer-metal-fabrication-welding/13943800>"
+"\u2022 Senior Solutions Engineer, Metal Fabrication & Welding at Xometry (up to $150k) <https://www.builtinchicago.org/job/senior-solutions-engineer-metal-fabrication-welding/13943800>",
+"\u2022 Solutions Architect - Financial Services at GitLab (up to $159k) <https://job-boards.greenhouse.io/gitlab/jobs/8995480002>"
 ]
 }
