@@ -605,6 +605,7 @@
 "hex|sales engineer enterprise": "2026-12-18",
 "hi rasmus|senior product manager integrations": "2026-12-18",
 "higharc|senior product manager studio data platform": "2026-12-18",
+"highlightta|product manager payments": "2026-12-24",
 "highmark health|product manager": "2026-12-18",
 "highmark health|product manager medicare shopping and enrollment": "2026-12-18",
 "highmark health|product manager provider administration": "2026-12-18",
@@ -838,6 +839,7 @@
 "neural earth|ai ml engineer ii": "2026-12-23",
 "new relic|product manager data platform": "2026-12-21",
 "nexcess|cloud implementation engineer ii": "2026-12-18",
+"ngainitr|product manager": "2026-12-24",
 "ngenium ai|pre sales engineer": "2026-12-21",
 "nice|product solution consultant": "2026-12-23",
 "nice|solution engineer": "2026-12-18",
@@ -871,6 +873,7 @@
 "oneleet|fullstack engineer ai implementation": "2026-12-18",
 "oneleet|product manager": "2026-12-18",
 "onespan|technical consultant cybersecurity": "2026-12-21",
+"onterris|product manager drinking water": "2026-12-24",
 "ontic technologies|solutions consultant": "2026-12-18",
 "ontic|solutions consultant": "2026-12-18",
 "openai|applied ai architect": "2026-12-18",
@@ -1415,8 +1418,12 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-24",
-"last_run": "2026-12-24T15:10:41+00:00",
-"meh_buffer": [],
+"last_run": "2026-12-24T15:25:50+00:00",
+"meh_buffer": [
+"\u2022 Product Manager, Payments at HighlightTA (up to $140k) <https://www.builtinchicago.org/job/product-manager-payments/13928319>",
+"\u2022 Product Manager at Ngainitr (pay not listed) <https://www.builtinchicago.org/job/product-manager/13920907>",
+"\u2022 Product Manager - Drinking Water at Onterris (up to $150k) <https://www.builtinchicago.org/job/product-manager-drinking-water/13900857>"
+],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
 "t": "2026-12-18",
@@ -3008,6 +3015,12 @@
 "t": "2026-12-18",
 "tier": "stretch"
 },
+"builtin:11384544": {
+"t": "2026-12-24"
+},
+"builtin:11384547": {
+"t": "2026-12-24"
+},
 "builtin:11388269": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -3436,6 +3449,11 @@
 "builtin:12239648": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"builtin:12248818": {
+"drop": "asks 7+ years",
+"t": "2026-12-24",
+"tier": null
 },
 "builtin:12252243": {
 "t": "2026-12-18",
@@ -5442,8 +5460,17 @@
 "t": "2026-12-23",
 "tier": null
 },
+"builtin:13900857": {
+"t": "2026-12-24",
+"tier": "meh"
+},
 "builtin:13901292": {
 "t": "2026-12-23"
+},
+"builtin:13903312": {
+"drop": "asks 7+ years",
+"t": "2026-12-24",
+"tier": null
 },
 "builtin:13910691": {
 "t": "2026-12-23",
@@ -5452,12 +5479,25 @@
 "builtin:13917428": {
 "t": "2026-12-23"
 },
+"builtin:13920907": {
+"t": "2026-12-24",
+"tier": "meh"
+},
 "builtin:13926311": {
 "t": "2026-12-24"
 },
 "builtin:13928226": {
 "t": "2026-12-24",
 "tier": "stretch"
+},
+"builtin:13928319": {
+"t": "2026-12-24",
+"tier": "meh"
+},
+"builtin:13929069": {
+"drop": "asks 6+ years",
+"t": "2026-12-24",
+"tier": null
 },
 "builtin:13929570": {
 "t": "2026-12-24",
