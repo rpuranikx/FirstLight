@@ -1430,7 +1430,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-24",
-"last_run": "2026-12-25T06:24:44+00:00",
+"last_run": "2026-12-25T06:40:08+00:00",
 "meh_buffer": [
 "\u2022 Product Manager, Payments at HighlightTA (up to $140k) <https://www.builtinchicago.org/job/product-manager-payments/13928319>",
 "\u2022 Product Manager at Ngainitr (pay not listed) <https://www.builtinchicago.org/job/product-manager/13920907>",
@@ -8317,6 +8317,9 @@
 "indeed:in-c04473631dbad071": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"indeed:in-c3469dbbc65d6f29": {
+"t": "2026-12-25"
 },
 "indeed:in-c3c573a5ef1e389c": {
 "t": "2026-12-25",
