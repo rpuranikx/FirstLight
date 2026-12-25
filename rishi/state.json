@@ -254,6 +254,7 @@
 "cisco|senior specialist solutions engineer architectures usa": "2026-12-18",
 "cisco|solutions architect": "2026-12-18",
 "cisco|solutions engineer": "2026-12-18",
+"cisco|solutions engineer apo federal": "2026-12-25",
 "cisco|solutions engineer commercial": "2026-12-25",
 "cisco|solutions engineer federal splunk remote": "2026-12-18",
 "cisco|solutions engineer splunk": "2026-12-18",
@@ -1430,7 +1431,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-24",
-"last_run": "2026-12-25T06:55:33+00:00",
+"last_run": "2026-12-25T07:10:47+00:00",
 "meh_buffer": [
 "\u2022 Product Manager, Payments at HighlightTA (up to $140k) <https://www.builtinchicago.org/job/product-manager-payments/13928319>",
 "\u2022 Product Manager at Ngainitr (pay not listed) <https://www.builtinchicago.org/job/product-manager/13920907>",
@@ -7971,6 +7972,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-63994095e36e6c97": {
+"t": "2026-12-25",
+"tier": "ringer"
+},
 "indeed:in-64e3c0580f787e93": {
 "t": "2026-12-22",
 "tier": "stretch"
@@ -9271,6 +9276,7 @@
 "\u2022 Senior Sales Engineer - US at Slate Technologies (pay not listed) <https://slatetechnologies.applytojob.com/apply/cZw4D4S3zX/Senior-Sales-Engineer-US?source=INDE&~>",
 "\u2022 Solutions Engineer - Commercial at Cisco (up to $281k) <https://careers.cisco.com/global/en/job/2032773>",
 "\u2022 Senior Sales Engineer at Fortive (pay not listed) <https://www.builtinchicago.org/job/senior-sales-engineer/13653432>",
-"\u2022 Solutions Consultant at Palo Alto Networks (up to $244k) <https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Lincoln-United-States-of-America/Solutions-Consultant_JR-024712-1>"
+"\u2022 Solutions Consultant at Palo Alto Networks (up to $244k) <https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Lincoln-United-States-of-America/Solutions-Consultant_JR-024712-1>",
+"\u2022 Solutions Engineer, APO - Federal at Cisco (up to $308k) <https://careers.cisco.com/global/en/job/2034702>"
 ]
 }
