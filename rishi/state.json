@@ -254,6 +254,7 @@
 "cisco|senior specialist solutions engineer architectures usa": "2026-12-18",
 "cisco|solutions architect": "2026-12-18",
 "cisco|solutions engineer": "2026-12-18",
+"cisco|solutions engineer commercial": "2026-12-25",
 "cisco|solutions engineer federal splunk remote": "2026-12-18",
 "cisco|solutions engineer splunk": "2026-12-18",
 "cisco|solutions engineer splunk remote": "2026-12-18",
@@ -493,6 +494,7 @@
 "flume health|forward deployed program manager": "2026-12-18",
 "folio|software engineer forward deployed": "2026-12-18",
 "forgd|applied ai architect north america": "2026-12-18",
+"fortive|senior sales engineer": "2026-12-25",
 "fortune brands innovations|product manager bathroom": "2026-12-18",
 "fortune brands innovations|senior product manager filtration": "2026-12-18",
 "fourkites|associate product manager": "2026-12-18",
@@ -1426,7 +1428,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-24",
-"last_run": "2026-12-25T00:49:23+00:00",
+"last_run": "2026-12-25T01:04:42+00:00",
 "meh_buffer": [
 "\u2022 Product Manager, Payments at HighlightTA (up to $140k) <https://www.builtinchicago.org/job/product-manager-payments/13928319>",
 "\u2022 Product Manager at Ngainitr (pay not listed) <https://www.builtinchicago.org/job/product-manager/13920907>",
@@ -4759,6 +4761,10 @@
 },
 "builtin:13653008": {
 "t": "2026-12-18",
+"tier": "ringer"
+},
+"builtin:13653432": {
+"t": "2026-12-25",
 "tier": "ringer"
 },
 "builtin:13657069": {
@@ -8302,6 +8308,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-c3c573a5ef1e389c": {
+"t": "2026-12-25",
+"tier": "ringer"
+},
 "indeed:in-c5a617fcd6d10cbe": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -9241,6 +9251,8 @@
 }
 },
 "summary_buffer": [
-"\u2022 Senior Sales Engineer - US at Slate Technologies (pay not listed) <https://slatetechnologies.applytojob.com/apply/cZw4D4S3zX/Senior-Sales-Engineer-US?source=INDE&~>"
+"\u2022 Senior Sales Engineer - US at Slate Technologies (pay not listed) <https://slatetechnologies.applytojob.com/apply/cZw4D4S3zX/Senior-Sales-Engineer-US?source=INDE&~>",
+"\u2022 Solutions Engineer - Commercial at Cisco (up to $281k) <https://careers.cisco.com/global/en/job/2032773>",
+"\u2022 Senior Sales Engineer at Fortive (pay not listed) <https://www.builtinchicago.org/job/senior-sales-engineer/13653432>"
 ]
 }
