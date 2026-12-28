@@ -281,6 +281,7 @@
 "clipboard|technical support engineer": "2026-12-18",
 "cloudflare|senior customer engineer sled chicago or st louis": "2026-12-18",
 "cloudflare|senior solutions engineer cloudflare one sase sse brazil": "2026-12-18",
+"clutch withclutch com|senior forward deployed engineer": "2026-12-28",
 "clutch withclutch com|senior implementation engineer": "2026-12-18",
 "clutch|senior forward deployed engineer": "2026-12-18",
 "clutch|senior implementation engineer": "2026-12-18",
@@ -522,6 +523,7 @@
 "g2 crowd|solutions consultant": "2026-12-24",
 "g2|solutions consultant": "2026-12-23",
 "gainsystems|solutions engineer presales": "2026-12-18",
+"garratt callahan|field engineer liquid cooling applications": "2026-12-28",
 "gci communication|sales engineer i future opening": "2026-12-18",
 "gci communication|senior cloud platform solutions architect vm ware": "2026-12-23",
 "ge aerospace|benefits product manager": "2026-12-19",
@@ -918,6 +920,7 @@
 "overview|vision sales engineer u s expansion": "2026-12-18",
 "ozmo|senior applied ai engineer": "2026-12-18",
 "p 1 ai|forward deployed engineer automotive": "2026-12-23",
+"p 1 ai|forward deployed engineer data centers": "2026-12-28",
 "pagerduty|senior solution consultant pubsec": "2026-12-18",
 "pagerduty|senior solutions consultant": "2026-12-18",
 "pallet|sales engineer": "2026-12-18",
@@ -1450,11 +1453,12 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-28",
-"last_run": "2026-12-28T23:20:05+00:00",
+"last_run": "2026-12-28T23:35:15+00:00",
 "meh_buffer": [
 "\u2022 Implementation Engineer, Manufacturing at Invisible AI (up to $120k) <https://www.invisible.ai/careers/implementation-engineer-manufacturing/>",
 "\u2022 Experience Program Manager, Events at Reddit (up to $185k) <https://job-boards.greenhouse.io/reddit/jobs/8477770>",
-"\u2022 Product Manager, Community and Trust at Stocktwits (pay not listed) <https://ats.rippling.com/stocktwits/jobs/190a726f-c710-4c2c-94c5-d4b493745a2e>"
+"\u2022 Product Manager, Community and Trust at Stocktwits (pay not listed) <https://ats.rippling.com/stocktwits/jobs/190a726f-c710-4c2c-94c5-d4b493745a2e>",
+"\u2022 Field Engineer - Liquid Cooling Applications at Garratt-Callahan (up to $120k) <https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=16ed56fa-3af7-47fc-878a-c4d47df49e2f&ccId=19000101_000001&jobId=577103&source=IN&lang=en_US>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -3388,6 +3392,10 @@
 "dup": "builtin:13022999",
 "t": "2026-12-18"
 },
+"builtin:12099568": {
+"t": "2026-12-28",
+"tier": "stretch"
+},
 "builtin:12102592": {
 "dup": "builtin:13031298",
 "t": "2026-12-18"
@@ -4051,6 +4059,15 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"builtin:12870251": {
+"t": "2026-12-28"
+},
+"builtin:12870253": {
+"t": "2026-12-28"
+},
+"builtin:12870257": {
+"t": "2026-12-28"
+},
 "builtin:12872230": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -4082,6 +4099,10 @@
 "builtin:12910018": {
 "t": "2026-12-18",
 "tier": "stepping"
+},
+"builtin:12912231": {
+"t": "2026-12-28",
+"tier": "stretch"
 },
 "builtin:12912646": {
 "t": "2026-12-18",
@@ -5671,6 +5692,11 @@
 "builtin:9455089": {
 "t": "2026-12-18",
 "tier": "ringer"
+},
+"builtin:9599995": {
+"drop": "asks 7+ years",
+"t": "2026-12-28",
+"tier": null
 },
 "builtin:9801031": {
 "dup": "builtin:13520656",
@@ -8353,6 +8379,10 @@
 "t": "2026-12-18",
 "tier": "stretch"
 },
+"indeed:in-aa5fd6db4229c367": {
+"t": "2026-12-28",
+"tier": "meh"
+},
 "indeed:in-aa735dc09e2fc091": {
 "t": "2026-12-22",
 "tier": "stretch"
@@ -9418,5 +9448,8 @@
 "tier": "meh"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Senior Forward Deployed Engineer at Clutch (withclutch.com) (up to $210k) <https://www.builtinchicago.org/job/senior-forward-deployed-engineer/12099568>",
+"\u2022 Forward Deployed Engineer - Data Centers at P-1 AI (up to $220k) <https://www.builtinchicago.org/job/forward-deployed-engineer/12912231>"
+]
 }
