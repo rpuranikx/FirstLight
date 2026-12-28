@@ -454,6 +454,7 @@
 "entelligence|solutions architect remote": "2026-12-18",
 "entrata|product manager utilities sustainability": "2026-12-21",
 "eon io|solutions architect partners alliances": "2026-12-18",
+"epic insurance brokers consultants|business solutions consultant pharmacy benefit management": "2026-12-28",
 "epicor|technical presales engineer manufacturing": "2026-12-18",
 "ericsson|senior sales engineer var nsp": "2026-12-19",
 "erm|managing technical consultant project management": "2026-12-18",
@@ -934,6 +935,7 @@
 "permitflow|implementation specialist": "2026-12-18",
 "phantom|ai engineer": "2026-12-18",
 "phantom|senior product manager prediction markets": "2026-12-18",
+"pharmaceutical strategies group|business solutions consultant pharmacy benefit management": "2026-12-28",
 "phdata|forward deployed strategist": "2026-12-18",
 "phdata|solutions architect": "2026-12-18",
 "phil|senior product manager launch and client success": "2026-12-18",
@@ -1444,7 +1446,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-28",
-"last_run": "2026-12-28T18:30:57+00:00",
+"last_run": "2026-12-28T18:46:07+00:00",
 "meh_buffer": [
 "\u2022 Implementation Engineer, Manufacturing at Invisible AI (up to $120k) <https://www.invisible.ai/careers/implementation-engineer-manufacturing/>",
 "\u2022 Experience Program Manager, Events at Reddit (up to $185k) <https://job-boards.greenhouse.io/reddit/jobs/8477770>",
@@ -7642,6 +7644,10 @@
 "indeed:in-000c52edb59a43b5": {
 "t": "2026-12-18"
 },
+"indeed:in-01d63c872ed65094": {
+"t": "2026-12-28",
+"tier": "ringer"
+},
 "indeed:in-021f1dd57cb87733": {
 "t": "2026-12-22",
 "tier": "ringer"
@@ -8221,6 +8227,10 @@
 },
 "indeed:in-97611dde8eeede27": {
 "t": "2026-12-18",
+"tier": "ringer"
+},
+"indeed:in-9796a4cd06013eac": {
+"t": "2026-12-28",
 "tier": "ringer"
 },
 "indeed:in-979ff32a7f4b173e": {
@@ -9368,6 +9378,8 @@
 "\u2022 Solutions Architect at Datavations (up to $130k) <https://grnh.se/7tr01g82teu>",
 "\u2022 Solutions Architect at Chiano Memorial Solutions, LLC (up to $134k) <https://www.indeed.com/viewjob?jk=0d7e3dcb8ef59e94>",
 "\u2022 GTM AI Engineer at Motive (up to $161k) <https://www.builtinchicago.org/job/gtm-ai-engineer/13981941>",
-"\u2022 Implementation Engineer at Posh AI (up to $215k) <https://www.builtinchicago.org/job/implementation-engineer/13981968>"
+"\u2022 Implementation Engineer at Posh AI (up to $215k) <https://www.builtinchicago.org/job/implementation-engineer/13981968>",
+"\u2022 Business Solutions Consultant, Pharmacy Benefit Management at EPIC Insurance Brokers & Consultants (up to $150k) <https://grnh.se/ejx11x2k2us>",
+"\u2022 Business Solutions Consultant, Pharmacy Benefit Management at Pharmaceutical Strategies Group LLC (up to $150k) <https://grnh.se/2jaj7nov2us>"
 ]
 }
