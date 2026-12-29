@@ -418,6 +418,7 @@
 "descope|solution engineer commercial sales": "2026-12-18",
 "desotec|sales engineer service solutions socal": "2026-12-18",
 "digicert|forward deployed engineer": "2026-12-18",
+"diversified|sales engineer 2 usa crp": "2026-12-29",
 "dla piper|senior ai solutions engineer": "2026-12-18",
 "docker|senior technical account manager": "2026-12-18",
 "donorbox|solutions architect": "2026-12-18",
@@ -678,6 +679,7 @@
 "imanage|applied ai engineer 2026 or 2027 grad": "2026-12-18",
 "immersive labs|senior solutions architect saudi arabia": "2026-12-18",
 "imprint|knowledge base content program manager": "2026-12-22",
+"imprivata|solutions engineer": "2026-12-29",
 "inari medical|senior implementation engineer remote": "2026-12-18",
 "indsoft|sap crm tpm technical consultant": "2026-12-18",
 "infisical|founding product manager": "2026-12-18",
@@ -1472,7 +1474,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-29",
-"last_run": "2026-12-29T21:58:00+00:00",
+"last_run": "2026-12-29T22:13:30+00:00",
 "meh_buffer": [
 "\u2022 Product Manager at Egen (pay not listed) <https://www.builtinchicago.org/job/product-manager/14012885>"
 ],
@@ -5733,6 +5735,10 @@
 "t": "2026-12-29",
 "tier": "meh"
 },
+"builtin:14014342": {
+"t": "2026-12-29",
+"tier": "ringer"
+},
 "builtin:2944121": {
 "t": "2026-12-26",
 "tier": "ringer"
@@ -8709,6 +8715,10 @@
 "t": "2026-12-20",
 "tier": "ringer"
 },
+"indeed:in-e2a5d4967ea9230c": {
+"t": "2026-12-29",
+"tier": "ringer"
+},
 "indeed:in-e523dc3cec46cd3a": {
 "t": "2026-12-29"
 },
@@ -9574,6 +9584,8 @@
 },
 "summary_buffer": [
 "\u2022 Senior Solution Engineer (Presales)- Atlassian Ecosystem at Appfire (up to $130k) <https://www.builtinchicago.org/job/senior-solution-engineer-presales-atlassian-ecosystem/14003008>",
-"\u2022 Sr. Solution Consultant - HCM at Workday (up to $189k) <https://weworkremotely.com/remote-jobs/workday-sr-solution-consultant-hcm?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs>"
+"\u2022 Sr. Solution Consultant - HCM at Workday (up to $189k) <https://weworkremotely.com/remote-jobs/workday-sr-solution-consultant-hcm?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs>",
+"\u2022 Sales Engineer 2-USA-CRP at Diversified (pay not listed) <https://jobs.dayforcehcm.com/en-US/diversified/CANDIDATEPORTAL/jobs/21997>",
+"\u2022 Solutions Engineer at Imprivata (up to $164k) <https://www.builtinchicago.org/job/solutions-engineer/14014342>"
 ]
 }
