@@ -705,6 +705,7 @@
 "invoca|agent product manager": "2026-12-24",
 "invoca|forward deployed engineer": "2026-12-18",
 "invoca|senior sales engineer": "2026-12-18",
+"ironside|senior bi and ai solutions engineer": "2026-12-30",
 "irth solutions|product manager asset integrity for oil gas pipelines": "2026-12-29",
 "island|sales engineer channel remote east or central": "2026-12-18",
 "island|technical account manager remote us": "2026-12-18",
@@ -1477,7 +1478,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-29",
-"last_run": "2026-12-30T00:15:21+00:00",
+"last_run": "2026-12-30T00:30:33+00:00",
 "meh_buffer": [
 "\u2022 Product Manager at Egen (pay not listed) <https://www.builtinchicago.org/job/product-manager/14012885>",
 "\u2022 Product Manager/Sr. Product Manager (Telephony & Voice) - Remote (26-37) at Spok (up to $150k) <https://www.builtinchicago.org/job/product-manager-sr-product-manager-telephony-voice-remote-26-37/14016347>"
@@ -5758,6 +5759,10 @@
 "builtin:14017156": {
 "t": "2026-12-30"
 },
+"builtin:14017824": {
+"t": "2026-12-30",
+"tier": "ringer"
+},
 "builtin:2944121": {
 "t": "2026-12-26",
 "tier": "ringer"
@@ -9611,6 +9616,7 @@
 "\u2022 Sales Engineer 2-USA-CRP at Diversified (pay not listed) <https://jobs.dayforcehcm.com/en-US/diversified/CANDIDATEPORTAL/jobs/21997>",
 "\u2022 Solutions Engineer at Imprivata (up to $164k) <https://www.builtinchicago.org/job/solutions-engineer/14014342>",
 "\u2022 Solutions Engineer at Lumana (up to $160k) <https://www.builtinchicago.org/job/solutions-engineer/14016094>",
-"\u2022 Forward Deployed Sales Engineer, Corporate - AI (Remote) at CrowdStrike (up to $205k) <https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote/Forward-Deployed-Sales-Engineer--Corporate---AI--Remote-_R31542>"
+"\u2022 Forward Deployed Sales Engineer, Corporate - AI (Remote) at CrowdStrike (up to $205k) <https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote/Forward-Deployed-Sales-Engineer--Corporate---AI--Remote-_R31542>",
+"\u2022 Senior BI and AI Solutions Engineer at Ironside (pay not listed) <https://www.builtinchicago.org/job/senior-bi-and-ai-solutions-engineer/14017824>"
 ]
 }
