@@ -357,6 +357,7 @@
 "crosswalk health|technical program manager": "2026-12-18",
 "crowdstrike|corporate sales engineer remote": "2026-12-18",
 "crowdstrike|digital product manager site ux remote": "2026-12-22",
+"crowdstrike|forward deployed sales engineer corporate ai remote": "2026-12-30",
 "crowdstrike|idp implementation engineer remote": "2026-12-18",
 "crowdstrike|implementation engineer identity threat detection response remote ind": "2026-12-24",
 "crowdstrike|regional sales engineer remote": "2026-12-18",
@@ -1476,7 +1477,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-29",
-"last_run": "2026-12-30T00:00:07+00:00",
+"last_run": "2026-12-30T00:15:21+00:00",
 "meh_buffer": [
 "\u2022 Product Manager at Egen (pay not listed) <https://www.builtinchicago.org/job/product-manager/14012885>",
 "\u2022 Product Manager/Sr. Product Manager (Telephony & Voice) - Remote (26-37) at Spok (up to $150k) <https://www.builtinchicago.org/job/product-manager-sr-product-manager-telephony-voice-remote-26-37/14016347>"
@@ -5750,6 +5751,13 @@
 "t": "2026-12-29",
 "tier": "meh"
 },
+"builtin:14017041": {
+"dup": "indeed:in-0539cb6eeac3762a",
+"t": "2026-12-30"
+},
+"builtin:14017156": {
+"t": "2026-12-30"
+},
 "builtin:2944121": {
 "t": "2026-12-26",
 "tier": "ringer"
@@ -7831,6 +7839,10 @@
 "t": "2026-12-24",
 "tier": "ringer"
 },
+"indeed:in-0539cb6eeac3762a": {
+"t": "2026-12-30",
+"tier": "ringer"
+},
 "indeed:in-05fd1f76d811d9ee": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -9598,6 +9610,7 @@
 "\u2022 Sr. Solution Consultant - HCM at Workday (up to $189k) <https://weworkremotely.com/remote-jobs/workday-sr-solution-consultant-hcm?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs>",
 "\u2022 Sales Engineer 2-USA-CRP at Diversified (pay not listed) <https://jobs.dayforcehcm.com/en-US/diversified/CANDIDATEPORTAL/jobs/21997>",
 "\u2022 Solutions Engineer at Imprivata (up to $164k) <https://www.builtinchicago.org/job/solutions-engineer/14014342>",
-"\u2022 Solutions Engineer at Lumana (up to $160k) <https://www.builtinchicago.org/job/solutions-engineer/14016094>"
+"\u2022 Solutions Engineer at Lumana (up to $160k) <https://www.builtinchicago.org/job/solutions-engineer/14016094>",
+"\u2022 Forward Deployed Sales Engineer, Corporate - AI (Remote) at CrowdStrike (up to $205k) <https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote/Forward-Deployed-Sales-Engineer--Corporate---AI--Remote-_R31542>"
 ]
 }
