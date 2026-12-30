@@ -900,6 +900,7 @@
 "ntt|senior hyperscale solutions engineer americas": "2026-12-21",
 "nvent|territory sales engineer electrical design software machinery nvent hoffman dtm": "2026-12-18",
 "nvidia|senior incident response technical program manager": "2026-12-25",
+"nvidia|senior solutions architect large scale ai inference": "2026-12-30",
 "nymbus|cards implementation consultant": "2026-12-22",
 "nymbus|technical product manager builder digital banking": "2026-12-18",
 "nymbus|technical product manager builder origination": "2026-12-18",
@@ -1488,7 +1489,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-29",
-"last_run": "2026-12-30T07:52:26+00:00",
+"last_run": "2026-12-30T08:07:40+00:00",
 "meh_buffer": [
 "\u2022 Product Manager at Egen (pay not listed) <https://www.builtinchicago.org/job/product-manager/14012885>",
 "\u2022 Product Manager/Sr. Product Manager (Telephony & Voice) - Remote (26-37) at Spok (up to $150k) <https://www.builtinchicago.org/job/product-manager-sr-product-manager-telephony-voice-remote-26-37/14016347>",
@@ -7934,6 +7935,10 @@
 "t": "2026-12-28",
 "tier": "ringer"
 },
+"indeed:in-0d845bd038c10ff9": {
+"t": "2026-12-30",
+"tier": "ringer"
+},
 "indeed:in-0d97d8ecd852da12": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -9680,6 +9685,7 @@
 "summary_buffer": [
 "\u2022 Insurance Solutions Consultant - P + C at Fulcrum (up to $150k) <https://www.builtinchicago.org/job/insurance-solutions-consultant-p-c/14025317>",
 "\u2022 Solutions Engineer III at TraceGains, Inc (up to $130k) <https://jobs.veralto.com/global/en/job/DANVGTGLOBALR10270134EXTERNALENGLOBAL/Solutions-Engineer-III?utm_source=indeed&utm_medium=phenom-feeds>",
-"\u2022 Solutions Engineer III at Esko (up to $130k) <https://www.builtinchicago.org/job/solutions-engineer-iii/14027440>"
+"\u2022 Solutions Engineer III at Esko (up to $130k) <https://www.builtinchicago.org/job/solutions-engineer-iii/14027440>",
+"\u2022 Senior Solutions Architect, Large Scale AI Inference at NVIDIA (up to $364k) <https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Solutions-Architect--Large-Scale-AI-Inference_JR2030987>"
 ]
 }
