@@ -1467,6 +1467,7 @@
 "zafran security|sales engineer majors": "2026-12-18",
 "zafran security|technical account manager": "2026-12-18",
 "zededa|sales solutions architect us": "2026-12-18",
+"zendesk|junior forward deployed engineer": "2026-12-30",
 "zero hash|senior product manager": "2026-12-19",
 "zillow|senior product manager": "2026-12-21",
 "zillow|senior product manager agent performance": "2026-12-21",
@@ -1483,7 +1484,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-29",
-"last_run": "2026-12-30T05:04:56+00:00",
+"last_run": "2026-12-30T05:20:03+00:00",
 "meh_buffer": [
 "\u2022 Product Manager at Egen (pay not listed) <https://www.builtinchicago.org/job/product-manager/14012885>",
 "\u2022 Product Manager/Sr. Product Manager (Telephony & Voice) - Remote (26-37) at Spok (up to $150k) <https://www.builtinchicago.org/job/product-manager-sr-product-manager-telephony-voice-remote-26-37/14016347>",
@@ -5797,6 +5798,10 @@
 "t": "2026-12-30",
 "tier": "meh"
 },
+"builtin:14025105": {
+"t": "2026-12-30",
+"tier": "stretch"
+},
 "builtin:2944121": {
 "t": "2026-12-26",
 "tier": "ringer"
@@ -9651,15 +9656,5 @@
 "tier": "meh"
 }
 },
-"summary_buffer": [
-"\u2022 Senior Solution Engineer (Presales)- Atlassian Ecosystem at Appfire (up to $130k) <https://www.builtinchicago.org/job/senior-solution-engineer-presales-atlassian-ecosystem/14003008>",
-"\u2022 Sr. Solution Consultant - HCM at Workday (up to $189k) <https://weworkremotely.com/remote-jobs/workday-sr-solution-consultant-hcm?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs>",
-"\u2022 Sales Engineer 2-USA-CRP at Diversified (pay not listed) <https://jobs.dayforcehcm.com/en-US/diversified/CANDIDATEPORTAL/jobs/21997>",
-"\u2022 Solutions Engineer at Imprivata (up to $164k) <https://www.builtinchicago.org/job/solutions-engineer/14014342>",
-"\u2022 Solutions Engineer at Lumana (up to $160k) <https://www.builtinchicago.org/job/solutions-engineer/14016094>",
-"\u2022 Forward Deployed Sales Engineer, Corporate - AI (Remote) at CrowdStrike (up to $205k) <https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote/Forward-Deployed-Sales-Engineer--Corporate---AI--Remote-_R31542>",
-"\u2022 Senior BI and AI Solutions Engineer at Ironside (pay not listed) <https://www.builtinchicago.org/job/senior-bi-and-ai-solutions-engineer/14017824>",
-"\u2022 Senior Software Engineer (Applied AI) at Teamworks (up to $200k) <https://www.builtinchicago.org/job/senior-software-engineer-applied-ai/14018996>",
-"\u2022 Acumatica PreSales Engineer at Blytheco (up to $175k) <https://www.builtinchicago.org/job/acumatica-solutions-engineer/12757661>"
-]
+"summary_buffer": []
 }
