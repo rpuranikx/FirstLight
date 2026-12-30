@@ -176,6 +176,7 @@
 "blue cross blue shield of rhode island|forward deployed engineer": "2026-12-29",
 "blue mantis|microsoft presales architect ma nh ri ct me area": "2026-12-18",
 "blue ripples technologies|presales and solutions engineer power systems and energy software": "2026-12-18",
+"blytheco|acumatica presales engineer": "2026-12-30",
 "bolster|solutions engineer": "2026-12-18",
 "bon secours mercy health|genesys solutions engineer work at home": "2026-12-18",
 "bonterra|ea forward deployed engineer": "2026-12-18",
@@ -1479,7 +1480,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-29",
-"last_run": "2026-12-30T01:31:39+00:00",
+"last_run": "2026-12-30T01:46:50+00:00",
 "meh_buffer": [
 "\u2022 Product Manager at Egen (pay not listed) <https://www.builtinchicago.org/job/product-manager/14012885>",
 "\u2022 Product Manager/Sr. Product Manager (Telephony & Voice) - Remote (26-37) at Spok (up to $150k) <https://www.builtinchicago.org/job/product-manager-sr-product-manager-telephony-voice-remote-26-37/14016347>"
@@ -3937,6 +3938,10 @@
 "drop": "asks 6+ years",
 "t": "2026-12-22",
 "tier": null
+},
+"builtin:12757661": {
+"t": "2026-12-30",
+"tier": "ringer"
 },
 "builtin:12759715": {
 "t": "2026-12-18",
@@ -9623,6 +9628,7 @@
 "\u2022 Solutions Engineer at Lumana (up to $160k) <https://www.builtinchicago.org/job/solutions-engineer/14016094>",
 "\u2022 Forward Deployed Sales Engineer, Corporate - AI (Remote) at CrowdStrike (up to $205k) <https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote/Forward-Deployed-Sales-Engineer--Corporate---AI--Remote-_R31542>",
 "\u2022 Senior BI and AI Solutions Engineer at Ironside (pay not listed) <https://www.builtinchicago.org/job/senior-bi-and-ai-solutions-engineer/14017824>",
-"\u2022 Senior Software Engineer (Applied AI) at Teamworks (up to $200k) <https://www.builtinchicago.org/job/senior-software-engineer-applied-ai/14018996>"
+"\u2022 Senior Software Engineer (Applied AI) at Teamworks (up to $200k) <https://www.builtinchicago.org/job/senior-software-engineer-applied-ai/14018996>",
+"\u2022 Acumatica PreSales Engineer at Blytheco (up to $175k) <https://www.builtinchicago.org/job/acumatica-solutions-engineer/12757661>"
 ]
 }
