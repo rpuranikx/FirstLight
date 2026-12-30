@@ -1503,7 +1503,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-30",
-"last_run": "2026-12-30T23:07:07+00:00",
+"last_run": "2026-12-30T23:22:16+00:00",
 "meh_buffer": [
 "\u2022 Program Manager at Fieldguide (up to $209k) <https://jobs.ashbyhq.com/fieldguide/deadf4a3-0a6d-413e-b975-19699f964669>"
 ],
@@ -5863,6 +5863,9 @@
 "builtin:14039159": {
 "t": "2026-12-30",
 "tier": "ringer"
+},
+"builtin:14040844": {
+"t": "2026-12-30"
 },
 "builtin:2944121": {
 "t": "2026-12-26",
