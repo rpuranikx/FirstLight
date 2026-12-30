@@ -66,6 +66,7 @@
 "alkami|senior implementation engineer mantl": "2026-12-18",
 "alloy|senior solutions architect transaction monitoring": "2026-12-18",
 "alloy|senior solutions engineer strategic accounts": "2026-12-29",
+"allstate|digital product manager end user compute": "2026-12-30",
 "alpaca|erm program manager": "2026-12-18",
 "alpaca|product manager dashboard mobile prime": "2026-12-18",
 "alpaca|product manager detection and surveillance": "2026-12-18",
@@ -163,6 +164,7 @@
 "bigpanda|senior product manager": "2026-12-18",
 "bigpanda|senior solutions architect": "2026-12-18",
 "billtrust|solutions consultant payments": "2026-12-18",
+"bill|senior product manager ledger subscriber ecosystem": "2026-12-30",
 "bitmovin|forward deployed engineer": "2026-12-18",
 "bitwarden|senior product manager admin msp": "2026-12-18",
 "bjak|applied ai engineer ai finance agent": "2026-12-18",
@@ -1298,6 +1300,7 @@
 "surgery partners|rhapsody integration engineer ii": "2026-12-21",
 "swarm aero|technical product manager": "2026-12-18",
 "sweet security|solution architect": "2026-12-21",
+"swirlds labs|senior product manager hashsphere": "2026-12-30",
 "sword health|senior ai engineer greek speaking": "2026-12-18",
 "sygnia|mdr sales engineer": "2026-12-18",
 "synergex international corporation|senior solutions engineer gantrysql": "2026-12-18",
@@ -1381,6 +1384,7 @@
 "us bank|penetration testing product manager": "2026-12-18",
 "us bank|senior solutions consultant technical sales specialist": "2026-12-18",
 "us valve|mechanical sales engineer valves flow control": "2026-12-22",
+"useblocky|senior product manager blockchain": "2026-12-30",
 "valence|sales engineer": "2026-12-18",
 "valon|technical program manager": "2026-12-18",
 "van den boom associates|systems administrator solutions architect": "2026-12-18",
@@ -1490,14 +1494,18 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-29",
-"last_run": "2026-12-30T12:57:17+00:00",
+"last_run": "2026-12-30T13:12:50+00:00",
 "meh_buffer": [
 "\u2022 Product Manager at Egen (pay not listed) <https://www.builtinchicago.org/job/product-manager/14012885>",
 "\u2022 Product Manager/Sr. Product Manager (Telephony & Voice) - Remote (26-37) at Spok (up to $150k) <https://www.builtinchicago.org/job/product-manager-sr-product-manager-telephony-voice-remote-26-37/14016347>",
 "\u2022 Product Manager, AI Inference Infrastructure at Mirantis (pay not listed) <https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562>",
 "\u2022 Product Manager at GiveCampus (up to $200k) <https://www.builtinchicago.org/job/product-manager/14024621>",
 "\u2022 Product Manager - Terminology Platform at IMO Health (up to $145k) <https://www.builtinchicago.org/job/product-manager-terminology-platform/14024859>",
-"\u2022 HVAC Sales Engineer at Carrier (up to $129k) <https://jobs.carrier.com/job/-/-/29289/104102036336>"
+"\u2022 HVAC Sales Engineer at Carrier (up to $129k) <https://jobs.carrier.com/job/-/-/29289/104102036336>",
+"\u2022 Digital Product Manager (End User Compute) at Allstate (up to $194k) <https://www.builtinchicago.org/job/digital-product-manager-end-user-compute/13972859>",
+"\u2022 Senior Product Manager - Ledger Subscriber Ecosystem at BILL (up to $174k) <https://www.builtinchicago.org/job/senior-product-manager-ledger-subscriber-ecosystem/13989165>",
+"\u2022 Senior Product Manager, HashSphere at Swirlds Labs (pay not listed) <https://www.builtinchicago.org/job/senior-product-manager-hashsphere/10587581>",
+"\u2022 Senior Product Manager ( Blockchain ) at UseBlocky (up to $280k) <https://www.builtinchicago.org/job/senior-product-manager/9651205>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -3009,6 +3017,10 @@
 "builtin:10585030": {
 "t": "2026-12-18",
 "tier": "stepping"
+},
+"builtin:10587581": {
+"t": "2026-12-30",
+"tier": "meh"
 },
 "builtin:10664196": {
 "t": "2026-12-18",
@@ -5695,6 +5707,10 @@
 "t": "2026-12-27",
 "tier": "meh"
 },
+"builtin:13972859": {
+"t": "2026-12-30",
+"tier": "meh"
+},
 "builtin:13975274": {
 "drop": "asks 7+ years",
 "t": "2026-12-28",
@@ -5712,6 +5728,10 @@
 "drop": "asks 12+ years",
 "t": "2026-12-28",
 "tier": null
+},
+"builtin:13989165": {
+"t": "2026-12-30",
+"tier": "meh"
 },
 "builtin:13989791": {
 "dup": "greenhouse:alloy:9001221002",
@@ -5858,6 +5878,10 @@
 "drop": "asks 7+ years",
 "t": "2026-12-28",
 "tier": null
+},
+"builtin:9651205": {
+"t": "2026-12-30",
+"tier": "meh"
 },
 "builtin:9725492": {
 "drop": "asks 8+ years",
