@@ -750,6 +750,7 @@
 "keeper security|bilingual systems support engineer spanish wednesday sunday": "2026-12-18",
 "keeper security|implementation specialist": "2026-12-18",
 "keeper security|sales engineer managed service providers msp mssp": "2026-12-18",
+"keeper security|technical implementation specialist": "2026-12-31",
 "keeper security|technical implementation specialist air gapped solutions": "2026-12-18",
 "kelvion|inside sales engineer": "2026-12-18",
 "kinaxis|ai solutions engineer professional services": "2026-12-18",
@@ -1507,7 +1508,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-30",
-"last_run": "2026-12-31T05:27:59+00:00",
+"last_run": "2026-12-31T05:43:12+00:00",
 "meh_buffer": [
 "\u2022 Program Manager at Fieldguide (up to $209k) <https://jobs.ashbyhq.com/fieldguide/deadf4a3-0a6d-413e-b975-19699f964669>",
 "\u2022 Founding Product Manager at Raydar (up to $180k) <https://www.builtinchicago.org/job/founding-product-manager/14048339>"
@@ -9522,6 +9523,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"wwr:https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist": {
+"t": "2026-12-31",
+"tier": "stepping"
+},
 "wwr:https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist-air-gapped-solutions": {
 "t": "2026-12-18",
 "tier": "stepping"
@@ -9803,6 +9808,7 @@
 "\u2022 Solutions Engineer at Capchase (pay not listed) <https://www.builtinchicago.org/job/solutions-engineer/14039159>",
 "\u2022 Solution Engineer (Pre-Sales) - All Levels at Salesforce (up to $269k) <https://www.builtinchicago.org/job/solution-engineer-pre-sales-all-levels/7708648>",
 "\u2022 Enterprise Solutions Engineer - US, Remote at Dash0 (up to $240k) <https://jobs.ashbyhq.com/dash0/e15212a7-42db-4107-a35b-9075c48b5de3>",
-"\u2022 Partner Solutions Engineer at Glean Technologies (pay not listed) <https://job-boards.greenhouse.io/gleanwork/jobs/4549192005>"
+"\u2022 Partner Solutions Engineer at Glean Technologies (pay not listed) <https://job-boards.greenhouse.io/gleanwork/jobs/4549192005>",
+"\u2022 Technical Implementation Specialist at Keeper Security (pay not listed) <https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs>"
 ]
 }
