@@ -651,6 +651,7 @@
 "hippocractic ai|deployment strategist": "2026-12-18",
 "hippocractic ai|deployment strategist payors": "2026-12-18",
 "hitachi|equipment solutions consultant must reside in id nv": "2026-12-18",
+"hiver|onboarding implementation specialist": "2026-12-31",
 "holland applied technologies|inside sales engineer": "2026-12-18",
 "hologram|solutions engineer i": "2026-12-18",
 "honeycomb io|forward deployed engineer": "2026-12-18",
@@ -1510,7 +1511,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-30",
-"last_run": "2026-12-31T07:29:51+00:00",
+"last_run": "2026-12-31T07:45:03+00:00",
 "meh_buffer": [
 "\u2022 Program Manager at Fieldguide (up to $209k) <https://jobs.ashbyhq.com/fieldguide/deadf4a3-0a6d-413e-b975-19699f964669>",
 "\u2022 Founding Product Manager at Raydar (up to $180k) <https://www.builtinchicago.org/job/founding-product-manager/14048339>",
@@ -9506,6 +9507,10 @@
 "t": "2026-12-18",
 "tier": "meh"
 },
+"wwr:https://weworkremotely.com/remote-jobs/hiver-onboarding-implementation-specialist": {
+"t": "2026-12-31",
+"tier": "stepping"
+},
 "wwr:https://weworkremotely.com/remote-jobs/instacart-sales-engineer": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -9821,6 +9826,7 @@
 "\u2022 Enterprise Solutions Engineer - US, Remote at Dash0 (up to $240k) <https://jobs.ashbyhq.com/dash0/e15212a7-42db-4107-a35b-9075c48b5de3>",
 "\u2022 Partner Solutions Engineer at Glean Technologies (pay not listed) <https://job-boards.greenhouse.io/gleanwork/jobs/4549192005>",
 "\u2022 Technical Implementation Specialist at Keeper Security (pay not listed) <https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs>",
-"\u2022 Senior Developer- Applied AI at SAP (up to $272k) <https://www.builtinchicago.org/job/senior-developer-applied-ai/14051460>"
+"\u2022 Senior Developer- Applied AI at SAP (up to $272k) <https://www.builtinchicago.org/job/senior-developer-applied-ai/14051460>",
+"\u2022 Onboarding & Implementation Specialist at Hiver (pay not listed) <https://weworkremotely.com/remote-jobs/hiver-onboarding-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>"
 ]
 }
