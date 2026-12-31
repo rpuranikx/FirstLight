@@ -1139,6 +1139,7 @@
 "samsara|solutions integration engineer iii": "2026-12-18",
 "samsara|strategic implementation consultant": "2026-12-18",
 "sapio sciences|scientific solutions consultant": "2026-12-18",
+"sap|senior developer applied ai": "2026-12-31",
 "sargent lundy|forward deployed ai automation engineer grid projects": "2026-12-18",
 "savvy wealth|advisor solutions architect": "2026-12-29",
 "savvy|advisor solutions architect": "2026-12-28",
@@ -1492,6 +1493,7 @@
 "zafran security|technical account manager": "2026-12-18",
 "zededa|sales solutions architect us": "2026-12-18",
 "zendesk|junior forward deployed engineer": "2026-12-30",
+"zendrop|product manager": "2026-12-31",
 "zero hash|senior product manager": "2026-12-19",
 "zillow|senior product manager": "2026-12-21",
 "zillow|senior product manager agent performance": "2026-12-21",
@@ -1508,10 +1510,11 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-30",
-"last_run": "2026-12-31T07:14:39+00:00",
+"last_run": "2026-12-31T07:29:51+00:00",
 "meh_buffer": [
 "\u2022 Program Manager at Fieldguide (up to $209k) <https://jobs.ashbyhq.com/fieldguide/deadf4a3-0a6d-413e-b975-19699f964669>",
-"\u2022 Founding Product Manager at Raydar (up to $180k) <https://www.builtinchicago.org/job/founding-product-manager/14048339>"
+"\u2022 Founding Product Manager at Raydar (up to $180k) <https://www.builtinchicago.org/job/founding-product-manager/14048339>",
+"\u2022 Product Manager at Zendrop (pay not listed) <https://www.builtinchicago.org/job/product-manager/14051404>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5889,6 +5892,14 @@
 "t": "2026-12-31",
 "tier": "meh"
 },
+"builtin:14051404": {
+"t": "2026-12-31",
+"tier": "meh"
+},
+"builtin:14051460": {
+"t": "2026-12-31",
+"tier": "stretch"
+},
 "builtin:2944121": {
 "t": "2026-12-26",
 "tier": "ringer"
@@ -9809,6 +9820,7 @@
 "\u2022 Solution Engineer (Pre-Sales) - All Levels at Salesforce (up to $269k) <https://www.builtinchicago.org/job/solution-engineer-pre-sales-all-levels/7708648>",
 "\u2022 Enterprise Solutions Engineer - US, Remote at Dash0 (up to $240k) <https://jobs.ashbyhq.com/dash0/e15212a7-42db-4107-a35b-9075c48b5de3>",
 "\u2022 Partner Solutions Engineer at Glean Technologies (pay not listed) <https://job-boards.greenhouse.io/gleanwork/jobs/4549192005>",
-"\u2022 Technical Implementation Specialist at Keeper Security (pay not listed) <https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs>"
+"\u2022 Technical Implementation Specialist at Keeper Security (pay not listed) <https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs>",
+"\u2022 Senior Developer- Applied AI at SAP (up to $272k) <https://www.builtinchicago.org/job/senior-developer-applied-ai/14051460>"
 ]
 }
