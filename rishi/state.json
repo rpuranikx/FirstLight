@@ -959,6 +959,7 @@
 "overview|vision sales engineer minnesota": "2026-12-21",
 "overview|vision sales engineer northeast us": "2026-12-18",
 "overview|vision sales engineer u s expansion": "2026-12-18",
+"owl cyber defense|sales engineer": "2026-12-31",
 "ozmo|senior applied ai engineer": "2026-12-18",
 "p 1 ai|forward deployed engineer automotive": "2026-12-23",
 "p 1 ai|forward deployed engineer data centers": "2026-12-28",
@@ -1512,7 +1513,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-30",
-"last_run": "2026-12-31T09:01:10+00:00",
+"last_run": "2026-12-31T09:16:22+00:00",
 "meh_buffer": [
 "\u2022 Program Manager at Fieldguide (up to $209k) <https://jobs.ashbyhq.com/fieldguide/deadf4a3-0a6d-413e-b975-19699f964669>",
 "\u2022 Founding Product Manager at Raydar (up to $180k) <https://www.builtinchicago.org/job/founding-product-manager/14048339>",
@@ -8056,6 +8057,10 @@
 "t": "2026-12-18",
 "tier": "ringer"
 },
+"indeed:in-10f67268f8715dd5": {
+"t": "2026-12-31",
+"tier": "ringer"
+},
 "indeed:in-14ff07c2765fdc54": {
 "t": "2026-12-18",
 "tier": "stretch"
@@ -9823,5 +9828,7 @@
 "tier": "meh"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 Sales Engineer at Owl Cyber Defense (up to $150k) <https://jobs.owlcyberdefense.com/careers/89333-Owl-Cyber-Defense/jobs/16877275-Sales-Engineer/?ref=Indeed>"
+]
 }
