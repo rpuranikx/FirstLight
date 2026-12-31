@@ -384,6 +384,7 @@
 "cyera|solution architect agentic security": "2026-12-18",
 "danaher corporation|senior business solutions architect": "2026-12-18",
 "danaher corporation|senior national solutions architect digital pathology": "2026-12-18",
+"dash0|enterprise solutions engineer us remote": "2026-12-31",
 "databricks|ai engineer forward deployed engineering ai fde": "2026-12-18",
 "databricks|applied ai architect": "2026-12-18",
 "databricks|associate forward deployed engineer fde": "2026-12-18",
@@ -1504,7 +1505,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-30",
-"last_run": "2026-12-31T01:54:25+00:00",
+"last_run": "2026-12-31T02:09:56+00:00",
 "meh_buffer": [
 "\u2022 Program Manager at Fieldguide (up to $209k) <https://jobs.ashbyhq.com/fieldguide/deadf4a3-0a6d-413e-b975-19699f964669>"
 ],
@@ -2000,6 +2001,10 @@
 "ashby:curri:76070c78-1a0b-47d1-b9c4-4ec6a82846f9": {
 "t": "2026-12-18",
 "tier": "meh"
+},
+"ashby:dash0:e15212a7-42db-4107-a35b-9075c48b5de3": {
+"t": "2026-12-31",
+"tier": "ringer"
 },
 "ashby:docker:1fe084b8-bce4-4470-8263-0c95b12b510f": {
 "t": "2026-12-18",
@@ -9780,6 +9785,7 @@
 "\u2022 'Modernization Solution Architect at Kyndryl (up to $409k) <https://kyndryl.avature.net/careersmarketplace/JobDetail/Modernization-Solution-Architect/10523?qtvc=22f4792f1fd22c2a39f8aef1b9a0a6b89a9af6820bba020a4e66c0bba70c7582>",
 "\u2022 Solutions Engineer at Cloudera (up to $240k) <https://www.builtinchicago.org/job/solutions-engineer/13071662>",
 "\u2022 Solutions Engineer at Capchase (pay not listed) <https://www.builtinchicago.org/job/solutions-engineer/14039159>",
-"\u2022 Solution Engineer (Pre-Sales) - All Levels at Salesforce (up to $269k) <https://www.builtinchicago.org/job/solution-engineer-pre-sales-all-levels/7708648>"
+"\u2022 Solution Engineer (Pre-Sales) - All Levels at Salesforce (up to $269k) <https://www.builtinchicago.org/job/solution-engineer-pre-sales-all-levels/7708648>",
+"\u2022 Enterprise Solutions Engineer - US, Remote at Dash0 (up to $240k) <https://jobs.ashbyhq.com/dash0/e15212a7-42db-4107-a35b-9075c48b5de3>"
 ]
 }
