@@ -807,6 +807,7 @@
 "lumos|product manager access reviews": "2026-12-18",
 "lyric|forward deployed supply chain engineer us": "2026-12-18",
 "m files|ai solutions engineer us": "2026-12-23",
+"m j electric|forward deployed engineer": "2026-12-31",
 "mach9|solutions consultant": "2026-12-18",
 "mainspring energy|senior operations program manager change implementation": "2026-12-18",
 "malbek|solutions consultant": "2026-12-18",
@@ -1517,7 +1518,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-31",
-"last_run": "2026-12-31T19:09:50+00:00",
+"last_run": "2026-12-31T19:25:03+00:00",
 "meh_buffer": [
 "\u2022 Product Manager at Digbi Health (pay not listed) <https://digbihealth.com/a/careers/jobs/27157>"
 ],
@@ -8116,6 +8117,10 @@
 "t": "2026-12-18",
 "tier": "stepping"
 },
+"indeed:in-1bd2a8c8268d617d": {
+"t": "2026-12-31",
+"tier": "stretch"
+},
 "indeed:in-1c4f590b4fa2ac42": {
 "t": "2026-12-28",
 "tier": "ringer"
@@ -9852,6 +9857,7 @@
 "summary_buffer": [
 "\u2022 Sales Engineer at Owl Cyber Defense (up to $150k) <https://jobs.owlcyberdefense.com/careers/89333-Owl-Cyber-Defense/jobs/16877275-Sales-Engineer/?ref=Indeed>",
 "\u2022 Forward Deployed Engineer at RapidClaims (up to $190k) <https://www.rapidclaims.ai/careers/forward-deployed-engineer-rap0056a>",
-"\u2022 Regional Sales Engineer, Southeast at Vega Ventures (pay not listed) <https://www.comeet.com/jobs/vega/C9.009/regional-sales-engineer-southeast/40.57F>"
+"\u2022 Regional Sales Engineer, Southeast at Vega Ventures (pay not listed) <https://www.comeet.com/jobs/vega/C9.009/regional-sales-engineer-southeast/40.57F>",
+"\u2022 Forward Deployed Engineer at M. J. ELECTRIC (up to $175k) <https://phg.tbe.taleo.net/phg04/ats/careers/v2/viewRequisition?org=UT62VN&cws=37&rid=1622>"
 ]
 }
