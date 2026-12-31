@@ -1019,6 +1019,7 @@
 "postman|frontier ai engineer": "2026-12-18",
 "postscript|sales engineer": "2026-12-18",
 "postscript|solutions engineer": "2026-12-18",
+"pos|customer implementation analyst": "2026-12-31",
 "pragmatike|forward deployed engineer networking": "2026-12-21",
 "pragmatike|forward deployed engineer remote us only": "2026-12-18",
 "pragmatike|forward deployed engineer unmanned systems": "2026-12-21",
@@ -1521,7 +1522,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-31",
-"last_run": "2026-12-31T22:27:16+00:00",
+"last_run": "2026-12-31T22:42:23+00:00",
 "meh_buffer": [
 "\u2022 Product Manager at Digbi Health (pay not listed) <https://digbihealth.com/a/careers/jobs/27157>",
 "\u2022 Senior Program Manager at Lead Bank  (up to $168k) <https://jobs.ashbyhq.com/leadbank/907109de-fc38-4d68-9a43-04c2089bbab2>"
@@ -9678,6 +9679,10 @@
 "t": "2026-12-18",
 "tier": "stepping"
 },
+"wwr:https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst": {
+"t": "2026-12-31",
+"tier": "stepping"
+},
 "wwr:https://weworkremotely.com/remote-jobs/postscript-solutions-engineer": {
 "t": "2026-12-18",
 "tier": "ringer"
@@ -9879,6 +9884,7 @@
 "\u2022 Regional Sales Engineer, Southeast at Vega Ventures (pay not listed) <https://www.comeet.com/jobs/vega/C9.009/regional-sales-engineer-southeast/40.57F>",
 "\u2022 Forward Deployed Engineer at M. J. ELECTRIC (up to $175k) <https://phg.tbe.taleo.net/phg04/ats/careers/v2/viewRequisition?org=UT62VN&cws=37&rid=1622>",
 "\u2022 Pre-Sales Solutions Architect (Remote) at Availity, LLC (pay not listed) <https://www.builtinchicago.org/job/pre-sales-solutions-architect-remote/14060257>",
-"\u2022 Solutions Architect (Post-Sales) at Remarcable (up to $165k) <https://jobs.ashbyhq.com/remarcable-inc/18990f00-0ebe-4221-bba8-1958d1740115>"
+"\u2022 Solutions Architect (Post-Sales) at Remarcable (up to $165k) <https://jobs.ashbyhq.com/remarcable-inc/18990f00-0ebe-4221-bba8-1958d1740115>",
+"\u2022 Customer Implementation Analyst at POS+ (pay not listed) <https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs>"
 ]
 }
