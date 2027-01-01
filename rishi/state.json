@@ -803,6 +803,7 @@
 "loyalty juggernaut|senior presales consultant": "2026-12-18",
 "lumana|solutions engineer": "2026-12-29",
 "lumen|solution engineer": "2026-12-19",
+"lumin digital|product manager developer tools": "2027-01-01",
 "lumin digital|senior software implementation engineer": "2026-12-18",
 "lumin digital|senior software implementation engineer phase 1": "2026-12-18",
 "luminary|senior product manager wealth planning": "2026-12-18",
@@ -1523,11 +1524,12 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2026-12-31",
-"last_run": "2027-01-01T06:03:34+00:00",
+"last_run": "2027-01-01T06:18:37+00:00",
 "meh_buffer": [
 "\u2022 Product Manager at Digbi Health (pay not listed) <https://digbihealth.com/a/careers/jobs/27157>",
 "\u2022 Senior Program Manager at Lead Bank  (up to $168k) <https://jobs.ashbyhq.com/leadbank/907109de-fc38-4d68-9a43-04c2089bbab2>",
-"\u2022 Product Manager at Covalent Networks (pay not listed) <https://www.builtinchicago.org/job/product-manager/14063569>"
+"\u2022 Product Manager at Covalent Networks (pay not listed) <https://www.builtinchicago.org/job/product-manager/14063569>",
+"\u2022 Product Manager, Developer Tools at Lumin Digital (up to $177k) <https://www.builtinchicago.org/job/product-manager-developer-tools/14068000>"
 ],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5955,6 +5957,10 @@
 },
 "builtin:14065989": {
 "t": "2027-01-01"
+},
+"builtin:14068000": {
+"t": "2027-01-01",
+"tier": "meh"
 },
 "builtin:2944121": {
 "t": "2026-12-26",
