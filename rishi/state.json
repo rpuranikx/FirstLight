@@ -521,6 +521,7 @@
 "flow engineering|solutions architect": "2026-12-18",
 "fluent trade technologies|solutions engineer pre sales and implementation": "2026-12-18",
 "flume health|forward deployed program manager": "2026-12-18",
+"fm talent|aws cloud solutions architect ai data": "2027-01-02",
 "folio|software engineer forward deployed": "2026-12-18",
 "forgd|applied ai architect north america": "2026-12-18",
 "fortive|senior sales engineer": "2026-12-25",
@@ -1529,7 +1530,7 @@
 "zscaler|senior sales engineer enterprise chicago": "2026-12-18"
 },
 "last_daily": "2027-01-01",
-"last_run": "2027-01-02T08:36:32+00:00",
+"last_run": "2027-01-02T08:51:42+00:00",
 "meh_buffer": [],
 "seen": {
 "ashby:1mind:011fa25b-4796-428e-b2b6-f358bff8027e": {
@@ -5534,6 +5535,10 @@
 "drop": "asks 7+ years",
 "t": "2026-12-22",
 "tier": null
+},
+"builtin:13846076": {
+"t": "2027-01-02",
+"tier": "ringer"
 },
 "builtin:13849791": {
 "t": "2026-12-22",
@@ -9944,5 +9949,7 @@
 "tier": "meh"
 }
 },
-"summary_buffer": []
+"summary_buffer": [
+"\u2022 AWS Cloud Solutions Architect (AI/Data) at FM Talent (up to $250k) <https://www.builtinchicago.org/job/aws-cloud-solutions-architect-ai-data/13846076>"
+]
 }
